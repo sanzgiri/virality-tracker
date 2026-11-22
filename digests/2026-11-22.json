@@ -1,0 +1,4943 @@
+{
+ "date": "2026-11-22",
+ "generated_at": "2026-11-22T21:30:46.776131+00:00",
+ "coverage": [
+  {
+   "platform": "youtube",
+   "status": "OK \u2014 30 trending US videos (snapshot 2026-11-22) (daily mirror of YouTube's official US chart)"
+  },
+  {
+   "platform": "tiktok",
+   "status": "OK \u2014 30 most-viewed US TikToks, last 24h (Endless radar of TikTok's trending feed)"
+  },
+  {
+   "platform": "x",
+   "status": "OK \u2014 40 US trends (latest hourly card, via trends24 mirror of X)"
+  },
+  {
+   "platform": "reddit",
+   "status": "FAILED \u2014 r/popular FAILED (HTTPError: HTTP Error 429: Too Many Requests); r/memes FAILED (HTTPError: HTTP Error 429: Too Many Requests); r/funny FAILED (HTTPError: HTTP Error 429: Too Many Requests)"
+  },
+  {
+   "platform": "google_trends",
+   "status": "OK \u2014 10 trending US searches (RSS)"
+  },
+  {
+   "platform": "linkedin",
+   "status": "LIMITED \u2014 3 LinkedIn News editor-pick posts (no public trending feed or metrics exist)"
+  },
+  {
+   "platform": "facebook",
+   "status": "BLOCKED \u2014 facebook: login/app shell, no public items served; instagram: login/app shell, no public items served. No public anonymous trending surface exists post-CrowdTangle."
+  },
+  {
+   "platform": "instagram",
+   "status": "Same Meta surface as Facebook \u2014 see above."
+  },
+  {
+   "platform": "memes",
+   "status": "OK \u2014 12 meme entries from Know Your Meme front page"
+  }
+ ],
+ "items": [
+  {
+   "platform": "tiktok",
+   "title": "Is it Christmas yet?? Waiting for it to snow like this again!!!",
+   "url": "https://www.tiktok.com/@_mamy_22/video/7710083496303267102",
+   "rank": 3,
+   "list_size": 30,
+   "author": "@_mamy_22",
+   "summary_src": "Sound: original sound - amonggmyswan.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 4600000,
+    "likes": 1300000,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710083496303267102.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710083496303267102?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 93.1,
+    "_velocity": 93.3,
+    "_engagement_pct": 96.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 75.2,
+   "tier": "Viral",
+   "why": [],
+   "uid": "c838a5625a9d"
+  },
+  {
+   "platform": "google_trends",
+   "title": "carolina panthers",
+   "url": "https://trends.google.com/trending?geo=US&search=carolina%20panthers",
+   "rank": 2,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Derrick Henry injury update: Latest news on Ravens RB\u2019s status in Week 11 game (via Yahoo Sports)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 10000,
+    "news_url": "https://sports.yahoo.com/articles/derrick-henry-injury-latest-news-210631350.html",
+    "news_title": "Derrick Henry injury update: Latest news on Ravens RB\u2019s status in Week 11 game",
+    "news_source": "Yahoo Sports",
+    "_group_size": 10,
+    "_reach_pct": 100.0,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 74.0,
+   "tier": "Viral",
+   "why": [],
+   "uid": "31bbe72ca9f3"
+  },
+  {
+   "platform": "tiktok",
+   "title": "#targetaudience #luxery #money #rich #Lifestyle",
+   "url": "https://www.tiktok.com/@highjack905/video/7691135960544808222",
+   "rank": 4,
+   "list_size": 30,
+   "author": "@highjack905",
+   "summary_src": "Sound: original sound - marufffx.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 4400000,
+    "likes": 1100000,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7691135960544808222.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7691135960544808222?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 89.7,
+    "_velocity": 90.0,
+    "_engagement_pct": 93.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 72.5,
+   "tier": "Viral",
+   "why": [],
+   "uid": "2582c2d7ad94"
+  },
+  {
+   "platform": "tiktok",
+   "title": "FINALLY trying the lunch in my city trend: All Indian Sweets & Snacks did NOT disappoint \ud83d\ude42\u200d\u2194\ufe0f\ud83d\udd25 #indianfood #lunchinmycity #mukbang #eatwithme #southbay",
+   "url": "https://www.tiktok.com/@cabreranali/video/7692117159719324941",
+   "rank": 1,
+   "list_size": 30,
+   "author": "@cabreranali",
+   "summary_src": "Sound: original sound - cabreranali.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 19300000,
+    "likes": 1900000,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7692117159719324941.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7692117159719324941?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 58.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 71.7,
+   "tier": "Viral",
+   "why": [],
+   "uid": "e922c9190906"
+  },
+  {
+   "platform": "youtube",
+   "title": "Anuel AA | SE TOCO EL T*TITO CON MI GL*CK (Video Oficial)",
+   "url": "https://www.youtube.com/watch?v=1lOvAvBlzSM",
+   "rank": 4,
+   "list_size": 50,
+   "author": "Anuel AA",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 5590000,
+    "likes": 259000,
+    "comments": 15900,
+    "image": "https://i.ytimg.com/vi/1lOvAvBlzSM/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 96.6,
+    "_returning": true,
+    "_velocity": 89.9,
+    "_engagement_pct": 75.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 71.4,
+   "tier": "Viral",
+   "why": [],
+   "uid": "40240e2adfca"
+  },
+  {
+   "platform": "google_trends",
+   "title": "nfl standings cowboys",
+   "url": "https://trends.google.com/trending?geo=US&search=nfl%20standings%20cowboys",
+   "rank": 1,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Man dies days after fight at Dallas Cowboys game (via FOX 4 News Dallas-Fort Worth)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 5000,
+    "news_url": "https://www.fox4news.com/news/man-dies-days-after-fight-dallas-cowboys-game",
+    "news_title": "Man dies days after fight at Dallas Cowboys game",
+    "news_source": "FOX 4 News Dallas-Fort Worth",
+    "_group_size": 10,
+    "_reach_pct": 88.9,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 71.1,
+   "tier": "Viral",
+   "why": [],
+   "uid": "c6298031782f"
+  },
+  {
+   "platform": "x",
+   "title": "DK Metcalf",
+   "url": "https://twitter.com/search?q=DK%20Metcalf",
+   "rank": 1,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 70.0,
+   "tier": "Viral",
+   "why": [],
+   "uid": "ce295a8df347"
+  },
+  {
+   "platform": "memes",
+   "title": "Frutiger Aero",
+   "url": "https://knowyourmeme.com/memes/cultures/frutiger-aero",
+   "rank": 1,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/048/397/Untitled_Design_(10).png",
+    "_group_size": 12,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 96.4,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "df8544286836"
+  },
+  {
+   "platform": "linkedin",
+   "title": "It's Anthropic IPO day! I\u2019ve been covering technology since before Facebook existed",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7529227828572389378-0xHM",
+   "rank": 1,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "It's Anthropic IPO day! I\u2019ve been covering technology since before Facebook existed. One thing I\u2019ve learned: we\u2019re much better at recognizing when something big is happening than understanding what it will mean. Anthropic\u2019s IPO is one of those moments. There\u2019s an enormous number attached to it, and everyone is trying to explain what that number tells us about the future. Seems like a good day to\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 3,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 96.4,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "f692c9a9be03"
+  },
+  {
+   "platform": "x",
+   "title": "Steelers",
+   "url": "https://twitter.com/search?q=Steelers",
+   "rank": 2,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 97.4,
+    "_velocity": 98.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 68.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "740ab194e9da"
+  },
+  {
+   "platform": "x",
+   "title": "Panthers",
+   "url": "https://twitter.com/search?q=Panthers",
+   "rank": 6,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 87.2,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 68.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "0caaa25e4cc8"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 Is The Worst...",
+   "url": "https://www.youtube.com/watch?v=ub7aZWE94Cs",
+   "rank": 6,
+   "list_size": 50,
+   "author": "MeatCanyon",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 2060000,
+    "likes": 106000,
+    "comments": 7880,
+    "image": "https://i.ytimg.com/vi/ub7aZWE94Cs/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 79.3,
+    "_velocity": 90.0,
+    "_engagement_pct": 86.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 67.5,
+   "tier": "Rising",
+   "why": [],
+   "uid": "d50c45744cbf"
+  },
+  {
+   "platform": "x",
+   "title": "Rodgers",
+   "url": "https://twitter.com/search?q=Rodgers",
+   "rank": 3,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 94.9,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 67.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "d8a7fb4543f9"
+  },
+  {
+   "platform": "tiktok",
+   "title": "NYC at 7PM from Roosevelt Tram \ud83c\udf03 worth it? #nycnight #rooseveltislandtram #nyc #queensborobridge #nycatnight",
+   "url": "https://www.tiktok.com/@andy.chong878/video/7694821027443969293",
+   "rank": 2,
+   "list_size": 30,
+   "author": "@andy.chong878",
+   "summary_src": "Sound: original sound - maxshopee1.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 5200000,
+    "likes": 380300,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7694821027443969293.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7694821027443969293?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 96.6,
+    "_velocity": 96.7,
+    "_engagement_pct": 41.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 66.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "31ad56a1f735"
+  },
+  {
+   "platform": "x",
+   "title": "Eagles",
+   "url": "https://twitter.com/search?q=Eagles",
+   "rank": 4,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 92.3,
+    "_velocity": 94.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.8,
+   "tier": "Rising",
+   "why": [],
+   "uid": "9956e2794e69"
+  },
+  {
+   "platform": "memes",
+   "title": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "url": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+   "rank": 2,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/792/husscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 90.9,
+    "_returning": true,
+    "_velocity": 94.6,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.5,
+   "tier": "Rising",
+   "why": [],
+   "uid": "f44ae640e317"
+  },
+  {
+   "platform": "youtube",
+   "title": "If You Steal a Car in GTA 6, I\u2019ll Pay For It!",
+   "url": "https://www.youtube.com/watch?v=Ra6sNe8s2Hc",
+   "rank": 3,
+   "list_size": 50,
+   "author": "MrBeast Gaming",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 7740000,
+    "likes": 115000,
+    "comments": 4670,
+    "image": "https://i.ytimg.com/vi/Ra6sNe8s2Hc/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 100.0,
+    "_velocity": 96.0,
+    "_engagement_pct": 31.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "f995681b59a4"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Welcome to the United States of America\ud83c\uddfa\ud83c\uddf8 Just 1 week until America\u2019s 250th Birthday! \ud83c\udf89\u2728 From spectacular fireworks and patriotic celebrations to parades, concerts, festivals and special events across the country, it\u2019s one of the most exciting times to visit the USA\u2764\ufe0f\ud83e\udd0d\ud83d\udc99 Now step into New York City \ud83d\uddfd\u2728 The city that never sleeps, where iconic landmarks, incredible architecture and unforgettable energy come together around every corner \ud83d\udccd10 Must-Visit Locations in NYC 1\ufe0f\u20e3 Statue of Liberty \ud83d\uddfd The ultimate symbol of freedom and one of America\u2019s most famous landmarks 2\ufe0f\u20e3 Central Park \ud83c\udf33 Escape the city\u2019s hustle with beautiful paths, lakes, and iconic views 3\ufe0f\u20e3 Times Square \u2728 Bright lights, giant billboards and nonstop energy day and night 4\ufe0f\u20e3 Brooklyn Bridge \ud83c\udf09 Walk across for breathtakin\u2026",
+   "url": "https://www.tiktok.com/@usatravelvideo0/video/7699846733886459166",
+   "rank": 6,
+   "list_size": 30,
+   "author": "@usatravelvideo0",
+   "summary_src": "Sound: original sound - lk_music88.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 2700000,
+    "likes": 332200,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7699846733886459166.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7699846733886459166?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 82.8,
+    "_returning": true,
+    "_velocity": 86.1,
+    "_engagement_pct": 72.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "5f1328c12f1f"
+  },
+  {
+   "platform": "x",
+   "title": "Wester",
+   "url": "https://twitter.com/search?q=Wester",
+   "rank": 5,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 89.7,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 64.4,
+   "tier": "Rising",
+   "why": [],
+   "uid": "2a6bec6df27d"
+  },
+  {
+   "platform": "youtube",
+   "title": "The GTA 6 backlash is getting out of hand..",
+   "url": "https://www.youtube.com/watch?v=4RqYHJmmmuw",
+   "rank": 14,
+   "list_size": 50,
+   "author": "Asmongold TV",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3810000,
+    "likes": 81500,
+    "comments": 23200,
+    "image": "https://i.ytimg.com/vi/4RqYHJmmmuw/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 93.1,
+    "_velocity": 74.0,
+    "_engagement_pct": 58.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 62.8,
+   "tier": "Rising",
+   "why": [],
+   "uid": "6d17ff720a52"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Cookie fries & dip \ud83d\ude2e\u200d\ud83d\udca8 Recipe in my Link\ud83c\udf34 Each one has golden, buttery edges, a soft, chewy middle, and melty chocolate in every bite. Pile them on a plate, put the dip in the middle, and watch how fast they go. #cookies #cookiefries #thanksgivingdessert #cookierecipe",
+   "url": "https://www.tiktok.com/@badbatchbaking/video/7710400735296474381",
+   "rank": 7,
+   "list_size": 30,
+   "author": "@badbatchbaking",
+   "summary_src": "Sound: original sound - badbatchbaking.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 1800000,
+    "likes": 178300,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710400735296474381.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710400735296474381?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 79.3,
+    "_returning": true,
+    "_velocity": 87.3,
+    "_engagement_pct": 62.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 62.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "13cc7e2bc891"
+  },
+  {
+   "platform": "x",
+   "title": "Naruto",
+   "url": "https://twitter.com/search?q=Naruto",
+   "rank": 7,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 84.6,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "7285a7fd2d73"
+  },
+  {
+   "platform": "memes",
+   "title": "Klaud Live Slug Reaction",
+   "url": "https://knowyourmeme.com/memes/klaud-live-slug-reaction",
+   "rank": 3,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/039/674/cover6.jpg",
+    "_group_size": 12,
+    "_reach_pct": 81.8,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "557919146d77"
+  },
+  {
+   "platform": "x",
+   "title": "Titans",
+   "url": "https://twitter.com/search?q=Titans",
+   "rank": 8,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 82.1,
+    "_velocity": 86.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 60.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "4b54ce51bb09"
+  },
+  {
+   "platform": "youtube",
+   "title": "CG5 - I'm The Big Bad (Calling All Villains Song Animation)",
+   "url": "https://www.youtube.com/watch?v=nG5Bg9FF3WQ",
+   "rank": 22,
+   "list_size": 50,
+   "author": "CG5",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 1290000,
+    "likes": 68400,
+    "comments": 5310,
+    "image": "https://i.ytimg.com/vi/nG5Bg9FF3WQ/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 75.9,
+    "_returning": true,
+    "_velocity": 60.4,
+    "_engagement_pct": 89.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 59.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f06eedcb4a59"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Video by @user518302013",
+   "url": "https://www.tiktok.com/@user518302013/video/7698512926696656159",
+   "rank": 10,
+   "list_size": 30,
+   "author": "@user518302013",
+   "summary_src": "Sound: original sound - wispccore.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 622100,
+    "likes": 115000,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7698512926696656159.webp",
+    "embed": "https://www.tiktok.com/player/v1/7698512926696656159?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 69.0,
+    "_velocity": 70.0,
+    "_engagement_pct": 89.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 59.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e674e1c0f19f"
+  },
+  {
+   "platform": "x",
+   "title": "Luffy",
+   "url": "https://twitter.com/search?q=Luffy",
+   "rank": 9,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 79.5,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "80a49098516a"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Welcome to the United States of America\ud83c\uddfa\ud83c\uddf8 Just 1 week until America\u2019s 250th Birthday! \ud83c\udf89\u2728 From spectacular fireworks and patriotic celebrations to parades, concerts, festivals and special events across the country, it\u2019s one of the most exciting times to visit the USA\u2764\ufe0f\ud83e\udd0d\ud83d\udc99 Now step into New York City \ud83d\uddfd\u2728 The city that never sleeps, where iconic landmarks, incredible architecture and unforgettable energy come together around every corner \ud83d\udccd10 Must-Visit Locations in NYC 1\ufe0f\u20e3 Statue of Liberty \ud83d\uddfd The ultimate symbol of freedom and one of America\u2019s most famous landmarks 2\ufe0f\u20e3 Central Park \ud83c\udf33 Escape the city\u2019s hustle with beautiful paths, lakes, and iconic views 3\ufe0f\u20e3 Times Square \u2728 Bright lights, giant billboards and nonstop energy day and night 4\ufe0f\u20e3 Brooklyn Bridge \ud83c\udf09 Walk across for breathtakin\u2026",
+   "url": "https://www.tiktok.com/@usatravelvideo0/video/7680952424529497375",
+   "rank": 8,
+   "list_size": 30,
+   "author": "@usatravelvideo0",
+   "summary_src": "Sound: original sound - travelusa_withme.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 1500000,
+    "likes": 134900,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7680952424529497375.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7680952424529497375?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 75.9,
+    "_returning": true,
+    "_velocity": 82.6,
+    "_engagement_pct": 55.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2a16dcaff2e5"
+  },
+  {
+   "platform": "youtube",
+   "title": "Does GTA 6 Live Up to the Hype",
+   "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM",
+   "rank": 17,
+   "list_size": 50,
+   "author": "penguinz0",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3470000,
+    "likes": 78700,
+    "comments": 13100,
+    "image": "https://i.ytimg.com/vi/Bhti3dZCtXM/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 89.7,
+    "_returning": true,
+    "_velocity": 67.9,
+    "_engagement_pct": 48.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5e822eb0339f"
+  },
+  {
+   "platform": "tiktok",
+   "title": "don't forget this step #growontiktok #howtogoviral #smallcreator #microinfluencertips #engagement",
+   "url": "https://www.tiktok.com/@susanscontentt/video/7695605474674117919",
+   "rank": 5,
+   "list_size": 30,
+   "author": "@susanscontentt",
+   "summary_src": "Sound: original sound - susanscontentt.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3000000,
+    "likes": 141700,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7695605474674117919.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7695605474674117919?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 86.2,
+    "_velocity": 86.7,
+    "_engagement_pct": 31.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5e396b044049"
+  },
+  {
+   "platform": "x",
+   "title": "Joe Milton",
+   "url": "https://twitter.com/search?q=Joe%20Milton",
+   "rank": 10,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 76.9,
+    "_velocity": 82.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "511936093af6"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 | FULL GAME | PART 1",
+   "url": "https://www.youtube.com/watch?v=AITUq3aW_8w",
+   "rank": 11,
+   "list_size": 50,
+   "author": "CaseOh",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 2370000,
+    "likes": 54300,
+    "comments": 3870,
+    "image": "https://i.ytimg.com/vi/AITUq3aW_8w/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 82.8,
+    "_velocity": 80.0,
+    "_engagement_pct": 41.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "96cf26ba1076"
+  },
+  {
+   "platform": "memes",
+   "title": "Absolute Cinema",
+   "url": "https://knowyourmeme.com/memes/absolute-cinema",
+   "rank": 4,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/047/133/cover1.jpg",
+    "_group_size": 12,
+    "_reach_pct": 72.7,
+    "_velocity": 85.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c7c235f6defc"
+  },
+  {
+   "platform": "youtube",
+   "title": "Quando Rondo -  HEAD GONE [Official Video]",
+   "url": "https://www.youtube.com/watch?v=p8i5SiUrpjg",
+   "rank": 20,
+   "list_size": 50,
+   "author": "Quando Rondo",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 928000,
+    "likes": 48400,
+    "comments": 2810,
+    "image": "https://i.ytimg.com/vi/p8i5SiUrpjg/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 69.0,
+    "_returning": true,
+    "_velocity": 63.0,
+    "_engagement_pct": 82.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "86042534c4c7"
+  },
+  {
+   "platform": "google_trends",
+   "title": "jags",
+   "url": "https://trends.google.com/trending?geo=US&search=jags",
+   "rank": 7,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Inactives: Who's in, who's out for Giants vs. Jaguars (via Giants.com)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 2000,
+    "news_url": "https://www.giants.com/news/inactives-who-s-in-who-s-out-for-giants-vs-jaguars",
+    "news_title": "Inactives: Who's in, who's out for Giants vs. Jaguars",
+    "news_source": "Giants.com",
+    "_group_size": 10,
+    "_reach_pct": 77.8,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "32a9199396fb"
+  },
+  {
+   "platform": "x",
+   "title": "Saints",
+   "url": "https://twitter.com/search?q=Saints",
+   "rank": 11,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 74.4,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "df4b0c918985"
+  },
+  {
+   "platform": "x",
+   "title": "#HereWeGo",
+   "url": "https://twitter.com/search?q=#HereWeGo",
+   "rank": 12,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 71.8,
+    "_velocity": 78.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7f3683af9f44"
+  },
+  {
+   "platform": "google_trends",
+   "title": "ravens score",
+   "url": "https://trends.google.com/trending?geo=US&search=ravens%20score",
+   "rank": 5,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Ravens vs. Panthers (22 Nov, 2026) Live Score (via ESPN)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 2000,
+    "news_url": "https://www.espn.co.uk/nfl/game?gameId=401873068",
+    "news_title": "Ravens vs. Panthers (22 Nov, 2026) Live Score",
+    "news_source": "ESPN",
+    "_group_size": 10,
+    "_reach_pct": 66.7,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "94170c11e07e"
+  },
+  {
+   "platform": "google_trends",
+   "title": "nfl standings lions",
+   "url": "https://trends.google.com/trending?geo=US&search=nfl%20standings%20lions",
+   "rank": 3,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "NFL Power Rankings: Stacking all 32 teams for Week 11, plus non-QB MVPs (via ESPN)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 2000,
+    "news_url": "https://www.espn.com/nfl/story/_/id/50503226/nfl-power-rankings-week-11-non-quarterback-mvps-midseason",
+    "news_title": "NFL Power Rankings: Stacking all 32 teams for Week 11, plus non-QB MVPs",
+    "news_source": "ESPN",
+    "_group_size": 10,
+    "_reach_pct": 44.4,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 53.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "73d89b3000a3"
+  },
+  {
+   "platform": "tiktok",
+   "title": "#xyzbca #CityTasteTest #fyp #real",
+   "url": "https://www.tiktok.com/@33clhz/video/7700662625599835406",
+   "rank": 11,
+   "list_size": 30,
+   "author": "@33clhz",
+   "summary_src": "Sound: original sound - nerdiest.prude.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 578600,
+    "likes": 60600,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7700662625599835406.webp",
+    "embed": "https://www.tiktok.com/player/v1/7700662625599835406?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 65.5,
+    "_velocity": 66.7,
+    "_engagement_pct": 69.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c7bb27d4103a"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Canes vs who \ud83d\udc40 #umiami #universityofmiami #collegegameday #gocanes",
+   "url": "https://www.tiktok.com/@univmiami/video/7710660581480500510",
+   "rank": 9,
+   "list_size": 30,
+   "author": "@univmiami",
+   "summary_src": "Sound: original sound - univmiami.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 946500,
+    "likes": 74000,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710660581480500510.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710660581480500510?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 72.4,
+    "_velocity": 73.3,
+    "_engagement_pct": 48.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4d04ca18a118"
+  },
+  {
+   "platform": "x",
+   "title": "Swift",
+   "url": "https://twitter.com/search?q=Swift",
+   "rank": 13,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 69.2,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b41413f1121b"
+  },
+  {
+   "platform": "youtube",
+   "title": "Breeding YouTuber Trauma with my \ud83c\udf55FNAF QUIZ\ud83c\udf55",
+   "url": "https://www.youtube.com/watch?v=CrIJh2n1po8",
+   "rank": 21,
+   "list_size": 50,
+   "author": "RadicalSoda",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 405000,
+    "likes": 24700,
+    "comments": 1710,
+    "image": "https://i.ytimg.com/vi/CrIJh2n1po8/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 55.2,
+    "_velocity": 60.0,
+    "_engagement_pct": 93.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5d105569c0bd"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Houston\u2019s freshman QB couldn\u2019t believe he was talking to THE Champ Bailey \ud83e\udd23\ud83e\udd1d #cfb #CollegeFootball #houston",
+   "url": "https://www.tiktok.com/@tntsportsus/video/7710783955007573279",
+   "rank": 12,
+   "list_size": 30,
+   "author": "@tntsportsus",
+   "summary_src": "Sound: original sound - tntsportsus.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 348100,
+    "likes": 51100,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710783955007573279.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710783955007573279?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 62.1,
+    "_velocity": 63.3,
+    "_engagement_pct": 75.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8adcb364c133"
+  },
+  {
+   "platform": "youtube",
+   "title": "SIDEMEN AMONG US GTA 6 EDITION",
+   "url": "https://www.youtube.com/watch?v=vunYsm7gV9s",
+   "rank": 19,
+   "list_size": 50,
+   "author": "MoreSidemen",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 1270000,
+    "likes": 32700,
+    "comments": 1430,
+    "image": "https://i.ytimg.com/vi/vunYsm7gV9s/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 72.4,
+    "_velocity": 64.0,
+    "_engagement_pct": 55.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c6d1d197b822"
+  },
+  {
+   "platform": "memes",
+   "title": "Girl With Mans Hand Over Mouth  2",
+   "url": "https://knowyourmeme.com/memes/girl-with-mans-hand-over-mouth--2",
+   "rank": 5,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/054/209/cover7.jpg",
+    "_group_size": 12,
+    "_reach_pct": 63.6,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a13274dfde38"
+  },
+  {
+   "platform": "x",
+   "title": "Spencer Anderson",
+   "url": "https://twitter.com/search?q=Spencer%20Anderson",
+   "rank": 14,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 66.7,
+    "_velocity": 74.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 51.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "98b63f546c8d"
+  },
+  {
+   "platform": "google_trends",
+   "title": "jeffery simmons",
+   "url": "https://trends.google.com/trending?geo=US&search=jeffery%20simmons",
+   "rank": 4,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Chicago Bears live updates: Bears to host New Orleans Saints at Soldier Field Sunday (via ABC7 Chicago)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 2000,
+    "news_url": "https://abc7chicago.com/live-updates/chicago-bears-live-updates-latest-news-football-season-illinois-indiana-lawmakers-battle-site-build-new-stadium/20060646/",
+    "news_title": "Chicago Bears live updates: Bears to host New Orleans Saints at Soldier Field Sunday",
+    "news_source": "ABC7 Chicago",
+    "_group_size": 10,
+    "_reach_pct": 55.6,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 51.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8b3737a17535"
+  },
+  {
+   "platform": "linkedin",
+   "title": "Stanford University has long promised it can turn exceptional young people into world-changing founders",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7528087249754763264-Jw67",
+   "rank": 2,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "Stanford University has long promised it can turn exceptional young people into world-changing founders. This promise at the center of a major perception of success--and it defines the path of many of the people I've written about. Stanford's own Theo Baker joined me this week to talk about what they\u2019re taught to value and excuse in pursuit of that success. Theo arrived on campus hoping to become\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 3,
+    "_reach_pct": 50.0,
+    "_returning": true,
+    "_velocity": 93.6,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 50.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7d6482e1c9ef"
+  },
+  {
+   "platform": "x",
+   "title": "Tom Jackson",
+   "url": "https://twitter.com/search?q=Tom%20Jackson",
+   "rank": 15,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 64.1,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 50.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0b75ba5f7ccf"
+  },
+  {
+   "platform": "youtube",
+   "title": "\ud83c\udf34\ud83e\udd65 EPISODE 23 TRAILER \ud83e\udd65\ud83c\udf34 Disventure Camp 5: Fans vs Favorites.",
+   "url": "https://www.youtube.com/watch?v=19Xy0p6gfLk",
+   "rank": 8,
+   "list_size": 50,
+   "author": "Odd Nation Cartoons",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 82300,
+    "likes": 5130,
+    "comments": 511,
+    "image": "https://i.ytimg.com/vi/19Xy0p6gfLk/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 24.1,
+    "_velocity": 86.0,
+    "_engagement_pct": 96.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "dabc30666f2d"
+  },
+  {
+   "platform": "x",
+   "title": "#Bears",
+   "url": "https://twitter.com/search?q=#Bears",
+   "rank": 16,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 61.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "cac2caa85883"
+  },
+  {
+   "platform": "memes",
+   "title": "No Signal Trend",
+   "url": "https://knowyourmeme.com/memes/no-signal-trend",
+   "rank": 6,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/534/nosignalcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 54.5,
+    "_velocity": 75.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "028dfcb73459"
+  },
+  {
+   "platform": "youtube",
+   "title": "BEATING GTA 6 *FINALE*",
+   "url": "https://www.youtube.com/watch?v=dSDUAAr-w_g",
+   "rank": 23,
+   "list_size": 50,
+   "author": "Kai Cenat Live",
+   "summary_src": "People & Blogs video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 2910000,
+    "likes": 23500,
+    "comments": 544,
+    "image": "https://i.ytimg.com/vi/dSDUAAr-w_g/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 86.2,
+    "_velocity": 56.0,
+    "_engagement_pct": 17.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ec66bb87a21b"
+  },
+  {
+   "platform": "x",
+   "title": "Cam Ward",
+   "url": "https://twitter.com/search?q=Cam%20Ward",
+   "rank": 17,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 59.0,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5ce29ce0761c"
+  },
+  {
+   "platform": "youtube",
+   "title": "Plies - \"I Went\" (Official Music Video)",
+   "url": "https://www.youtube.com/watch?v=frZtBaLdis0",
+   "rank": 24,
+   "list_size": 50,
+   "author": "PliesWorld",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 337000,
+    "likes": 14200,
+    "comments": 948,
+    "image": "https://i.ytimg.com/vi/frZtBaLdis0/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 48.3,
+    "_returning": true,
+    "_velocity": 61.6,
+    "_engagement_pct": 72.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "87a6a890eb0f"
+  },
+  {
+   "platform": "x",
+   "title": "Kellen Moore",
+   "url": "https://twitter.com/search?q=Kellen%20Moore",
+   "rank": 18,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 56.4,
+    "_velocity": 66.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "03618909b3d4"
+  },
+  {
+   "platform": "youtube",
+   "title": "Family Time - Steam Gameplay Trailer",
+   "url": "https://www.youtube.com/watch?v=HlhBZvKChWU",
+   "rank": 5,
+   "list_size": 50,
+   "author": "sgthale - Indie Dev!",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 44100,
+    "likes": 9600,
+    "comments": 662,
+    "image": "https://i.ytimg.com/vi/HlhBZvKChWU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 6.9,
+    "_velocity": 92.0,
+    "_engagement_pct": 100.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 45.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "bfb84400e0d1"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Video by @sanazmataji",
+   "url": "https://www.tiktok.com/@sanazmataji/video/7696604551842909454",
+   "rank": 13,
+   "list_size": 30,
+   "author": "@sanazmataji",
+   "summary_src": "Sound: original sound - iamdrya.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 316500,
+    "likes": 13700,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7696604551842909454.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7696604551842909454?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 58.6,
+    "_returning": true,
+    "_velocity": 76.0,
+    "_engagement_pct": 27.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 45.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2cef70854d98"
+  },
+  {
+   "platform": "x",
+   "title": "#DEATHBATTLE",
+   "url": "https://twitter.com/search?q=#DEATHBATTLE",
+   "rank": 19,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 53.8,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 44.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f5d21d4cdc78"
+  },
+  {
+   "platform": "x",
+   "title": "Dolphins",
+   "url": "https://twitter.com/search?q=Dolphins",
+   "rank": 23,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 43.6,
+    "_velocity": 56.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 44.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1a1f2f242856"
+  },
+  {
+   "platform": "youtube",
+   "title": "IT'S HEIST TIME | Grand Theft Auto 6 - Part 4",
+   "url": "https://www.youtube.com/watch?v=etycvxXlTSc",
+   "rank": 25,
+   "list_size": 50,
+   "author": "jacksepticeye",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 370000,
+    "likes": 10800,
+    "comments": 1130,
+    "image": "https://i.ytimg.com/vi/etycvxXlTSc/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 51.7,
+    "_velocity": 52.0,
+    "_engagement_pct": 65.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 44.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "59ee972e800f"
+  },
+  {
+   "platform": "youtube",
+   "title": "What is the Most Toxic Pokemon Strategy?",
+   "url": "https://www.youtube.com/watch?v=621lrISdNi8",
+   "rank": 29,
+   "list_size": 50,
+   "author": "WolfeyVGC",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 575000,
+    "likes": 14900,
+    "comments": 1250,
+    "image": "https://i.ytimg.com/vi/621lrISdNi8/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 58.6,
+    "_velocity": 44.0,
+    "_engagement_pct": 62.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "342d935e0fb7"
+  },
+  {
+   "platform": "x",
+   "title": "George Pickens",
+   "url": "https://twitter.com/search?q=George%20Pickens",
+   "rank": 20,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 51.3,
+    "_velocity": 62.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "45a6d0159dba"
+  },
+  {
+   "platform": "memes",
+   "title": "Has Anyone Really Been Far Even As Decided To Use Even Go Want To Do Look More Like",
+   "url": "https://knowyourmeme.com/memes/has-anyone-really-been-far-even-as-decided-to-use-even-go-want-to-do-look-more-like",
+   "rank": 7,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/000/475/HasANyone.jpg",
+    "_group_size": 12,
+    "_reach_pct": 45.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a02f88843727"
+  },
+  {
+   "platform": "x",
+   "title": "Josh Allen",
+   "url": "https://twitter.com/search?q=Josh%20Allen",
+   "rank": 21,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 48.7,
+    "_velocity": 60.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 42.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "17cacce30e2a"
+  },
+  {
+   "platform": "youtube",
+   "title": "DO NOT TRUST PINKIE PIE IN ROBLOX!",
+   "url": "https://www.youtube.com/watch?v=SE760X7Vzic",
+   "rank": 27,
+   "list_size": 50,
+   "author": "ItsFunneh",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 332000,
+    "likes": 11300,
+    "comments": 1350,
+    "image": "https://i.ytimg.com/vi/SE760X7Vzic/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 44.8,
+    "_velocity": 48.0,
+    "_engagement_pct": 69.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 41.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ffff4317c662"
+  },
+  {
+   "platform": "youtube",
+   "title": "Pedro Cap\u00f3, Farruko - Calma Remix (Letra)",
+   "url": "https://www.youtube.com/watch?v=emcIhVR_WhQ",
+   "rank": 18,
+   "list_size": 50,
+   "author": "Unity Vibe",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 834000,
+    "likes": 2150,
+    "comments": 5,
+    "image": "https://i.ytimg.com/vi/emcIhVR_WhQ/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 65.5,
+    "_velocity": 66.0,
+    "_engagement_pct": 6.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 40.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7eae5a0c8343"
+  },
+  {
+   "platform": "x",
+   "title": "Shough",
+   "url": "https://twitter.com/search?q=Shough",
+   "rank": 22,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 46.2,
+    "_velocity": 58.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 40.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4f289d306f5c"
+  },
+  {
+   "platform": "memes",
+   "title": "Nvidia Ceo Jensen Huang Chinese Spy Cheating Controversy",
+   "url": "https://knowyourmeme.com/memes/events/nvidia-ceo-jensen-huang-chinese-spy-cheating-controversy",
+   "rank": 8,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/742/honeypottedcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 36.4,
+    "_returning": true,
+    "_velocity": 68.9,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3df1dd2a7318"
+  },
+  {
+   "platform": "youtube",
+   "title": "One Last Breath (Remastered 2026)",
+   "url": "https://www.youtube.com/watch?v=CnO_eCzoVsg",
+   "rank": 12,
+   "list_size": 50,
+   "author": "Creed - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 295000,
+    "likes": 2870,
+    "comments": 33,
+    "image": "https://i.ytimg.com/vi/CnO_eCzoVsg/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 37.9,
+    "_returning": true,
+    "_velocity": 86.8,
+    "_engagement_pct": 24.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3c08cdb4cf8c"
+  },
+  {
+   "platform": "tiktok",
+   "title": "#hairlighlights #blondhighlights\ud83e\udd29\ud83d\ude0d #mosaicsalonandboutique #hairsalonlasvegas #haircare",
+   "url": "https://www.tiktok.com/@brenscommunity/video/7683934632454278413",
+   "rank": 19,
+   "list_size": 30,
+   "author": "@brenscommunity",
+   "summary_src": "Sound: original sound - brenscommunity.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 95700,
+    "likes": 15600,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7683934632454278413.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7683934632454278413?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 37.9,
+    "_velocity": 40.0,
+    "_engagement_pct": 82.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "cfd3a13737d7"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Welcome to the United States of America Just 1 week until America's 250th Birthday! From spectacular fireworks and patriotic celebrations to parades, concerts, festivals and special events across the country, it's one of the most exciting times to visit the USA Now step into New York City The city that never sleeps, where iconic landmarks, incredible architecture and unforgettable energy come together around every corner 10 Must-Visit Locations in NYC 1 Statue of Liberty The ultimate symbol of freedom and one of America's most famous landmarks with beautiful paths, lakes, and iconic views 3 Times Square Bright lights, giant billboards and nonstop energy day and night 4 Brooklyn Bridge Walk across for breathtaking skyline views and unforgettable photos 5 Empire State Building Experience one\u2026",
+   "url": "https://www.tiktok.com/@ophia.roserose/video/7703050842051579158",
+   "rank": 16,
+   "list_size": 30,
+   "author": "@ophia.roserose",
+   "summary_src": "Sound: original sound - travelusa_withme.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 209400,
+    "likes": 18300,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7703050842051579158.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7703050842051579158?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 48.3,
+    "_velocity": 50.0,
+    "_engagement_pct": 51.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "715be1bfeb92"
+  },
+  {
+   "platform": "youtube",
+   "title": "Heal: A Princess of Wales Special | Official Trailer | NBC",
+   "url": "https://www.youtube.com/watch?v=3aUdjso171Q",
+   "rank": 2,
+   "list_size": 50,
+   "author": "NBC",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 140000,
+    "likes": 1110,
+    "comments": 89,
+    "image": "https://i.ytimg.com/vi/3aUdjso171Q/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 31.0,
+    "_velocity": 98.0,
+    "_engagement_pct": 20.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "cf3b3e29345b"
+  },
+  {
+   "platform": "x",
+   "title": "Will Lee",
+   "url": "https://twitter.com/search?q=Will%20Lee",
+   "rank": 27,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 33.3,
+    "_velocity": 48.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 38.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6ca0760b87c6"
+  },
+  {
+   "platform": "x",
+   "title": "Bucky Irving",
+   "url": "https://twitter.com/search?q=Bucky%20Irving",
+   "rank": 24,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 41.0,
+    "_velocity": 54.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f2c7b5cff31e"
+  },
+  {
+   "platform": "google_trends",
+   "title": "jonah coleman",
+   "url": "https://trends.google.com/trending?geo=US&search=jonah%20coleman",
+   "rank": 6,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Two UW products among favorites for NFL\u2019s Offensive Rookie of the Year (via Seattle Sports)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://sports.mynorthwest.com/ncaa/uw/two-uw-huskies-among-favorites-for-nfls-offensive-rookie-of-the-year",
+    "news_title": "Two UW products among favorites for NFL\u2019s Offensive Rookie of the Year",
+    "news_source": "Seattle Sports",
+    "_group_size": 10,
+    "_reach_pct": 22.2,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d461ed3636a4"
+  },
+  {
+   "platform": "youtube",
+   "title": "Top 50 Christmas Songs of All Time \ud83c\udf85\ud83c\udffc Classic Christmas Music with Fireplace \ud83c\udf85\ud83c\udffc Merry Christmas 2027",
+   "url": "https://www.youtube.com/watch?v=qEF9Q0cIjDQ",
+   "rank": 1,
+   "list_size": 50,
+   "author": "Merry Christmas Vibes",
+   "summary_src": "People & Blogs video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 244000,
+    "likes": 412,
+    "comments": 17,
+    "image": "https://i.ytimg.com/vi/qEF9Q0cIjDQ/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 34.5,
+    "_velocity": 100.0,
+    "_engagement_pct": 3.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0872db29e424"
+  },
+  {
+   "platform": "google_trends",
+   "title": "afc playoff picture",
+   "url": "https://trends.google.com/trending?geo=US&search=afc%20playoff%20picture",
+   "rank": 10,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 11 (via NBC Sports)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-11",
+    "news_title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 11",
+    "news_source": "NBC Sports",
+    "_group_size": 10,
+    "_reach_pct": 33.3,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "839910c2544c"
+  },
+  {
+   "platform": "google_trends",
+   "title": "nfl standings miami dolphins",
+   "url": "https://trends.google.com/trending?geo=US&search=nfl%20standings%20miami%20dolphins",
+   "rank": 8,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Miami Dolphins wide receiver Malik Washington moves the chains with one-handed catch on fourth down (via NFL.com)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://www.nfl.com/videos/malik-washington-moves-the-chains-with-one-handed-catch-on-fourth-down",
+    "news_title": "Miami Dolphins wide receiver Malik Washington moves the chains with one-handed catch on fourth down",
+    "news_source": "NFL.com",
+    "_group_size": 10,
+    "_reach_pct": 11.1,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 36.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "28f64baca4b6"
+  },
+  {
+   "platform": "x",
+   "title": "Overshown",
+   "url": "https://twitter.com/search?q=Overshown",
+   "rank": 25,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 38.5,
+    "_velocity": 52.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "adfc718d56f1"
+  },
+  {
+   "platform": "tiktok",
+   "title": "\u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 #\u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 \u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 \u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 \u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 ########\u20bd\u20bd\u20bd\u20bd##\u20bd\u20bd#\u20bd\u20bd#\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd-\u20bd-\u20bd-&79&69_58_68_68'58_58_(&\"6('&(\" &(\"&(\" &+\"&(\" &(\"&+75385856856853753723753753732\u043f\u043b\u043figcigcyifitfgifyifyifyifyifyifyoxgifyofyifyifyifyifyidyofyifyifyiftidtixfyidtdti\u010fydtidditdtidtiirydyyddiydtdthkvhovuocyocyofoychicyicyifyicyicyicyicyifyicyifyifycyixyifyicyicydidyifyifyidtidyicyictuxtxtxtuxtuxgifyif",
+   "url": "https://www.tiktok.com/@bmw00435/video/7698032677114449183",
+   "rank": 15,
+   "list_size": 30,
+   "author": "@bmw00435",
+   "summary_src": "Sound: original sound - _leo2580.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 286300,
+    "likes": 12000,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7698032677114449183.webp",
+    "embed": "https://www.tiktok.com/player/v1/7698032677114449183?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 51.7,
+    "_velocity": 53.3,
+    "_engagement_pct": 24.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2e549fa9c5c0"
+  },
+  {
+   "platform": "memes",
+   "title": "Frutiger Aero Yams",
+   "url": "https://knowyourmeme.com/memes/frutiger-aero-yams",
+   "rank": 9,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/706/faytyrcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 27.3,
+    "_returning": true,
+    "_velocity": 67.2,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "69428704cad9"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Pink tech is taking over my Xmas wishlist rn \ud83d\ude2d\ud83c\udf80\ud83d\udcf1\n More BF finds on my story! \u2764\ufe0f\n #Target #PinkiPad #BlackFridayFinds #AppleFinds #TechTok",
+   "url": "https://www.tiktok.com/@charlottesville227/video/7710423183391870238",
+   "rank": 14,
+   "list_size": 30,
+   "author": "@charlottesville227",
+   "summary_src": "Sound: Sleigh Bells (PhatCap! Trap Remix).",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 303500,
+    "likes": 4600,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710423183391870238.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710423183391870238?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 55.2,
+    "_velocity": 56.7,
+    "_engagement_pct": 13.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5bd40d063940"
+  },
+  {
+   "platform": "youtube",
+   "title": "Michael Bubl\u00e9 - Holly Jolly Christmas (Official Lyric Video)",
+   "url": "https://www.youtube.com/watch?v=FXtPpXbrNkQ",
+   "rank": 15,
+   "list_size": 50,
+   "author": "Michael Bubl\u00e9",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 326000,
+    "likes": 2240,
+    "comments": 112,
+    "image": "https://i.ytimg.com/vi/FXtPpXbrNkQ/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 41.4,
+    "_velocity": 72.0,
+    "_engagement_pct": 13.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0533adb376d9"
+  },
+  {
+   "platform": "x",
+   "title": "#DallasCowboys",
+   "url": "https://twitter.com/search?q=#DallasCowboys",
+   "rank": 26,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 35.9,
+    "_velocity": 50.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7ed617865a65"
+  },
+  {
+   "platform": "youtube",
+   "title": "AVENGERS DOOMSDAY FINAL TRAILER OFFICIAL ANNOUNCEMENT",
+   "url": "https://www.youtube.com/watch?v=YccrPKV0sP8",
+   "rank": 16,
+   "list_size": 50,
+   "author": "Everything Always",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 61500,
+    "likes": 1390,
+    "comments": 262,
+    "image": "https://i.ytimg.com/vi/YccrPKV0sP8/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 17.2,
+    "_velocity": 70.0,
+    "_engagement_pct": 51.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "756d7d61e023"
+  },
+  {
+   "platform": "youtube",
+   "title": "AVENGERS DOOMSDAY FINAL TRAILER & NEW FOOTAGE DATE!",
+   "url": "https://www.youtube.com/watch?v=6mqf8FBibXU",
+   "rank": 13,
+   "list_size": 50,
+   "author": "The Cosmic Wonder",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 64500,
+    "likes": 1090,
+    "comments": 162,
+    "image": "https://i.ytimg.com/vi/6mqf8FBibXU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 20.7,
+    "_velocity": 76.0,
+    "_engagement_pct": 37.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "165a11775956"
+  },
+  {
+   "platform": "youtube",
+   "title": "Christmas Songs Playlist \ud83c\udf85  Top Christmas Songs of All Time Playlist \ud83c\udf84 Best Christmas Music 2027",
+   "url": "https://www.youtube.com/watch?v=UWa8xqMLwhw",
+   "rank": 7,
+   "list_size": 50,
+   "author": "Christmas Songs and Carols - Love to Sing",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 128000,
+    "likes": 387,
+    "comments": 36,
+    "image": "https://i.ytimg.com/vi/UWa8xqMLwhw/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 27.6,
+    "_velocity": 88.0,
+    "_engagement_pct": 10.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "fab1d2925e42"
+  },
+  {
+   "platform": "youtube",
+   "title": "THE GET BACK Trailer- Yella Beezy, Mo3 and Roy Lee (Short Film)",
+   "url": "https://www.youtube.com/watch?v=XRoLVbpRlPk",
+   "rank": 10,
+   "list_size": 50,
+   "author": "Brother Ben X",
+   "summary_src": "",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 38800,
+    "likes": 612,
+    "comments": 90,
+    "image": "https://i.ytimg.com/vi/XRoLVbpRlPk/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 3.4,
+    "_velocity": 82.0,
+    "_engagement_pct": 34.5,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 33.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "cb51ef1587b2"
+  },
+  {
+   "platform": "x",
+   "title": "Bucs",
+   "url": "https://twitter.com/search?q=Bucs",
+   "rank": 28,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 30.8,
+    "_velocity": 46.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8fd520880f52"
+  },
+  {
+   "platform": "youtube",
+   "title": "YFN Lucci - LUV DAT. (feat. Belly Gang Kushington & Breskii) [Official Visualizer]",
+   "url": "https://www.youtube.com/watch?v=zutjNmLhGZs",
+   "rank": 28,
+   "list_size": 50,
+   "author": "YFN Lucci",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 49700,
+    "likes": 2540,
+    "comments": 43,
+    "image": "https://i.ytimg.com/vi/zutjNmLhGZs/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 13.8,
+    "_velocity": 46.0,
+    "_engagement_pct": 79.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6ba45547f0cb"
+  },
+  {
+   "platform": "youtube",
+   "title": "Romeo Santos - You (Letra)",
+   "url": "https://www.youtube.com/watch?v=wePskjEK8t4",
+   "rank": 30,
+   "list_size": 50,
+   "author": "extra Music",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 670000,
+    "likes": 454,
+    "comments": 1,
+    "image": "https://i.ytimg.com/vi/wePskjEK8t4/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 62.1,
+    "_velocity": 42.0,
+    "_engagement_pct": 0.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ac4c594277b5"
+  },
+  {
+   "platform": "google_trends",
+   "title": "carolina panthers game today",
+   "url": "https://trends.google.com/trending?geo=US&search=carolina%20panthers%20game%20today",
+   "rank": 9,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Week 11 Inactives vs. Baltimore: Cornerback Marco Wilson inactive for Ravens game (via Panthers.com)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://www.panthers.com/news/week-11-inactives-vs-baltimore-cornerback-marco-wilson-inactive-for-ravens-game",
+    "news_title": "Week 11 Inactives vs. Baltimore: Cornerback Marco Wilson inactive for Ravens game",
+    "news_source": "Panthers.com",
+    "_group_size": 10,
+    "_reach_pct": 0.0,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 32.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "247e6499b046"
+  },
+  {
+   "platform": "linkedin",
+   "title": "It\u2019s already the middle of November",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7527017014305988608-bQic",
+   "rank": 3,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "It\u2019s already the middle of November. With about six weeks left in the year, what do you still want to make happen? Next week at Office Hours, we\u2019re checking in on the goals we set and getting clear about what deserves our attention now. Maybe there\u2019s something you\u2019re close to finishing. Maybe your priorities have changed, and it\u2019s time to adjust. Come with a goal you want support on. We\u2019ll set\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 3,
+    "_reach_pct": 0.0,
+    "_returning": true,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "159226aa508f"
+  },
+  {
+   "platform": "memes",
+   "title": "We Got X Before Gta 6",
+   "url": "https://knowyourmeme.com/memes/we-got-x-before-gta-6",
+   "rank": 10,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/049/451/we_got_before_GTA_6.jpg",
+    "_group_size": 12,
+    "_reach_pct": 18.2,
+    "_returning": true,
+    "_velocity": 61.5,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 31.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7d0291c81c93"
+  },
+  {
+   "platform": "tiktok",
+   "title": "#\u65e5\u672c\u4e00\u884c\u5217\u304c\u3067\u304d\u308b\u5c4b\u53f0\u30e9\u30fc\u30e1\u30f3 \u30c1\u30e3\u30fc\u30b7\u30e5\u30fc\u9eba (\u00a5950) [\u30c8\u30c3\u30d4\u30f3\u30b0] \u5473\u7389 (\u00a5100) \u7389\u306d\u304e (\u00a550) \u6d77\u82d4 (\u00a550) \u307b\u3046\u308c\u3093\u8349 (\u00a5100) 1.4 \u516b\u738b\u5b50\u306b\u3042\u308b\u65e5\u672c\u4e00\u884c\u5217\u306e\u3067\u304d\u308b\u5c4b\u53f0\u30e9\u30fc !\u30e1\u30f3 8086 \u304f 169.2 \u65e5\u672c\u306a\u3089\u3067\u306f\u306e\u5c4b\u53f0\u30e9\u30fc\u30e1\u30f3\u306f\u8da3\u306e\u3042\u308b\u96f0 \u56f2\u6c17\u3068\u4e00\u5ea6\u98df\u3079\u305f\u3089\u5fd8\u308c\u3089\u308c\u306a\u3044\u5473 \u30ab\u30a6\u30f3\u30bf\u30fc\u5e2d\u3068\u30c6\u30fc\u30d6\u30eb\u5e2d\u304c\u3042\u308b\u304c\u30ab\u30a6\u30f3 \u30bf\u30fc\u5e2d\u306f\u4e88\u7d04\u3059\u308b\u3053\u3068\u3082\u53ef\u80fd\u3002(\u8a73\u3057\u304f\u306f \u304a\u5e97\u306e\u30a2\u30ab\u30a6\u30f3\u30c8\u3092\u30c1\u30a7\u30c3\u30af)",
+   "url": "https://www.tiktok.com/@kaled.family/video/7702187193502125326",
+   "rank": 25,
+   "list_size": 30,
+   "author": "@kaled.family",
+   "summary_src": "Sound: original sound - kaled.family.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 8300,
+    "likes": 3000,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7702187193502125326.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7702187193502125326?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 17.2,
+    "_velocity": 20.0,
+    "_engagement_pct": 100.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 31.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e49d00bc520a"
+  },
+  {
+   "platform": "x",
+   "title": "#RavensFlock",
+   "url": "https://twitter.com/search?q=#RavensFlock",
+   "rank": 29,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 28.2,
+    "_velocity": 44.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9dac1c44f06f"
+  },
+  {
+   "platform": "youtube",
+   "title": "Can We Talk",
+   "url": "https://www.youtube.com/watch?v=tR0az1-ZNRE",
+   "rank": 9,
+   "list_size": 50,
+   "author": "Tevin Campbell - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 49700,
+    "likes": 703,
+    "comments": 0,
+    "image": "https://i.ytimg.com/vi/tR0az1-ZNRE/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 10.3,
+    "_velocity": 84.0,
+    "_engagement_pct": 27.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f61c836fe085"
+  },
+  {
+   "platform": "x",
+   "title": "Jamo",
+   "url": "https://twitter.com/search?q=Jamo",
+   "rank": 30,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 25.6,
+    "_velocity": 42.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 29.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1f589646f097"
+  },
+  {
+   "platform": "tiktok",
+   "title": "One-Pot Ground Beef Stroganoff \ud83e\udd0e I\u2019m bringing this one back for anyone who needs an easy dinner this week or just a break from all the Thanksgiving recipes. It\u2019s creamy, made with pasta shells and peas, and ready in under an hour. Full recipe is linked on my bio!  #onepot #beefstroganoff #holidays #EasyRecipe #dinner",
+   "url": "https://www.tiktok.com/@heresyourbite/video/7710708749211553038",
+   "rank": 18,
+   "list_size": 30,
+   "author": "@heresyourbite",
+   "summary_src": "Sound: original sound - holliefree_.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 123600,
+    "likes": 4400,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710708749211553038.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710708749211553038?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 41.4,
+    "_velocity": 43.3,
+    "_engagement_pct": 17.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "95bb7aa4b92d"
+  },
+  {
+   "platform": "tiktok",
+   "title": "WINTER WONDERLAND HAS ARRIVED IN RICHMOND, VA! \u2744\ufe0f WinterWorld at CarMax Park officially opened yesterday November 19th, and it's bringing ALL the holiday magic! \ud83c\udf84 With twinkling lights, an outdoor ice skating rink, a six lane ice slide, a Ferris wheel, holiday shopping, festive food, visits with Santa and so much more! \ud83d\ude0d \ud83c\udf9f\ufe0f TICKET PRICES: \u2022 Adults (13+): Starting at $14.95 \u2022 Kids (ages 4\u201312): Starting at $9.95 \u2022 Children 3 and under: FREE \u2022 Weekend and holiday prices are higher and vary by date. \u2744\ufe0f Some attractions cost extra: \u2022 Ice skating: $13 \u2022 Ice slide: $10 \u2022 Ferris wheel: $7 \ud83d\ude97 Parking: \u2022 $8 when purchased in advance \u2022 $10 on-site \ud83d\udcc5 November 19 \u2013 January 3, 2027 \ud83d\udccd CarMax Park | Richmond, VA Definitely adding this one to the holiday bucket list! Save this post and send it to some\u2026",
+   "url": "https://www.tiktok.com/@yaneira.goes/video/7710416986555337997",
+   "rank": 20,
+   "list_size": 30,
+   "author": "@yaneira.goes",
+   "summary_src": "Sound: Christmas (Baby Please Come Home).",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 68100,
+    "likes": 4800,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710416986555337997.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710416986555337997?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 34.5,
+    "_velocity": 36.7,
+    "_engagement_pct": 37.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "01f235d2c20e"
+  },
+  {
+   "platform": "memes",
+   "title": "For The Better Right",
+   "url": "https://knowyourmeme.com/memes/for-the-better-right",
+   "rank": 11,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/037/375/For_the_Better_Right_banner.jpg",
+    "_group_size": 12,
+    "_reach_pct": 9.1,
+    "_returning": true,
+    "_velocity": 62.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8cacc0c75f01"
+  },
+  {
+   "platform": "x",
+   "title": "DJ Moore",
+   "url": "https://twitter.com/search?q=DJ%20Moore",
+   "rank": 31,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 23.1,
+    "_velocity": 40.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c912316fe021"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Looks like I\u2019m the first to beat this Game  #Roadster #Game",
+   "url": "https://www.tiktok.com/@tankac.1/video/7705807010733821198",
+   "rank": 17,
+   "list_size": 30,
+   "author": "@tankac.1",
+   "summary_src": "Sound: the kill 2.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 188200,
+    "likes": 739,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7705807010733821198.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7705807010733821198?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 44.8,
+    "_velocity": 46.7,
+    "_engagement_pct": 3.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2f1e7f434216"
+  },
+  {
+   "platform": "x",
+   "title": "Bryce",
+   "url": "https://twitter.com/search?q=Bryce",
+   "rank": 32,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 20.5,
+    "_velocity": 38.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "977b276d1818"
+  },
+  {
+   "platform": "tiktok",
+   "title": "i have so many drafts of our universal costumes so here\u2019s another one \u263a\ufe0f",
+   "url": "https://www.tiktok.com/@r.bigbecc/video/7708832773259201823",
+   "rank": 24,
+   "list_size": 30,
+   "author": "@r.bigbecc",
+   "summary_src": "Sound: supernatural.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 8500,
+    "likes": 881,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7708832773259201823.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7708832773259201823?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 20.7,
+    "_velocity": 23.3,
+    "_engagement_pct": 65.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "30d542b9c50d"
+  },
+  {
+   "platform": "tiktok",
+   "title": "\u041f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 \u2014 \u044d\u0442\u043e \u043a\u043b\u044e\u0447 \u043a \u043f\u043e\u043f\u0430\u0434\u0430\u043d\u0438\u044e \u0432 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 TikTok. \u041e\u043d \u043f\u043e\u043c\u043e\u0433\u0430\u0435\u0442 \u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c\u0430\u043c \u043f\u043e\u043d\u044f\u0442\u044c, \u0447\u0442\u043e \u0432\u044b \u0440\u0435\u0430\u043b\u044c\u043d\u044b\u0439 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044c, \u0430 \u0432\u0430\u0448 \u043a\u043e\u043d\u0442\u0435\u043d\u0442 \u0438\u043d\u0442\u0435\u0440\u0435\u0441\u0435\u043d \u0430\u0443\u0434\u0438\u0442\u043e\u0440\u0438\u0438. \u0411\u0435\u0437 \u043f\u0440\u043e\u0433\u0440\u0435\u0432\u0430 \u043d\u043e\u0432\u044b\u0435 \u0438\u043b\u0438 \u0434\u043e\u043b\u0433\u043e \u043f\u0440\u043e\u0441\u0442\u0430\u0438\u0432\u0430\u044e\u0449\u0438\u0435 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u044b \u0440\u0438\u0441\u043a\u0443\u044e\u0442 \u043e\u0441\u0442\u0430\u0442\u044c\u0441\u044f \u0431\u0435\u0437 \u043e\u0445\u0432\u0430\u0442\u043e\u0432, \u0434\u0430\u0436\u0435 \u043f\u0440\u0438 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u0432\u0438\u0434\u0435\u043e. \u0417\u0430\u0447\u0435\u043c \u044d\u0442\u043e \u043d\u0443\u0436\u043d\u043e? \u2714\ufe0f \u0421\u043d\u0438\u0437\u0438\u0442\u044c \u0440\u0438\u0441\u043a \u0442\u0435\u043d\u0435\u0432\u043e\u0433\u043e \u0431\u0430\u043d\u0430: \u0420\u0435\u0437\u043a\u0438\u0439 \u0441\u0442\u0430\u0440\u0442 \u0441 \u0431\u043e\u043b\u044c\u0448\u0438\u043c \u043a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e\u043c \u043f\u043e\u0441\u0442\u043e\u0432 \u0438\u043b\u0438 \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u0435\u0439 \u043c\u043e\u0436\u0435\u0442 \u0431\u044b\u0442\u044c \u0432\u043e\u0441\u043f\u0440\u0438\u043d\u044f\u0442 \u043a\u0430\u043a \u043f\u043e\u0434\u043e\u0437\u0440\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0439. \u2714\ufe0f \u041e\u0431\u0443\u0447\u0438\u0442\u044c \u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c: \u0421\u0442\u0430\u0431\u0438\u043b\u044c\u043d\u0430\u044f \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u044c \u043f\u043e\u043c\u043e\u0433\u0430\u0435\u0442 TikTok \u0442\u043e\u0447\u043d\u0435\u0435 \u043e\u043f\u0440\u0435\u0434\u0435\u043b\u044f\u0442\u044c \u0432\u0430\u0448\u0443 \u043d\u0438\u0448\u0443 \u0438 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0442\u044c \u043a\u043e\u043d\u0442\u0435\u043d\u0442 \u043d\u0443\u0436\u043d\u043e\u0439 \u0430\u0443\u0434\u0438\u0442\u043e\u0440\u0438\u0438. \u2714\ufe0f \u041f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u043f\u0435\u0440\u0432\u044b\u0435 \u043e\u0445\u0432\u0430\u0442\u044b: \u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c\u044b \u043e\u0445\u043e\u0442\u043d\u0435\u0435 \u043f\u0440\u043e\u0434\u0432\u0438\u0433\u0430\u044e\u0442 \u043f\u0440\u043e\u0444\u0438\u043b\u0438, \u0433\u0434\u0435 \u0435\u0441\u0442\u044c \u043b\u0430\u0439\u043a\u0438, \u043a\u043e\u043c\u043c\u0435\u043d\u0442\u0430\u0440\u0438\u0438, \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f \u0438 \u0434\u043e\u0441\u043c\u043e\u0442\u0440\u044b. \u0421 \u0447\u0435\u0433\u043e \u043d\u0430\u0447\u0430\u0442\u044c: \u0431\u0430\u0437\u043e\u0432\u044b\u0435 \u043f\u0440\u0430\u0432\u0438\u043b\u0430: 1. \u041e\u0444\u043e\u0440\u043c\u0438\u0442\u0435 \u043f\u0440\u043e\u0444\u0438\u043b\u044c: \u0410\u0432\u0430\u0442\u0430\u0440\u043a\u0430, \u043f\u043e\u043d\u044f\u0442\u043d\u043e\u0435 \u0438\u043c\u044f, \u043e\u043f\u0438\u0441\u0430\u043d\u0438\u0435 \u0438 \u0441\u0441\u044b\u043b\u043a\u0430 \u043f\u043e\u0432\u044b\u0448\u0430\u044e\u0442 \u0434\u043e\u0432\u0435\u0440\u0438\u0435. 2. \u0418\u0437\u0431\u0435\u0433\u0430\u0439\u0442\u0435 \u043d\u0430\u043a\u0440\u0443\u0442\u043a\u0438: \u0411\u043e\u0442\u044b\u2026",
+   "url": "https://www.tiktok.com/@sakyr563/video/7699054927733214494",
+   "rank": 21,
+   "list_size": 30,
+   "author": "@sakyr563",
+   "summary_src": "Sound: original sound - zyx_edits02.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 44400,
+    "likes": 3100,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7699054927733214494.webp",
+    "embed": "https://www.tiktok.com/player/v1/7699054927733214494?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 31.0,
+    "_velocity": 33.3,
+    "_engagement_pct": 34.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1da3abbc0f9d"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Me love me some Vietnamese coffee \u2615\ufe0f #coffee #sunday #nurselife #fall #losangeles",
+   "url": "https://www.tiktok.com/@npsanaz/video/7700743783381536014",
+   "rank": 22,
+   "list_size": 30,
+   "author": "@npsanaz",
+   "summary_src": "Sound: original sound - npsanaz.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 36000,
+    "likes": 2700,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7700743783381536014.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7700743783381536014?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 27.6,
+    "_velocity": 30.0,
+    "_engagement_pct": 44.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c84ecbf94be1"
+  },
+  {
+   "platform": "x",
+   "title": "Mike Green",
+   "url": "https://twitter.com/search?q=Mike%20Green",
+   "rank": 33,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 17.9,
+    "_velocity": 36.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4f9ff2605554"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Five below clutched up Christmas. Ts fire \ud83e\udd79 #fyp #snoopy #liluzivert #fivebelow",
+   "url": "https://www.tiktok.com/@nflsfantasy/video/7711025464671767839",
+   "rank": 26,
+   "list_size": 30,
+   "author": "@nflsfantasy",
+   "summary_src": "Sound: Balenci Lil Uzi.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 7400,
+    "likes": 1100,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7711025464671767839.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7711025464671767839?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 13.8,
+    "_velocity": 16.7,
+    "_engagement_pct": 79.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 24.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "31a6aeaa5fb7"
+  },
+  {
+   "platform": "memes",
+   "title": "Anakin Skywalker Gen Z Male Rage Memes",
+   "url": "https://knowyourmeme.com/memes/anakin-skywalker-gen-z-male-rage-memes",
+   "rank": 12,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/695/Political_Prequel_Memes_banner.jpg",
+    "_group_size": 12,
+    "_reach_pct": 0.0,
+    "_returning": true,
+    "_velocity": 58.7,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 24.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "097fcb4c4c2f"
+  },
+  {
+   "platform": "x",
+   "title": "James Houston",
+   "url": "https://twitter.com/search?q=James%20Houston",
+   "rank": 34,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 15.4,
+    "_velocity": 34.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 23.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6d8d37ba580c"
+  },
+  {
+   "platform": "x",
+   "title": "Goff",
+   "url": "https://twitter.com/search?q=Goff",
+   "rank": 35,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 12.8,
+    "_velocity": 32.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 22.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9a3ecd372fe1"
+  },
+  {
+   "platform": "youtube",
+   "title": "SANDAUN LEWA (Meri Waromo)",
+   "url": "https://www.youtube.com/watch?v=9Z4ZL6LWvXA",
+   "rank": 26,
+   "list_size": 50,
+   "author": "JNR VIGI - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 13800,
+    "likes": 339,
+    "comments": 6,
+    "image": "https://i.ytimg.com/vi/9Z4ZL6LWvXA/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 0.0,
+    "_velocity": 50.0,
+    "_engagement_pct": 44.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e2de467bc437"
+  },
+  {
+   "platform": "x",
+   "title": "Jameson Williams",
+   "url": "https://twitter.com/search?q=Jameson%20Williams",
+   "rank": 36,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 10.3,
+    "_velocity": 30.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "da64dc02ff12"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Lilly bouquet for a princess \ud83d\ude29\ud83c\udf3a\ud83d\udc98#lilies #lilybouquet #bouquet#pinkaesthetic #md",
+   "url": "https://www.tiktok.com/@chellasfloral/video/7710689880858184973",
+   "rank": 29,
+   "list_size": 30,
+   "author": "@chellasfloral",
+   "summary_src": "Sound: Dreaming Of You.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3900,
+    "likes": 646,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710689880858184973.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710689880858184973?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 3.4,
+    "_velocity": 6.7,
+    "_engagement_pct": 86.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 20.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "486e5784c44f"
+  },
+  {
+   "platform": "x",
+   "title": "Carnell Tate",
+   "url": "https://twitter.com/search?q=Carnell%20Tate",
+   "rank": 37,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 7.7,
+    "_velocity": 28.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 19.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e5b48771c8c5"
+  },
+  {
+   "platform": "x",
+   "title": "Ben Johnson",
+   "url": "https://twitter.com/search?q=Ben%20Johnson",
+   "rank": 38,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 5.1,
+    "_velocity": 26.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 18.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1f71db8772bc"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Video by @milsey717",
+   "url": "https://www.tiktok.com/@milsey717/video/7709288017017703693",
+   "rank": 23,
+   "list_size": 30,
+   "author": "@milsey717",
+   "summary_src": "Sound: original sound - milsey717.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 17400,
+    "likes": 212,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7709288017017703693.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7709288017017703693?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 24.1,
+    "_velocity": 26.7,
+    "_engagement_pct": 10.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 17.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "80e0b9fc4740"
+  },
+  {
+   "platform": "x",
+   "title": "TJ Tampa",
+   "url": "https://twitter.com/search?q=TJ%20Tampa",
+   "rank": 39,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 2.6,
+    "_velocity": 24.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 16.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b0cdf65976c5"
+  },
+  {
+   "platform": "x",
+   "title": "Montez Sweat",
+   "url": "https://twitter.com/search?q=Montez%20Sweat",
+   "rank": 40,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 0.0,
+    "_velocity": 22.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 15.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "256a4d040a68"
+  },
+  {
+   "platform": "tiktok",
+   "title": "The atmosphere at 7 p.m. in Chongqing is so amazing. #travel#zhangsanbarbecue#sunsetvibes#china#chongqing",
+   "url": "https://www.tiktok.com/@zhangsanbarbecue/video/7710950464216419614",
+   "rank": 28,
+   "list_size": 30,
+   "author": "@zhangsanbarbecue",
+   "summary_src": "Sound: Right now 1.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 6400,
+    "likes": 234,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710950464216419614.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710950464216419614?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 6.9,
+    "_velocity": 10.0,
+    "_engagement_pct": 20.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 9.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "55ca6a1e630c"
+  },
+  {
+   "platform": "tiktok",
+   "title": "#ColorMaze3d #fyp #impossible",
+   "url": "https://www.tiktok.com/@rhea.ru7/video/7704623572802653454",
+   "rank": 27,
+   "list_size": 30,
+   "author": "@rhea.ru7",
+   "summary_src": "Sound: original sound - rhea.ru7.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 6500,
+    "likes": 22,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7704623572802653454.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7704623572802653454?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 10.3,
+    "_velocity": 13.3,
+    "_engagement_pct": 0.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 7.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a0b54a9802dd"
+  },
+  {
+   "platform": "tiktok",
+   "title": "Orlando   Black Friday deal All-you-can-eat 31% off\ud83d\udca5 Tap the location tag and grab your deal \ud83d\udcab #blackfridaymealdeals #genkoreanbbq #orlandofoodie #koreanbbq #orlandoeats",
+   "url": "https://www.tiktok.com/@tati_usa/video/7710660849731489038",
+   "rank": 30,
+   "list_size": 30,
+   "author": "@tati_usa",
+   "summary_src": "Sound: I Like To Eat.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3700,
+    "likes": 18,
+    "image": "https://cdn.endless.software/public-trends/tiktok/7710660849731489038.jpeg",
+    "embed": "https://www.tiktok.com/player/v1/7710660849731489038?embed_from=oembed&music_info=1&description=1",
+    "_group_size": 30,
+    "_reach_pct": 0.0,
+    "_velocity": 3.3,
+    "_engagement_pct": 6.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 2.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "39a377870bb3"
+  }
+ ],
+ "qualified_uids": [
+  "f995681b59a4",
+  "40240e2adfca",
+  "bfb84400e0d1",
+  "d50c45744cbf",
+  "dabc30666f2d",
+  "6d17ff720a52",
+  "e922c9190906",
+  "31ad56a1f735",
+  "c838a5625a9d",
+  "2582c2d7ad94",
+  "5f1328c12f1f",
+  "13cc7e2bc891",
+  "e674e1c0f19f",
+  "ce295a8df347",
+  "740ab194e9da",
+  "d8a7fb4543f9",
+  "9956e2794e69",
+  "2a6bec6df27d",
+  "0caaa25e4cc8",
+  "7285a7fd2d73",
+  "4b54ce51bb09",
+  "c6298031782f",
+  "31bbe72ca9f3",
+  "f692c9a9be03",
+  "df8544286836",
+  "f44ae640e317",
+  "557919146d77"
+ ],
+ "clusters": [
+  {
+   "uids": [
+    "0caaa25e4cc8",
+    "31bbe72ca9f3",
+    "247e6499b046"
+   ],
+   "platforms": [
+    "google_trends",
+    "x"
+   ],
+   "size": 3,
+   "label": "carolina panthers",
+   "shared_terms": [
+    "carolina",
+    "panthers"
+   ],
+   "common_tokens": [
+    "panthers",
+    "carolina"
+   ],
+   "max_virality": 69.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1a1f2f242856",
+    "c6298031782f",
+    "73d89b3000a3",
+    "28f64baca4b6"
+   ],
+   "platforms": [
+    "google_trends",
+    "x"
+   ],
+   "size": 4,
+   "label": "nfl standings cowboys",
+   "shared_terms": [
+    "nfl",
+    "standings"
+   ],
+   "common_tokens": [
+    "standings",
+    "nfl",
+    "dolphins"
+   ],
+   "max_virality": 66.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "cb51ef1587b2",
+    "6ca0760b87c6"
+   ],
+   "platforms": [
+    "x",
+    "youtube"
+   ],
+   "size": 2,
+   "label": "Will Lee",
+   "shared_terms": [
+    "lee"
+   ],
+   "common_tokens": [
+    "lee"
+   ],
+   "max_virality": 33.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c838a5625a9d"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Is it Christmas yet?? Waiting for it to snow like this again!!!",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 75.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2582c2d7ad94"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "#targetaudience #luxery #money #rich #Lifestyle",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 72.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e922c9190906"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "FINALLY trying the lunch in my city trend: All Indian Sweets & Snacks did NOT disappoint \ud83d\ude42\u200d\u2194\ufe0f\ud83d\udd25 #indianfood #lunchinmycity #mukbang #eatwithme #southbay",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 71.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "40240e2adfca"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Anuel AA | SE TOCO EL T*TITO CON MI GL*CK (Video Oficial)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 71.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ce295a8df347"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "DK Metcalf",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 70.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f692c9a9be03"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "It's Anthropic IPO day! I\u2019ve been covering technology since before Facebook existed",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 69.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "df8544286836",
+    "69428704cad9"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 2,
+   "label": "Frutiger Aero",
+   "shared_terms": [
+    "aero",
+    "frutiger"
+   ],
+   "common_tokens": [
+    "aero",
+    "frutiger"
+   ],
+   "max_virality": 69.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "740ab194e9da"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Steelers",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 68.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d50c45744cbf"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "GTA 6 Is The Worst...",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 67.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d8a7fb4543f9"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Rodgers",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 67.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "31ad56a1f735"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "NYC at 7PM from Roosevelt Tram \ud83c\udf03 worth it? #nycnight #rooseveltislandtram #nyc #queensborobridge #nycatnight",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 66.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9956e2794e69"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Eagles",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f44ae640e317"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.5,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "f995681b59a4"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "If You Steal a Car in GTA 6, I\u2019ll Pay For It!",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5f1328c12f1f",
+    "2a16dcaff2e5",
+    "715be1bfeb92"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 3,
+   "label": "Welcome to the United States of America\ud83c\uddfa\ud83c\uddf8 Just 1 week until America\u2019s 250th Birthday! \ud83c\udf89\u2728 From spectacular fireworks and patriotic celebrations to parades, concerts, festivals and special events across the country, it\u2019s one of the most exciting times to visit the USA\u2764\ufe0f\ud83e\udd0d\ud83d\udc99 Now step into New York City \ud83d\uddfd\u2728 The city that never sleeps, where iconic landmarks, incredible architecture and unforgettable energy come together around every corner \ud83d\udccd10 Must-Visit Locations in NYC 1\ufe0f\u20e3 Statue of Liberty \ud83d\uddfd The ultimate symbol of freedom and one of America\u2019s most famous landmarks 2\ufe0f\u20e3 Central Park \ud83c\udf33 Escape the city\u2019s hustle with beautiful paths, lakes, and iconic views 3\ufe0f\u20e3 Times Square \u2728 Bright lights, giant billboards and nonstop energy day and night 4\ufe0f\u20e3 Brooklyn Bridge \ud83c\udf09 Walk across for breathtakin\u2026",
+   "shared_terms": [
+    "250th",
+    "across",
+    "america",
+    "architecture",
+    "around",
+    "beautiful",
+    "billboards",
+    "birthday"
+   ],
+   "common_tokens": [
+    "lakes",
+    "spectacular",
+    "across",
+    "together",
+    "come",
+    "locations"
+   ],
+   "max_virality": 65.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2a6bec6df27d"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Wester",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 64.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "6d17ff720a52"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "The GTA 6 backlash is getting out of hand..",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 62.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "13cc7e2bc891"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Cookie fries & dip \ud83d\ude2e\u200d\ud83d\udca8 Recipe in my Link\ud83c\udf34 Each one has golden, buttery edges, a soft, chewy middle, and melty chocolate in every bite. Pile them on a plate, put the dip in the middle, and watch how fast they go. #cookies #cookiefries #thanksgivingdessert #cookierecipe",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 62.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7285a7fd2d73"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Naruto",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "557919146d77"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Klaud Live Slug Reaction",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "4b54ce51bb09"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Titans",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 60.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f06eedcb4a59"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "CG5 - I'm The Big Bad (Calling All Villains Song Animation)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 59.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e674e1c0f19f"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Video by @user518302013",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 59.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "80a49098516a"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Luffy",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5e822eb0339f"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Does GTA 6 Live Up to the Hype",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5e396b044049"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "don't forget this step #growontiktok #howtogoviral #smallcreator #microinfluencertips #engagement",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "511936093af6"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Joe Milton",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "96cf26ba1076"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "GTA 6 | FULL GAME | PART 1",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c7c235f6defc"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Absolute Cinema",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "86042534c4c7"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Quando Rondo -  HEAD GONE [Official Video]",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "32a9199396fb"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "jags",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "df4b0c918985"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Saints",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7f3683af9f44"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#HereWeGo",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "94170c11e07e"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "ravens score",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c7bb27d4103a",
+    "31a6aeaa5fb7",
+    "a0b54a9802dd"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 3,
+   "label": "#xyzbca #CityTasteTest #fyp #real",
+   "shared_terms": [
+    "fyp"
+   ],
+   "common_tokens": [],
+   "max_virality": 53.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4d04ca18a118"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Canes vs who \ud83d\udc40 #umiami #universityofmiami #collegegameday #gocanes",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b41413f1121b"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Swift",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5d105569c0bd"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Breeding YouTuber Trauma with my \ud83c\udf55FNAF QUIZ\ud83c\udf55",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8adcb364c133"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Houston\u2019s freshman QB couldn\u2019t believe he was talking to THE Champ Bailey \ud83e\udd23\ud83e\udd1d #cfb #CollegeFootball #houston",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c6d1d197b822"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "SIDEMEN AMONG US GTA 6 EDITION",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a13274dfde38"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Girl With Mans Hand Over Mouth  2",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.3,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "98b63f546c8d"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Spencer Anderson",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 51.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8b3737a17535"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "jeffery simmons",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 51.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7d6482e1c9ef"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "Stanford University has long promised it can turn exceptional young people into world-changing founders",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 50.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0b75ba5f7ccf"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Tom Jackson",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 50.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "dabc30666f2d"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "\ud83c\udf34\ud83e\udd65 EPISODE 23 TRAILER \ud83e\udd65\ud83c\udf34 Disventure Camp 5: Fans vs Favorites.",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "cac2caa85883"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#Bears",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "028dfcb73459"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "No Signal Trend",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.8,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "ec66bb87a21b"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "BEATING GTA 6 *FINALE*",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5ce29ce0761c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Cam Ward",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "87a6a890eb0f"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Plies - \"I Went\" (Official Music Video)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 46.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "03618909b3d4"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Kellen Moore",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 46.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "bfb84400e0d1"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Family Time - Steam Gameplay Trailer",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 45.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2cef70854d98"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Video by @sanazmataji",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 45.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f5d21d4cdc78"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#DEATHBATTLE",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 44.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "59ee972e800f"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "IT'S HEIST TIME | Grand Theft Auto 6 - Part 4",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 44.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "342d935e0fb7"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "What is the Most Toxic Pokemon Strategy?",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "45a6d0159dba"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "George Pickens",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a02f88843727"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Has Anyone Really Been Far Even As Decided To Use Even Go Want To Do Look More Like",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "17cacce30e2a"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Josh Allen",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 42.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ffff4317c662"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "DO NOT TRUST PINKIE PIE IN ROBLOX!",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 41.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7eae5a0c8343"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Pedro Cap\u00f3, Farruko - Calma Remix (Letra)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 40.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4f289d306f5c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Shough",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 40.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "3df1dd2a7318"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Nvidia Ceo Jensen Huang Chinese Spy Cheating Controversy",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.9,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "3c08cdb4cf8c"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "One Last Breath (Remastered 2026)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "cfd3a13737d7"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "#hairlighlights #blondhighlights\ud83e\udd29\ud83d\ude0d #mosaicsalonandboutique #hairsalonlasvegas #haircare",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "cf3b3e29345b"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Heal: A Princess of Wales Special | Official Trailer | NBC",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f2c7b5cff31e"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Bucky Irving",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d461ed3636a4"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "jonah coleman",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0872db29e424",
+    "fab1d2925e42"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 2,
+   "label": "Top 50 Christmas Songs of All Time \ud83c\udf85\ud83c\udffc Classic Christmas Music with Fireplace \ud83c\udf85\ud83c\udffc Merry Christmas 2027",
+   "shared_terms": [
+    "2027",
+    "music",
+    "songs"
+   ],
+   "common_tokens": [
+    "2027",
+    "music",
+    "songs"
+   ],
+   "max_virality": 37.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "839910c2544c"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "afc playoff picture",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "adfc718d56f1"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Overshown",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2e549fa9c5c0"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "\u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 #\u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 \u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 \u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 \u043f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 ########\u20bd\u20bd\u20bd\u20bd##\u20bd\u20bd#\u20bd\u20bd#\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd6\u20bd-\u20bd-\u20bd-&79&69_58_68_68'58_58_(&\"6('&(\" &(\"&(\" &+\"&(\" &(\"&+75385856856853753723753753732\u043f\u043b\u043figcigcyifitfgifyifyifyifyifyifyoxgifyofyifyifyifyifyidyofyifyifyiftidtixfyidtdti\u010fydtidditdtidtiirydyyddiydtdthkvhovuocyocyofoychicyicyifyicyicyicyicyifyicyifyifycyixyifyicyicydidyifyifyidtidyicyictuxtxtxtuxtuxgifyif",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5bd40d063940"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Pink tech is taking over my Xmas wishlist rn \ud83d\ude2d\ud83c\udf80\ud83d\udcf1\n More BF finds on my story! \u2764\ufe0f\n #Target #PinkiPad #BlackFridayFinds #AppleFinds #TechTok",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0533adb376d9"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Michael Bubl\u00e9 - Holly Jolly Christmas (Official Lyric Video)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7ed617865a65"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#DallasCowboys",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "165a11775956",
+    "756d7d61e023"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 2,
+   "label": "AVENGERS DOOMSDAY FINAL TRAILER OFFICIAL ANNOUNCEMENT",
+   "shared_terms": [
+    "avengers",
+    "doomsday",
+    "final"
+   ],
+   "common_tokens": [
+    "avengers",
+    "doomsday",
+    "final"
+   ],
+   "max_virality": 33.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8fd520880f52"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Bucs",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "6ba45547f0cb"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "YFN Lucci - LUV DAT. (feat. Belly Gang Kushington & Breskii) [Official Visualizer]",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ac4c594277b5"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Romeo Santos - You (Letra)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "159226aa508f"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "It\u2019s already the middle of November",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7d0291c81c93"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "We Got X Before Gta 6",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 31.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "e49d00bc520a"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "#\u65e5\u672c\u4e00\u884c\u5217\u304c\u3067\u304d\u308b\u5c4b\u53f0\u30e9\u30fc\u30e1\u30f3 \u30c1\u30e3\u30fc\u30b7\u30e5\u30fc\u9eba (\u00a5950) [\u30c8\u30c3\u30d4\u30f3\u30b0] \u5473\u7389 (\u00a5100) \u7389\u306d\u304e (\u00a550) \u6d77\u82d4 (\u00a550) \u307b\u3046\u308c\u3093\u8349 (\u00a5100) 1.4 \u516b\u738b\u5b50\u306b\u3042\u308b\u65e5\u672c\u4e00\u884c\u5217\u306e\u3067\u304d\u308b\u5c4b\u53f0\u30e9\u30fc !\u30e1\u30f3 8086 \u304f 169.2 \u65e5\u672c\u306a\u3089\u3067\u306f\u306e\u5c4b\u53f0\u30e9\u30fc\u30e1\u30f3\u306f\u8da3\u306e\u3042\u308b\u96f0 \u56f2\u6c17\u3068\u4e00\u5ea6\u98df\u3079\u305f\u3089\u5fd8\u308c\u3089\u308c\u306a\u3044\u5473 \u30ab\u30a6\u30f3\u30bf\u30fc\u5e2d\u3068\u30c6\u30fc\u30d6\u30eb\u5e2d\u304c\u3042\u308b\u304c\u30ab\u30a6\u30f3 \u30bf\u30fc\u5e2d\u306f\u4e88\u7d04\u3059\u308b\u3053\u3068\u3082\u53ef\u80fd\u3002(\u8a73\u3057\u304f\u306f \u304a\u5e97\u306e\u30a2\u30ab\u30a6\u30f3\u30c8\u3092\u30c1\u30a7\u30c3\u30af)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 31.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9dac1c44f06f"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#RavensFlock",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 30.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f61c836fe085"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Can We Talk",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 30.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1f589646f097"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jamo",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 29.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "95bb7aa4b92d"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "One-Pot Ground Beef Stroganoff \ud83e\udd0e I\u2019m bringing this one back for anyone who needs an easy dinner this week or just a break from all the Thanksgiving recipes. It\u2019s creamy, made with pasta shells and peas, and ready in under an hour. Full recipe is linked on my bio!  #onepot #beefstroganoff #holidays #EasyRecipe #dinner",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "01f235d2c20e"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "WINTER WONDERLAND HAS ARRIVED IN RICHMOND, VA! \u2744\ufe0f WinterWorld at CarMax Park officially opened yesterday November 19th, and it's bringing ALL the holiday magic! \ud83c\udf84 With twinkling lights, an outdoor ice skating rink, a six lane ice slide, a Ferris wheel, holiday shopping, festive food, visits with Santa and so much more! \ud83d\ude0d \ud83c\udf9f\ufe0f TICKET PRICES: \u2022 Adults (13+): Starting at $14.95 \u2022 Kids (ages 4\u201312): Starting at $9.95 \u2022 Children 3 and under: FREE \u2022 Weekend and holiday prices are higher and vary by date. \u2744\ufe0f Some attractions cost extra: \u2022 Ice skating: $13 \u2022 Ice slide: $10 \u2022 Ferris wheel: $7 \ud83d\ude97 Parking: \u2022 $8 when purchased in advance \u2022 $10 on-site \ud83d\udcc5 November 19 \u2013 January 3, 2027 \ud83d\udccd CarMax Park | Richmond, VA Definitely adding this one to the holiday bucket list! Save this post and send it to some\u2026",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8cacc0c75f01"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "For The Better Right",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "c912316fe021"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "DJ Moore",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2f1e7f434216"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Looks like I\u2019m the first to beat this Game  #Roadster #Game",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "977b276d1818"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Bryce",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "30d542b9c50d"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "i have so many drafts of our universal costumes so here\u2019s another one \u263a\ufe0f",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1da3abbc0f9d"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "\u041f\u0440\u043e\u0433\u0440\u0435\u0432 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u0430 \u2014 \u044d\u0442\u043e \u043a\u043b\u044e\u0447 \u043a \u043f\u043e\u043f\u0430\u0434\u0430\u043d\u0438\u044e \u0432 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 TikTok. \u041e\u043d \u043f\u043e\u043c\u043e\u0433\u0430\u0435\u0442 \u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c\u0430\u043c \u043f\u043e\u043d\u044f\u0442\u044c, \u0447\u0442\u043e \u0432\u044b \u0440\u0435\u0430\u043b\u044c\u043d\u044b\u0439 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044c, \u0430 \u0432\u0430\u0448 \u043a\u043e\u043d\u0442\u0435\u043d\u0442 \u0438\u043d\u0442\u0435\u0440\u0435\u0441\u0435\u043d \u0430\u0443\u0434\u0438\u0442\u043e\u0440\u0438\u0438. \u0411\u0435\u0437 \u043f\u0440\u043e\u0433\u0440\u0435\u0432\u0430 \u043d\u043e\u0432\u044b\u0435 \u0438\u043b\u0438 \u0434\u043e\u043b\u0433\u043e \u043f\u0440\u043e\u0441\u0442\u0430\u0438\u0432\u0430\u044e\u0449\u0438\u0435 \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u044b \u0440\u0438\u0441\u043a\u0443\u044e\u0442 \u043e\u0441\u0442\u0430\u0442\u044c\u0441\u044f \u0431\u0435\u0437 \u043e\u0445\u0432\u0430\u0442\u043e\u0432, \u0434\u0430\u0436\u0435 \u043f\u0440\u0438 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u0432\u0438\u0434\u0435\u043e. \u0417\u0430\u0447\u0435\u043c \u044d\u0442\u043e \u043d\u0443\u0436\u043d\u043e? \u2714\ufe0f \u0421\u043d\u0438\u0437\u0438\u0442\u044c \u0440\u0438\u0441\u043a \u0442\u0435\u043d\u0435\u0432\u043e\u0433\u043e \u0431\u0430\u043d\u0430: \u0420\u0435\u0437\u043a\u0438\u0439 \u0441\u0442\u0430\u0440\u0442 \u0441 \u0431\u043e\u043b\u044c\u0448\u0438\u043c \u043a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e\u043c \u043f\u043e\u0441\u0442\u043e\u0432 \u0438\u043b\u0438 \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u0435\u0439 \u043c\u043e\u0436\u0435\u0442 \u0431\u044b\u0442\u044c \u0432\u043e\u0441\u043f\u0440\u0438\u043d\u044f\u0442 \u043a\u0430\u043a \u043f\u043e\u0434\u043e\u0437\u0440\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0439. \u2714\ufe0f \u041e\u0431\u0443\u0447\u0438\u0442\u044c \u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c: \u0421\u0442\u0430\u0431\u0438\u043b\u044c\u043d\u0430\u044f \u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u044c \u043f\u043e\u043c\u043e\u0433\u0430\u0435\u0442 TikTok \u0442\u043e\u0447\u043d\u0435\u0435 \u043e\u043f\u0440\u0435\u0434\u0435\u043b\u044f\u0442\u044c \u0432\u0430\u0448\u0443 \u043d\u0438\u0448\u0443 \u0438 \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0442\u044c \u043a\u043e\u043d\u0442\u0435\u043d\u0442 \u043d\u0443\u0436\u043d\u043e\u0439 \u0430\u0443\u0434\u0438\u0442\u043e\u0440\u0438\u0438. \u2714\ufe0f \u041f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u043f\u0435\u0440\u0432\u044b\u0435 \u043e\u0445\u0432\u0430\u0442\u044b: \u0410\u043b\u0433\u043e\u0440\u0438\u0442\u043c\u044b \u043e\u0445\u043e\u0442\u043d\u0435\u0435 \u043f\u0440\u043e\u0434\u0432\u0438\u0433\u0430\u044e\u0442 \u043f\u0440\u043e\u0444\u0438\u043b\u0438, \u0433\u0434\u0435 \u0435\u0441\u0442\u044c \u043b\u0430\u0439\u043a\u0438, \u043a\u043e\u043c\u043c\u0435\u043d\u0442\u0430\u0440\u0438\u0438, \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u044f \u0438 \u0434\u043e\u0441\u043c\u043e\u0442\u0440\u044b. \u0421 \u0447\u0435\u0433\u043e \u043d\u0430\u0447\u0430\u0442\u044c: \u0431\u0430\u0437\u043e\u0432\u044b\u0435 \u043f\u0440\u0430\u0432\u0438\u043b\u0430: 1. \u041e\u0444\u043e\u0440\u043c\u0438\u0442\u0435 \u043f\u0440\u043e\u0444\u0438\u043b\u044c: \u0410\u0432\u0430\u0442\u0430\u0440\u043a\u0430, \u043f\u043e\u043d\u044f\u0442\u043d\u043e\u0435 \u0438\u043c\u044f, \u043e\u043f\u0438\u0441\u0430\u043d\u0438\u0435 \u0438 \u0441\u0441\u044b\u043b\u043a\u0430 \u043f\u043e\u0432\u044b\u0448\u0430\u044e\u0442 \u0434\u043e\u0432\u0435\u0440\u0438\u0435. 2. \u0418\u0437\u0431\u0435\u0433\u0430\u0439\u0442\u0435 \u043d\u0430\u043a\u0440\u0443\u0442\u043a\u0438: \u0411\u043e\u0442\u044b\u2026",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c84ecbf94be1"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Me love me some Vietnamese coffee \u2615\ufe0f #coffee #sunday #nurselife #fall #losangeles",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4f9ff2605554"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Mike Green",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "097fcb4c4c2f"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Anakin Skywalker Gen Z Male Rage Memes",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 24.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "6d8d37ba580c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "James Houston",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 23.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9a3ecd372fe1"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Goff",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 22.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e2de467bc437"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "SANDAUN LEWA (Meri Waromo)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "da64dc02ff12"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jameson Williams",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "486e5784c44f"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Lilly bouquet for a princess \ud83d\ude29\ud83c\udf3a\ud83d\udc98#lilies #lilybouquet #bouquet#pinkaesthetic #md",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 20.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e5b48771c8c5"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Carnell Tate",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 19.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1f71db8772bc"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Ben Johnson",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 18.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "80e0b9fc4740"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Video by @milsey717",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 17.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b0cdf65976c5"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "TJ Tampa",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 16.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "256a4d040a68"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Montez Sweat",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 15.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "55ca6a1e630c"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "The atmosphere at 7 p.m. in Chongqing is so amazing. #travel#zhangsanbarbecue#sunsetvibes#china#chongqing",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 9.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "39a377870bb3"
+   ],
+   "platforms": [
+    "tiktok"
+   ],
+   "size": 1,
+   "label": "Orlando   Black Friday deal All-you-can-eat 31% off\ud83d\udca5 Tap the location tag and grab your deal \ud83d\udcab #blackfridaymealdeals #genkoreanbbq #orlandofoodie #koreanbbq #orlandoeats",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 2.2,
+   "any_meme": false
+  }
+ ]
+}
