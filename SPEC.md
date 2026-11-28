@@ -65,7 +65,7 @@ precision: a missed cluster understates commonality, never invents it.
 | YouTube | ytdetective.com daily snapshot of the official US trending chart | rank, views, likes, comments, channel, category | OK (YouTube's own page no longer renders its chart logged-out) |
 | TikTok | Endless Social Radar, US TikTok trending feed | rank, views, likes, author, sound | OK (TikTok Creative Center API now 401s anonymously) |
 | X | trends24.in US card (mirror of X's US trends, hourly) | rank, tweet volume when published | OK |
-| Reddit | reddit.com official RSS: r/popular, r/memes, r/funny, top of day | rank (score-ordered), subreddit, author | OK with pacing (JSON is 403 to anonymous IPs; RSS 429s if bursted) |
+| Reddit | Arctic Shift archive (Pushshift successor): r/memes, r/funny, last 24h, ranked by archived score | score, comments, subreddit, author | LIMITED — Reddit ended RSS on Nov 13, 2026 (all .rss = 404); r/popular is a feed, not a subreddit, and is not archived; archived scores lag live Reddit. Legacy RSS kept as fallback |
 | Google Trends | trends.google.com/trending/rss?geo=US | term, approx. search volume, driving news story | OK (official) |
 | LinkedIn | linkedin.com/showcase/linkedin-news public posts | LinkedIn News editor picks, text | LIMITED — no public trending feed or metrics exist |
 | Facebook | facebook.com/watch | — | BLOCKED — login/app shell only |
