@@ -2,11 +2,12 @@ name: Daily virality digest + site
 
 # Runs the collector, rebuilds the static site in docs/ (GitHub Pages
 # serves it from the main branch), and commits data + site back to the
-# repo. 16:00 UTC lands 8-9am Pacific, ahead of the 9:40am PT chat digest
-# in both DST phases (Actions schedules are UTC-only).
+# repo. 12:00 UTC lands 4-5am Pacific, ahead of the 9:40am PT chat digest
+# in both DST phases (Actions schedules are UTC-only), with buffer for
+# GitHub schedule drift.
 on:
   schedule:
-    - cron: "0 16 * * *"
+    - cron: "0 12 * * *"
   workflow_dispatch:
 
 permissions:
