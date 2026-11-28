@@ -1,14 +1,55 @@
-"""Reddit — official public RSS (reddit.com blocks anonymous JSON from many
-IPs with 403, but the .rss feeds work if you pace requests; we sleep between
-feeds and retry once inside http.fetch).
-Feeds: r/popular top-of-day (Reddit's front door; US-weighted from US egress,
-Reddit publishes no US-only feed), r/memes and r/funny top-of-day for memes.
-RSS carries no upvote counts, so Reddit scoring leans on rank (Reddit's own
-top sort IS score-ordered) with engagement neutral — see SPEC.md."""
+"""Reddit — RSS ended 2026-11-13 (Reddit shut down all .rss feeds; every URL
+now returns HTTP 404 with an empty "Not Found" Atom doc). Primary source is
+now the Arctic Shift archive (Pushshift successor, free, no key): posts from
+the last 24h for r/memes and r/funny, ranked locally by archived score.
+Caveats: r/popular is a curated feed, not a subreddit, so it is not archived
+and has no replacement; archived scores/comment counts lag live Reddit, so
+ranking is approximate — status is reported LIMITED, never OK. The legacy
+RSS path remains as a fallback if Arctic Shift is down (or RSS ever returns).
+Reddit publishes no US-only feed; these subreddits are global."""
 from __future__ import annotations
-import html, re, time, xml.etree.ElementTree as ET
+import html, json, re, time, xml.etree.ElementTree as ET
 from ..http import fetch
 from ..models import Item
+
+ARCTIC = "https://arctic-shift.photon-reddit.com/api/posts/search"
+ARCTIC_FEEDS = [("memes", True, 15), ("funny", True, 10)]  # (sub, is_meme, take)
+
+def collect_arctic() -> tuple[list[Item], list[str]]:
+    """Last-24h posts per subreddit from Arctic Shift, ranked by score."""
+    import time as _t
+    after = int(_t.time()) - 24 * 3600
+    all_items, notes = [], []
+    for sub, is_meme, take in ARCTIC_FEEDS:
+        r = fetch(f"{ARCTIC}?subreddit={sub}&after={after}&limit=100&sort=desc")
+        if not r.ok:
+            notes.append(f"r/{sub} FAILED ({r.error})"); continue
+        try:
+            posts = json.loads(r.text).get("data", [])
+        except ValueError:
+            notes.append(f"r/{sub} FAILED (archive JSON parse)"); continue
+        posts.sort(key=lambda p: (p.get("score") or 0, p.get("num_comments") or 0), reverse=True)
+        got = []
+        for p in posts[:take]:
+            permalink = p.get("permalink") or ""
+            url = "https://www.reddit.com" + permalink if permalink else (p.get("url") or "")
+            if not p.get("title") or not url: continue
+            img = ""
+            u = p.get("url") or ""
+            if "i.redd.it" in u: img = u
+            else:
+                try: img = p["preview"]["images"][0]["source"]["url"].replace("&amp;", "&")
+                except Exception: img = ""
+            got.append(Item(
+                platform="reddit", title=p["title"].strip(), url=url,
+                rank=len(got) + 1, list_size=take,
+                author=f"r/{sub} /u/{p.get('author','')}".strip(),
+                summary_src=f"Top of r/{sub} in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+                metrics={"score": p.get("score") or 0, "comments": p.get("num_comments") or 0, "image": img},
+                is_meme=is_meme,
+            ))
+        all_items.extend(got); notes.append(f"r/{sub} {len(got)}")
+    return all_items, notes
 
 NS = {"a": "http://www.w3.org/2005/Atom"}
 FEEDS = [
@@ -42,6 +83,10 @@ def parse_feed(xml_text: str, sub: str, is_meme: bool, limit: int) -> list[Item]
     return items
 
 def collect(limit: int = 40):
+    arc_items, arc_notes = collect_arctic()
+    if arc_items:
+        return arc_items[:limit], ("LIMITED — Arctic Shift archive (Reddit RSS ended Nov 13, 2026; "
+                                    "no r/popular; scores lag): " + ", ".join(arc_notes))
     all_items, notes = [], []
     for sub, url, is_meme, lim in FEEDS:
         r = fetch(url)
@@ -57,5 +102,6 @@ def collect(limit: int = 40):
             except ET.ParseError as e:
                 notes.append(f"r/{sub} FAILED (RSS parse: {e})")
         time.sleep(8)  # Reddit rate-limits bursts (429s) — pace the feeds
-    status = ("OK — " + ", ".join(notes)) if all_items else ("FAILED — " + "; ".join(notes))
+    status = ("OK — " + ", ".join(notes)) if all_items else \
+             ("FAILED — arctic: " + "; ".join(arc_notes) + " | rss: " + "; ".join(notes))
     return all_items[:limit], status
