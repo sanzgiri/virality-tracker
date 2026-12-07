@@ -1,0 +1,86 @@
+name: Publish Why It Spread to Substack
+
+# Publishes the day's Why It Spread post to whyitspread.substack.com with
+# zero Muse involvement: make_post.py builds the post from the tracker's
+# latest digest (digests/*.json), publish.py sends it via Substack's
+# unofficial API using the SUBSTACK_COOKIE repo secret.
+#
+# Triggers: after the daily tracker workflow finishes (weekdays only —
+# checked in the first step, since workflow_run can't filter by weekday),
+# a 17:00 UTC weekday fallback cron (~noon PT), and manual dispatch.
+# Dedupe: substack/published.json records every published slug; a post
+# whose slug is recorded is skipped, so overlapping triggers never
+# double-post. If SUBSTACK_COOKIE is not set, publishing is skipped
+# gracefully and the generated post is still committed.
+
+on:
+  workflow_run:
+    workflows: ["Daily virality digest + site"]
+    types: [completed]
+  schedule:
+    - cron: "0 17 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-substack
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Weekday check (workflow_run only fires the check; others already weekday-scoped)
+        id: weekday
+        run: |
+          dow=$(TZ=America/Los_Angeles date +%u)
+          if [ "$dow" -ge 6 ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Weekend (PT) — Why It Spread publishes weekdays only; skipping."
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.weekday.outputs.run == 'true'
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        if: steps.weekday.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+      - name: Generate today's post if missing
+        if: steps.weekday.outputs.run == 'true'
+        env:
+          TZ: America/Los_Angeles
+        run: python3 substack/make_post.py
+      - name: Publish today's post
+        if: steps.weekday.outputs.run == 'true'
+        env:
+          TZ: America/Los_Angeles
+          SUBSTACK_COOKIE: ${{ secrets.SUBSTACK_COOKIE }}
+        run: |
+          post="substack/posts/$(date +%F).md"
+          if [ ! -f "$post" ]; then
+            echo "No post file for today ($post) — nothing to publish."
+            exit 0
+          fi
+          if [ -z "$SUBSTACK_COOKIE" ]; then
+            echo "SUBSTACK_COOKIE secret is not set — skipping publish (see substack/README.md for setup)."
+            exit 0
+          fi
+          python3 substack/publish.py "$post"
+      - name: Commit post + registry back
+        if: steps.weekday.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add substack/posts substack/published.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Why It Spread post $(TZ=America/Los_Angeles date +%F)"
+            git push
+          fi
