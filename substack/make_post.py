@@ -121,6 +121,51 @@ def stats_line(item: dict, platforms) -> str:
     )
 
 
+def build_payload(digest: dict, digest_date: str) -> dict:
+    """Compact input payload for generate.py: ONLY the selected specimen's
+    data plus one-line runner-ups — never the whole digest. This is what
+    keeps the generation call's input tokens small and visible."""
+    item, platforms = pick_specimen(digest)
+    if item is None:
+        raise ValueError("Digest has no qualifying items (V>=60 or clustered)")
+    m = item.get("metrics", {})
+    metrics = {k: m[k] for k in ("views", "likes", "comments", "tweet_volume")
+               if m.get(k)}
+    items = {i["uid"]: i for i in digest.get("items", [])}
+    runner_ups = []
+    others = [items[u] for u in digest.get("qualified_uids", [])
+              if u in items and u != item["uid"]]
+    others.sort(key=lambda i: i.get("virality") or 0, reverse=True)
+    for o in others[:3]:
+        runner_ups.append(
+            f"{o['title']} — {o['platform']}, V{o.get('virality', '?')}, "
+            f"#{o.get('rank', '?')}"
+        )
+    return {
+        "date": digest_date,
+        "specimen": {
+            "title": item["title"],
+            "platform": item["platform"],
+            "rank": item.get("rank"),
+            "list_size": item.get("list_size"),
+            "author": item.get("author", ""),
+            "url": item.get("url", ""),
+            "summary": (item.get("summary_src") or "").strip(),
+            "virality": item.get("virality"),
+            "tier": item.get("tier", ""),
+            "metrics": metrics,
+            "cluster_platforms": platforms,
+            "is_meme": bool(item.get("is_meme")),
+        },
+        "runner_ups": runner_ups,
+        "coverage": [
+            f"{c['platform']}: {_short_status(c['status'])}"
+            for c in digest.get("coverage", [])
+        ],
+        "tracker_url": "https://sanzgiri.github.io/virality-tracker/",
+    }
+
+
 def build_post(digest: dict, digest_date: str) -> str:
     item, platforms = pick_specimen(digest)
     if item is None:

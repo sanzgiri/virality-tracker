@@ -1,8 +1,9 @@
 name: Publish Why It Spread to Substack
 
 # Publishes the day's Why It Spread post to whyitspread.substack.com with
-# zero Muse involvement: make_post.py builds the post from the tracker's
-# latest digest (digests/*.json), publish.py sends it via Substack's
+# zero Muse plan tokens: generate.py writes the post with ONE Gemini API
+# call (free tier, GEMINI_API_KEY secret; template fallback if unset) from
+# the tracker's latest digest, publish.py sends it via Substack's
 # unofficial API using the SUBSTACK_COOKIE repo secret.
 #
 # Triggers: after the daily tracker workflow finishes (weekdays only —
@@ -51,11 +52,16 @@ jobs:
         if: steps.weekday.outputs.run == 'true'
         with:
           python-version: "3.12"
-      - name: Generate today's post if missing
+      - name: Generate today's post if missing (Gemini, one call; template fallback)
         if: steps.weekday.outputs.run == 'true'
         env:
           TZ: America/Los_Angeles
-        run: python3 substack/make_post.py
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "GEMINI_API_KEY secret is not set — generate.py will use the template fallback (see substack/README.md)."
+          fi
+          python3 substack/generate.py
       - name: Publish today's post
         if: steps.weekday.outputs.run == 'true'
         env:

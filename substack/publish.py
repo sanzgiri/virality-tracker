@@ -169,12 +169,27 @@ def already_published(reg: dict, slug: str) -> bool:
     return any(p.get("slug") == slug for p in reg.get("posts", []))
 
 
-def record(reg: dict, slug: str, url: str, title: str):
-    reg.setdefault("posts", []).append(
-        {"slug": slug, "title": title, "url": url,
-         "published_date": date.today().isoformat()}
-    )
+def record(reg: dict, slug: str, url: str, title: str, meta: dict = None):
+    entry = {"slug": slug, "title": title, "url": url,
+             "published_date": date.today().isoformat()}
+    if meta:
+        for key in ("generator", "model", "tokens_in", "tokens_out"):
+            if meta.get(key) is not None:
+                entry[key] = meta[key]
+    reg.setdefault("posts", []).append(entry)
     REGISTRY.write_text(json.dumps(reg, indent=2) + "\n")
+
+
+def load_meta_for(post_path: Path):
+    """Generation sidecar written by generate.py (usage/model), if present."""
+    # posts are named YYYY-MM-DD.md -> sidecar YYYY-MM-DD.meta.json
+    sidecar = post_path.parent / (post_path.stem + ".meta.json")
+    if sidecar.exists():
+        try:
+            return json.loads(sidecar.read_text())
+        except json.JSONDecodeError:
+            return None
+    return None
 
 
 # -------------------------------------------------------------------- http
@@ -254,7 +269,7 @@ def main(argv=None) -> int:
         return 0
 
     url = publish(title, body_md, cookie)
-    record(reg, slug, url, title)
+    record(reg, slug, url, title, meta=load_meta_for(path))
     print(f"PUBLISHED: {title}\n{url}")
     return 0
 
