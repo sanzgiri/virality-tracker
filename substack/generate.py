@@ -34,7 +34,7 @@ import make_post  # noqa: E402
 
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta/models"
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
-MAX_OUTPUT_TOKENS = 4000
+MAX_OUTPUT_TOKENS = 8000
 REQUIRED_SECTIONS = [
     "## The Specimen", "## Where Did This Come From?", "## Why Now?",
     "## What It Says About Us", "## The Check", "Sources:", "Disclosure:",
@@ -67,7 +67,11 @@ def build_request(model: str, payload: dict) -> dict:
         "generationConfig": {
             "temperature": 0.7,
             "maxOutputTokens": MAX_OUTPUT_TOKENS,
-            "thinkingConfig": {"thinkingBudget": 0},
+            # No thinkingConfig: gemini-3.5-flash-lite rejects
+            # thinkingBudget with HTTP 400 (verified 2026-12-08);
+            # 2.5-flash accepted it. The lite model thinks internally
+            # anyway and returns thought signatures, which the parser
+            # ignores (it only joins part text).
         },
     }
 
