@@ -37,6 +37,30 @@ ledger back and push.
    cp substack/mac/com.sanzgiri.whyitspread.plist ~/Library/LaunchAgents/
    launchctl load ~/Library/LaunchAgents/com.sanzgiri.whyitspread.plist
    ```
+4. Optional but recommended — the 09:00 generate-only job (see
+   "Preview before publication" below):
+   ```
+   cp substack/mac/com.sanzgiri.whyitspread-generate.plist ~/Library/LaunchAgents/
+   launchctl load ~/Library/LaunchAgents/com.sanzgiri.whyitspread-generate.plist
+   ```
+
+## Preview before publication
+
+With the generate-only job installed, the day runs in two phases:
+
+- **09:00** — `run_daily.sh --generate-only` pulls, generates the day's
+  post, and commits `substack/posts/<date>.md` to this repo. Nothing is
+  published.
+- **09:00–12:00** — read the post at
+  `github.com/sanzgiri/virality-tracker/blob/main/substack/posts/<date>.md`
+  (or in the local clone). Edit it in the GitHub web UI if you like —
+  human edits are published as-is. **Delete the file to veto that day's
+  post entirely.**
+- **12:00** — the normal job pulls (picking up any edits), skips
+  generation because the file exists, and publishes its contents.
+
+No review is required: if you never look, the noon run publishes the
+generated post exactly as before.
 
 ## Test manually
 
