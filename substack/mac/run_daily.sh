@@ -21,6 +21,16 @@
 set -uo pipefail
 export TZ=America/Los_Angeles
 
+# --generate-only: pull + generate + commit the post file, but do NOT
+# publish. The 09:00 launchd job runs in this mode so the day's post is
+# sitting in the repo (readable/editable on GitHub) hours before the
+# 12:00 job publishes whatever the file contains then. Deleting the
+# file before noon vetoes that day's post.
+GEN_ONLY=0
+if [ "${1:-}" = "--generate-only" ]; then
+  GEN_ONLY=1
+fi
+
 LOG="$HOME/.whyitspread.log"
 log() { echo "[$(date '+%Y-%m-%d %H:%M:%S %Z')] $*" >>"$LOG"; }
 
@@ -63,7 +73,9 @@ fi
 
 POST="substack/posts/$TODAY.md"
 PUB_RC=0
-if [ -f "$POST" ]; then
+if [ "$GEN_ONLY" -eq 1 ]; then
+  log "Generate-only mode — $POST committed for review, not published."
+elif [ -f "$POST" ]; then
   python3 substack/publish.py "$POST" >>"$LOG" 2>&1
   PUB_RC=$?
   if [ "$PUB_RC" -ne 0 ]; then
