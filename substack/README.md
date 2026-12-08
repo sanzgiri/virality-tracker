@@ -109,3 +109,12 @@ python3 -m unittest discover -s substack/tests -v  # offline tests (API mocked)
 Note: the cookie must never be committed — `published.json` and `posts/`
 are safe to commit; the cookie lives only in the GitHub secret / your
 local environment.
+
+## Publishing route (updated 2026-12-07)
+
+Publishing now runs from the owner's Mac — see `substack/mac/README.md`.
+Substack is behind Cloudflare, which blocks the publish API from GitHub
+datacenter IPs (HTTP 403 "Just a moment..."), so the
+`Publish Why It Spread to Substack` Actions workflow is disabled. The
+tracker Action still commits `digests/*.json` daily; the Mac runner
+pulls, generates (Gemini), publishes, and commits the ledger back.
