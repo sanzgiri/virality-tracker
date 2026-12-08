@@ -2,7 +2,7 @@
 """Generate today's Why It Spread post with ONE Gemini API call.
 
 Provider: Google Gemini (AI Studio free tier by default), model from the
-MODEL env var (default gemini-2.5-flash), key from GEMINI_API_KEY.
+MODEL env var (default gemini-3.5-flash-lite), key from GEMINI_API_KEY.
 Single-shot: one request, no tools, no agent loop, no retries. The fixed
 style/format spec is the system instruction; the user content is ONLY the
 compact specimen payload built by make_post.build_payload (specimen +
@@ -33,7 +33,7 @@ sys.path.insert(0, str(HERE))
 import make_post  # noqa: E402
 
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta/models"
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 MAX_OUTPUT_TOKENS = 4000
 REQUIRED_SECTIONS = [
     "## The Specimen", "## Where Did This Come From?", "## Why Now?",
