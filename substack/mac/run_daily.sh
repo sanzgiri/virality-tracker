@@ -36,10 +36,15 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/../.." && pwd)"
 cd "$REPO_ROOT" || { log "ERROR: cannot cd to $REPO_ROOT"; exit 1; }
 
 if [ -f "$HOME/.whyitspread.env" ]; then
-  set -a
-  # shellcheck disable=SC1091
-  . "$HOME/.whyitspread.env"
-  set +a
+  # Parse KEY=VALUE lines literally — never source the file. A pasted
+  # cookie header contains ';' and '$', which would execute/expand if
+  # sourced (that exact failure killed the first manual run, 2026-12-07).
+  while IFS='=' read -r _k _v; do
+    case "$_k" in
+      GEMINI_API_KEY|SUBSTACK_COOKIE) export "$_k=$_v" ;;
+    esac
+  done < "$HOME/.whyitspread.env"
+  unset _k _v
 else
   log "WARN: ~/.whyitspread.env not found — generation/publishing will skip."
 fi
