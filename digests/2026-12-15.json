@@ -1,0 +1,4807 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T09:11:18.850772+00:00",
+ "coverage": [
+  {
+   "platform": "youtube",
+   "status": "OK \u2014 30 trending US videos (snapshot 2026-12-15) (daily mirror of YouTube's official US chart)"
+  },
+  {
+   "platform": "tiktok",
+   "status": "FAILED (no video entries parsed \u2014 radar layout changed?)"
+  },
+  {
+   "platform": "x",
+   "status": "OK \u2014 40 US trends (latest hourly card, via trends24 mirror of X)"
+  },
+  {
+   "platform": "reddit",
+   "status": "LIMITED \u2014 Arctic Shift archive (Reddit RSS ended Nov 13, 2026; no r/popular; scores lag): r/memes 15, r/funny 10"
+  },
+  {
+   "platform": "google_trends",
+   "status": "OK \u2014 10 trending US searches (RSS)"
+  },
+  {
+   "platform": "linkedin",
+   "status": "LIMITED \u2014 4 LinkedIn News editor-pick posts (no public trending feed or metrics exist)"
+  },
+  {
+   "platform": "facebook",
+   "status": "BLOCKED \u2014 facebook: login/app shell, no public items served; instagram: login/app shell, no public items served. No public anonymous trending surface exists post-CrowdTangle."
+  },
+  {
+   "platform": "instagram",
+   "status": "Same Meta surface as Facebook \u2014 see above."
+  },
+  {
+   "platform": "memes",
+   "status": "OK \u2014 12 meme entries from Know Your Meme front page"
+  }
+ ],
+ "items": [
+  {
+   "platform": "youtube",
+   "title": "YoungBoy Never Broke Again - Exit [Official Video]",
+   "url": "https://www.youtube.com/watch?v=mSeXTKI8Dzs",
+   "rank": 1,
+   "list_size": 50,
+   "author": "YoungBoy Never Broke Again",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 911000,
+    "likes": 104000,
+    "comments": 11800,
+    "image": "https://i.ytimg.com/vi/mSeXTKI8Dzs/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 82.8,
+    "_velocity": 100.0,
+    "_engagement_pct": 96.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 73.3,
+   "tier": "Viral",
+   "why": [],
+   "uid": "e41dae8a8bb8"
+  },
+  {
+   "platform": "youtube",
+   "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+   "url": "https://www.youtube.com/watch?v=xzusELQ8lJU",
+   "rank": 2,
+   "list_size": 50,
+   "author": "Warner Bros.",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 8730000,
+    "likes": 239000,
+    "comments": 18400,
+    "image": "https://i.ytimg.com/vi/xzusELQ8lJU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 100.0,
+    "_velocity": 98.0,
+    "_engagement_pct": 69.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 73.3,
+   "tier": "Viral",
+   "why": [],
+   "uid": "da05e7fdff1b"
+  },
+  {
+   "platform": "x",
+   "title": "Steelers",
+   "url": "https://twitter.com/search?q=Steelers",
+   "rank": 1,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 70.0,
+   "tier": "Viral",
+   "why": [],
+   "uid": "740ab194e9da"
+  },
+  {
+   "platform": "memes",
+   "title": "Pord",
+   "url": "https://knowyourmeme.com/memes/pord",
+   "rank": 1,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/931/Untitled_Design_(46).png",
+    "_group_size": 12,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 70.0,
+   "tier": "Viral",
+   "why": [],
+   "uid": "8c1e5182a9c9"
+  },
+  {
+   "platform": "linkedin",
+   "title": "Join me for the final Office Hours of the year! this Wednesday at 3pm EST the Hello Monday community goes live",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7538286061559599104-fu2g",
+   "rank": 1,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "Join me for the final Office Hours of the year! this Wednesday at 3pm EST the Hello Monday community goes live from my LinkedIn profile. We like to call it the kindest corner of the internet. Come see for yourself! Find us here: https://lnkd.in/gEpkTAjA",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 4,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "0e7a703f2587"
+  },
+  {
+   "platform": "x",
+   "title": "#AvengersDoomsday",
+   "url": "https://twitter.com/search?q=#AvengersDoomsday",
+   "rank": 2,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 97.4,
+    "_velocity": 98.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 68.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "312410781807"
+  },
+  {
+   "platform": "x",
+   "title": "#JohnCenaClassic",
+   "url": "https://twitter.com/search?q=#JohnCenaClassic",
+   "rank": 3,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 94.9,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 67.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "addb70ef0306"
+  },
+  {
+   "platform": "youtube",
+   "title": "Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer",
+   "url": "https://www.youtube.com/watch?v=vRq5f75XuyU",
+   "rank": 8,
+   "list_size": 50,
+   "author": "Marvel Entertainment",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3280000,
+    "likes": 84000,
+    "comments": 5670,
+    "image": "https://i.ytimg.com/vi/vRq5f75XuyU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 93.1,
+    "_velocity": 86.0,
+    "_engagement_pct": 58.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.8,
+   "tier": "Rising",
+   "why": [],
+   "uid": "7512be491483"
+  },
+  {
+   "platform": "x",
+   "title": "Mason Rudolph",
+   "url": "https://twitter.com/search?q=Mason%20Rudolph",
+   "rank": 4,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 92.3,
+    "_velocity": 94.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.8,
+   "tier": "Rising",
+   "why": [],
+   "uid": "5790b26f320d"
+  },
+  {
+   "platform": "memes",
+   "title": "Pleccative Numbers",
+   "url": "https://knowyourmeme.com/memes/pleccative-numbers",
+   "rank": 2,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/901/pleccativenumberscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 90.9,
+    "_velocity": 95.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "0e4fca479ce3"
+  },
+  {
+   "platform": "youtube",
+   "title": "WITTYALIEN vs GOTHAM CHESS BATTLE",
+   "url": "https://www.youtube.com/watch?v=OMRwo4zW4bc",
+   "rank": 6,
+   "list_size": 50,
+   "author": "GothamChess",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 1910000,
+    "likes": 47000,
+    "comments": 3390,
+    "image": "https://i.ytimg.com/vi/OMRwo4zW4bc/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 89.7,
+    "_velocity": 90.0,
+    "_engagement_pct": 55.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 64.9,
+   "tier": "Rising",
+   "why": [],
+   "uid": "c6e0ad5523ba"
+  },
+  {
+   "platform": "reddit",
+   "title": "Anyone else tired of this song and dance at this point?",
+   "url": "https://www.reddit.com/r/memes/comments/1ykyj9b/anyone_else_tired_of_this_song_and_dance_at_this/",
+   "rank": 1,
+   "list_size": 15,
+   "author": "r/memes /u/ConanCimmerian",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 3235,
+    "comments": 79,
+    "image": "https://i.redd.it/biv559kudl7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 91.7,
+    "_velocity": 100.0,
+    "_engagement_pct": 37.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 64.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "7ae0f345612e"
+  },
+  {
+   "platform": "x",
+   "title": "Embiid",
+   "url": "https://twitter.com/search?q=Embiid",
+   "rank": 5,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 89.7,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 64.4,
+   "tier": "Rising",
+   "why": [],
+   "uid": "63975cfaf32e"
+  },
+  {
+   "platform": "youtube",
+   "title": "This Game WILL Destroy Friendships",
+   "url": "https://www.youtube.com/watch?v=SBy92myYJMg",
+   "rank": 15,
+   "list_size": 50,
+   "author": "SMii7Y",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3390000,
+    "likes": 91100,
+    "comments": 1660,
+    "image": "https://i.ytimg.com/vi/SBy92myYJMg/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 96.6,
+    "_velocity": 72.0,
+    "_engagement_pct": 62.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 64.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "5f5b8e993226"
+  },
+  {
+   "platform": "x",
+   "title": "Travis Hunter",
+   "url": "https://twitter.com/search?q=Travis%20Hunter",
+   "rank": 6,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 87.2,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 63.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "4ed0437ad5e0"
+  },
+  {
+   "platform": "reddit",
+   "title": "A seal accidentally pops up and scares a polar bear cub while it was happily making snowballs",
+   "url": "https://www.reddit.com/r/funny/comments/1yl3mux/a_seal_accidentally_pops_up_and_scares_a_polar/",
+   "rank": 1,
+   "list_size": 10,
+   "author": "r/funny /u/drxwninglxssons",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 21064,
+    "comments": 258,
+    "image": "https://external-preview.redd.it/Y3U2YTNyNnVpbTdpMUQRLIoedRJi0olV-v4wMBUIvru13gO-xLQj7U6PwH6A.jpeg?format=pjpg&auto=webp&s=06e94069328756b92a6eb59fa1a74daa6b39261f",
+    "_group_size": 25,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 8.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.7,
+   "tier": "Rising",
+   "why": [],
+   "uid": "1320ef5a64ef"
+  },
+  {
+   "platform": "reddit",
+   "title": "How am I supposed to say this into the speaker box without giggling like a school girl? \ud83d\ude06",
+   "url": "https://www.reddit.com/r/funny/comments/1yksqaz/how_am_i_supposed_to_say_this_into_the_speaker/",
+   "rank": 3,
+   "list_size": 10,
+   "author": "r/funny /u/DeltronFF",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 2864,
+    "comments": 174,
+    "image": "https://i.redd.it/hj6jlwbe8k7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 83.3,
+    "_velocity": 80.0,
+    "_engagement_pct": 62.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.7,
+   "tier": "Rising",
+   "why": [],
+   "uid": "1ee550cb26cc"
+  },
+  {
+   "platform": "x",
+   "title": "DK Metcalf",
+   "url": "https://twitter.com/search?q=DK%20Metcalf",
+   "rank": 7,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 84.6,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "ce295a8df347"
+  },
+  {
+   "platform": "memes",
+   "title": "Memes",
+   "url": "https://knowyourmeme.com/memes/memes",
+   "rank": 3,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/002/058/meme.jpg",
+    "_group_size": 12,
+    "_reach_pct": 81.8,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "b3cfc50fbf77"
+  },
+  {
+   "platform": "google_trends",
+   "title": "fitness",
+   "url": "https://trends.google.com/trending?geo=US&search=fitness",
+   "rank": 10,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Dick Van Dyke Celebrates 101st Birthday with Wife Arlene Silver Leading Heartfelt Tributes (via People.com)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 2000,
+    "news_url": "https://people.com/dick-van-dyke-celebrates-101st-birthday-with-wife-arlene-silver-leading-heartfelt-tributes-12373337",
+    "news_title": "Dick Van Dyke Celebrates 101st Birthday with Wife Arlene Silver Leading Heartfelt Tributes",
+    "news_source": "People.com",
+    "_group_size": 10,
+    "_reach_pct": 100.0,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "e4b1db745d0e"
+  },
+  {
+   "platform": "x",
+   "title": "Jags",
+   "url": "https://twitter.com/search?q=Jags",
+   "rank": 8,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 82.1,
+    "_velocity": 86.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 60.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "475a82bae453"
+  },
+  {
+   "platform": "google_trends",
+   "title": "chicago weather snowfall",
+   "url": "https://trends.google.com/trending?geo=US&search=chicago%20weather%20snowfall",
+   "rank": 7,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Winter weather advisory issued for parts of area as snow continues to fall (via NBC 5 Chicago)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
+    "news_title": "Winter weather advisory issued for parts of area as snow continues to fall",
+    "news_source": "NBC 5 Chicago",
+    "_group_size": 10,
+    "_reach_pct": 88.9,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 60.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "8d412a404465"
+  },
+  {
+   "platform": "reddit",
+   "title": "True story",
+   "url": "https://www.reddit.com/r/memes/comments/1ykzz2e/true_story/",
+   "rank": 4,
+   "list_size": 15,
+   "author": "r/memes /u/Minute-Pomelo9302",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 2372,
+    "comments": 178,
+    "image": "https://i.redd.it/2obszg64pl7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 75.0,
+    "_velocity": 80.0,
+    "_engagement_pct": 66.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 59.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1a3426792c0c"
+  },
+  {
+   "platform": "x",
+   "title": "Zilla",
+   "url": "https://twitter.com/search?q=Zilla",
+   "rank": 9,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 79.5,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c46f136f1626"
+  },
+  {
+   "platform": "reddit",
+   "title": "Can you ask first",
+   "url": "https://www.reddit.com/r/memes/comments/1yl5htt/can_you_ask_first/",
+   "rank": 2,
+   "list_size": 15,
+   "author": "r/memes /u/sjmaeff",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 3063,
+    "comments": 57,
+    "image": "https://i.redd.it/3ntzt8dizm7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 87.5,
+    "_velocity": 93.3,
+    "_engagement_pct": 20.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "fadf4bf9c8ab"
+  },
+  {
+   "platform": "x",
+   "title": "Marcus Smart",
+   "url": "https://twitter.com/search?q=Marcus%20Smart",
+   "rank": 10,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 76.9,
+    "_velocity": 82.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "170b1ea5ae75"
+  },
+  {
+   "platform": "reddit",
+   "title": "Dominoes",
+   "url": "https://www.reddit.com/r/funny/comments/1ykwtmf/dominoes/",
+   "rank": 2,
+   "list_size": 10,
+   "author": "r/funny /u/TexasRed806",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 9320,
+    "comments": 108,
+    "image": "https://i.redd.it/isbyg8a71l7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 95.8,
+    "_velocity": 90.0,
+    "_engagement_pct": 4.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "99b1a40bf6be"
+  },
+  {
+   "platform": "memes",
+   "title": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "url": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+   "rank": 4,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/792/husscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 72.7,
+    "_velocity": 85.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f44ae640e317"
+  },
+  {
+   "platform": "x",
+   "title": "Trevor Lawrence",
+   "url": "https://twitter.com/search?q=Trevor%20Lawrence",
+   "rank": 11,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 74.4,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1b4f6f7d26bf"
+  },
+  {
+   "platform": "linkedin",
+   "title": "My AI assistant got me to Inbox Zero! Then it asked about my daughter",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7538260930195955712-g183",
+   "rank": 2,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "My AI assistant got me to Inbox Zero! Then it asked about my daughter. The first part was wonderful. In half an hour, I felt something I rarely feel: in control of my information life. The second part happened after a long day. My wife was out. I\u2019d finally gotten the kids to bed. I was standing in the kitchen, feeling sad and lonely\u2014the kind of moment when I might call a friend. Then my assistant\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 4,
+    "_reach_pct": 66.7,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 55.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1b50d84b0377"
+  },
+  {
+   "platform": "youtube",
+   "title": "Doomsday x Fortnite Reload | Trailer",
+   "url": "https://www.youtube.com/watch?v=3W4r9k3NP6k",
+   "rank": 11,
+   "list_size": 50,
+   "author": "Fortnite",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 901000,
+    "likes": 20400,
+    "comments": 925,
+    "image": "https://i.ytimg.com/vi/3W4r9k3NP6k/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 79.3,
+    "_velocity": 80.0,
+    "_engagement_pct": 37.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 55.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "df34fc22fe4f"
+  },
+  {
+   "platform": "google_trends",
+   "title": "what is the mystery virus going around",
+   "url": "https://trends.google.com/trending?geo=US&search=what%20is%20the%20mystery%20virus%20going%20around",
+   "rank": 8,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "What Is the 'Mystery Virus' That's Going Around? (via Time Magazine)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://time.com/article/2026/12/14/mystery-virus-going-around/",
+    "news_title": "What Is the 'Mystery Virus' That's Going Around?",
+    "news_source": "Time Magazine",
+    "_group_size": 10,
+    "_reach_pct": 77.8,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 55.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "aa7b2e2779b4"
+  },
+  {
+   "platform": "x",
+   "title": "Mike McCarthy",
+   "url": "https://twitter.com/search?q=Mike%20McCarthy",
+   "rank": 12,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 71.8,
+    "_velocity": 78.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "420f413ed3bf"
+  },
+  {
+   "platform": "reddit",
+   "title": "It feels unsettling",
+   "url": "https://www.reddit.com/r/memes/comments/1ykwrq9/it_feels_unsettling/",
+   "rank": 3,
+   "list_size": 15,
+   "author": "r/memes /u/Drcold1O",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 2641,
+    "comments": 58,
+    "image": "https://i.redd.it/n9vfdqep0l7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 79.2,
+    "_velocity": 86.7,
+    "_engagement_pct": 25.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "531609bc4c2e"
+  },
+  {
+   "platform": "google_trends",
+   "title": "spectrum outage",
+   "url": "https://trends.google.com/trending?geo=US&search=spectrum%20outage",
+   "rank": 5,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "'Internet will shut down in 42 hours' prediction goes viral after outages (via Inshorts)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://inshorts.com/en/news/-internet-will-shut-down-in-42-hours--prediction-goes-viral-after-outages-1797242075522",
+    "news_title": "'Internet will shut down in 42 hours' prediction goes viral after outages",
+    "news_source": "Inshorts",
+    "_group_size": 10,
+    "_reach_pct": 66.7,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b9e7f809f629"
+  },
+  {
+   "platform": "youtube",
+   "title": "That\u2019s Not My Dad\u2026 (FULL GAME)",
+   "url": "https://www.youtube.com/watch?v=-QWacGg1TQ4",
+   "rank": 3,
+   "list_size": 50,
+   "author": "CaseOh",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 360000,
+    "likes": 8230,
+    "comments": 867,
+    "image": "https://i.ytimg.com/vi/-QWacGg1TQ4/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 55.2,
+    "_velocity": 96.0,
+    "_engagement_pct": 51.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4cfce8c1a6b7"
+  },
+  {
+   "platform": "youtube",
+   "title": "Avengers: Doomsday \u2013 Thor and Steve vs Doom Fight Scene | Doomsday Trailer",
+   "url": "https://www.youtube.com/watch?v=V-r3dF9LlhU",
+   "rank": 14,
+   "list_size": 50,
+   "author": "timeory",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 1350000,
+    "likes": 16600,
+    "comments": 872,
+    "image": "https://i.ytimg.com/vi/V-r3dF9LlhU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 86.2,
+    "_velocity": 74.0,
+    "_engagement_pct": 24.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5cbcba3f9a57"
+  },
+  {
+   "platform": "x",
+   "title": "Jake LaRavia",
+   "url": "https://twitter.com/search?q=Jake%20LaRavia",
+   "rank": 13,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 69.2,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2e92d3cd917a"
+  },
+  {
+   "platform": "youtube",
+   "title": "I played 7 Souls-Like games you've never heard of",
+   "url": "https://www.youtube.com/watch?v=xB5AlprMEok",
+   "rank": 21,
+   "list_size": 50,
+   "author": "Iron Pineapple",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 478000,
+    "likes": 15600,
+    "comments": 1510,
+    "image": "https://i.ytimg.com/vi/xB5AlprMEok/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 62.1,
+    "_velocity": 60.0,
+    "_engagement_pct": 79.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0099df95198b"
+  },
+  {
+   "platform": "reddit",
+   "title": "A gentlemen's disagreement",
+   "url": "https://www.reddit.com/r/memes/comments/1ykue4d/a_gentlemens_disagreement/",
+   "rank": 5,
+   "list_size": 15,
+   "author": "r/memes /u/hooli-ceo",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 1608,
+    "comments": 54,
+    "image": "https://i.redd.it/8hiwuloxjk7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 70.8,
+    "_velocity": 73.3,
+    "_engagement_pct": 45.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "aad1a2a98c8b"
+  },
+  {
+   "platform": "memes",
+   "title": "Malfoid Female Draco Malfoy",
+   "url": "https://knowyourmeme.com/memes/malfoid-female-draco-malfoy",
+   "rank": 5,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/554/malfoidcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 63.6,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "565640dbcf01"
+  },
+  {
+   "platform": "x",
+   "title": "Shiloh",
+   "url": "https://twitter.com/search?q=Shiloh",
+   "rank": 14,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 66.7,
+    "_velocity": 74.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 51.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "651c304bd593"
+  },
+  {
+   "platform": "google_trends",
+   "title": "ps5 pro",
+   "url": "https://trends.google.com/trending?geo=US&search=ps5%20pro",
+   "rank": 4,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out) (via The Verge)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+    "news_title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
+    "news_source": "The Verge",
+    "_group_size": 10,
+    "_reach_pct": 55.6,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 51.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "838080f65417"
+  },
+  {
+   "platform": "x",
+   "title": "Cedric Coward",
+   "url": "https://twitter.com/search?q=Cedric%20Coward",
+   "rank": 15,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 64.1,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 50.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "096a49c2c347"
+  },
+  {
+   "platform": "x",
+   "title": "Allar",
+   "url": "https://twitter.com/search?q=Allar",
+   "rank": 16,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 61.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1db65828ad3e"
+  },
+  {
+   "platform": "youtube",
+   "title": "SOLO QUEUE TO DIAMOND",
+   "url": "https://www.youtube.com/watch?v=1VzGG4jsQhc",
+   "rank": 9,
+   "list_size": 50,
+   "author": "Jynxzi",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 875000,
+    "likes": 7120,
+    "comments": 32,
+    "image": "https://i.ytimg.com/vi/1VzGG4jsQhc/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 75.9,
+    "_velocity": 84.0,
+    "_engagement_pct": 6.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 48.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "78d2a9ade2af"
+  },
+  {
+   "platform": "google_trends",
+   "title": "iman vellani",
+   "url": "https://trends.google.com/trending?geo=US&search=iman%20vellani",
+   "rank": 3,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "\u2018Avengers: Doomsday\u2019 Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team (via IMDb)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://www.imdb.com/news/ni66148851/?ref_=hm_tpnw_tp_2",
+    "news_title": "\u2018Avengers: Doomsday\u2019 Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
+    "news_source": "IMDb",
+    "_group_size": 10,
+    "_reach_pct": 44.4,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 48.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ef43ba7c9b66"
+  },
+  {
+   "platform": "memes",
+   "title": "Bad Apple",
+   "url": "https://knowyourmeme.com/memes/bad-apple",
+   "rank": 6,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/003/524/cover5.jpg",
+    "_group_size": 12,
+    "_reach_pct": 54.5,
+    "_velocity": 75.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ab4e59a9febe"
+  },
+  {
+   "platform": "x",
+   "title": "Sixers",
+   "url": "https://twitter.com/search?q=Sixers",
+   "rank": 17,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 59.0,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d7d8e57815e7"
+  },
+  {
+   "platform": "youtube",
+   "title": "Sean Rii - Meme Tonight (Official Music Video)",
+   "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+   "rank": 7,
+   "list_size": 50,
+   "author": "Sean Rii",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "views": 140000,
+    "likes": 4910,
+    "comments": 219,
+    "image": "https://i.ytimg.com/vi/Z1jtavBTw7U/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 24.1,
+    "_velocity": 88.0,
+    "_engagement_pct": 82.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "14edeb0a1b00"
+  },
+  {
+   "platform": "reddit",
+   "title": "The Duality of Nature (from Facebook friend)",
+   "url": "https://www.reddit.com/r/funny/comments/1yktagy/the_duality_of_nature_from_facebook_friend/",
+   "rank": 4,
+   "list_size": 10,
+   "author": "r/funny /u/msherretz",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 1290,
+    "comments": 30,
+    "image": "https://i.redd.it/sxhzqrdack7i1.png",
+    "_group_size": 25,
+    "_reach_pct": 66.7,
+    "_velocity": 70.0,
+    "_engagement_pct": 29.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b070b72882b5"
+  },
+  {
+   "platform": "youtube",
+   "title": "Top 50 Christmas Songs of All Time \ud83c\udf84 Best Christmas Songs Playlist 2027",
+   "url": "https://www.youtube.com/watch?v=pLSl81fH4ZU",
+   "rank": 4,
+   "list_size": 50,
+   "author": "Christmas Songs and Carols - Love to Sing",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 487000,
+    "likes": 1220,
+    "comments": 52,
+    "image": "https://i.ytimg.com/vi/pLSl81fH4ZU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 65.5,
+    "_velocity": 94.0,
+    "_engagement_pct": 0.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0d7b872c9fde"
+  },
+  {
+   "platform": "youtube",
+   "title": "THE TREES ARE CHASING ME [Trees Hate You]",
+   "url": "https://www.youtube.com/watch?v=MultE6Yiybg",
+   "rank": 12,
+   "list_size": 50,
+   "author": "Joe Bart Games",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 448000,
+    "likes": 7630,
+    "comments": 412,
+    "image": "https://i.ytimg.com/vi/MultE6Yiybg/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 58.6,
+    "_velocity": 78.0,
+    "_engagement_pct": 31.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "bf1c58844f84"
+  },
+  {
+   "platform": "x",
+   "title": "Jaguars",
+   "url": "https://twitter.com/search?q=Jaguars",
+   "rank": 18,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 56.4,
+    "_velocity": 66.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9c37d4e51bb2"
+  },
+  {
+   "platform": "google_trends",
+   "title": "azure",
+   "url": "https://trends.google.com/trending?geo=US&search=azure",
+   "rank": 2,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "A month after declaring \"Code Red,\" Microsoft suffers another outage (via Ars Technica)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+    "news_title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+    "news_source": "Ars Technica",
+    "_group_size": 10,
+    "_reach_pct": 33.3,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 45.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "36075056bcd5"
+  },
+  {
+   "platform": "reddit",
+   "title": "God forgive iPad users",
+   "url": "https://www.reddit.com/r/funny/comments/1ykqo3q/god_forgive_ipad_users/",
+   "rank": 5,
+   "list_size": 10,
+   "author": "r/funny /u/iamlvpreet",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 1201,
+    "comments": 31,
+    "image": "https://i.redd.it/08124rmztj7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 62.5,
+    "_velocity": 60.0,
+    "_engagement_pct": 41.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 45.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "31637f2794d7"
+  },
+  {
+   "platform": "x",
+   "title": "Skydive",
+   "url": "https://twitter.com/search?q=Skydive",
+   "rank": 19,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 53.8,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 44.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "30e977d416a4"
+  },
+  {
+   "platform": "youtube",
+   "title": "Fly Away Pt. 2",
+   "url": "https://www.youtube.com/watch?v=kSWGPxFDCuk",
+   "rank": 10,
+   "list_size": 50,
+   "author": "Wale - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 86300,
+    "likes": 3270,
+    "comments": 0,
+    "image": "https://i.ytimg.com/vi/kSWGPxFDCuk/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 17.2,
+    "_velocity": 82.0,
+    "_engagement_pct": 86.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "508531fbadf0"
+  },
+  {
+   "platform": "x",
+   "title": "#LakeShow",
+   "url": "https://twitter.com/search?q=#LakeShow",
+   "rank": 20,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 51.3,
+    "_velocity": 62.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7bc4ad6dd977"
+  },
+  {
+   "platform": "memes",
+   "title": "The Last Thing You See Before Getting Slimed Out",
+   "url": "https://knowyourmeme.com/memes/the-last-thing-you-see-before-getting-slimed-out",
+   "rank": 7,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/054/947/ltusc.jpg",
+    "_group_size": 12,
+    "_reach_pct": 45.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0fa9d84b68a6"
+  },
+  {
+   "platform": "youtube",
+   "title": "I SAVED a TRANSFORMER GIRL in Minecraft!",
+   "url": "https://www.youtube.com/watch?v=IlrImD_apoE",
+   "rank": 18,
+   "list_size": 50,
+   "author": "Cash",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 577000,
+    "likes": 4260,
+    "comments": 557,
+    "image": "https://i.ytimg.com/vi/IlrImD_apoE/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 69.0,
+    "_velocity": 66.0,
+    "_engagement_pct": 10.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 42.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3bedaf05a30e"
+  },
+  {
+   "platform": "youtube",
+   "title": "The Lord of the Rings: The Hunt for Gollum - Teaser Trailer - Warner Bros. UK & Ireland",
+   "url": "https://www.youtube.com/watch?v=v09xsw2LVCg",
+   "rank": 5,
+   "list_size": 50,
+   "author": "Warner Bros. UK & Ireland",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 168000,
+    "likes": 3570,
+    "comments": 493,
+    "image": "https://i.ytimg.com/vi/v09xsw2LVCg/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 31.0,
+    "_velocity": 92.0,
+    "_engagement_pct": 41.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 42.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "dd5dfd5f5277"
+  },
+  {
+   "platform": "x",
+   "title": "#DUUUVAL",
+   "url": "https://twitter.com/search?q=#DUUUVAL",
+   "rank": 21,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 48.7,
+    "_velocity": 60.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 42.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "16372f6393fc"
+  },
+  {
+   "platform": "reddit",
+   "title": "Sadness Yoga",
+   "url": "https://www.reddit.com/r/funny/comments/1ykyk6i/sadness_yoga/",
+   "rank": 7,
+   "list_size": 10,
+   "author": "r/funny /u/DABDEB",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 776,
+    "comments": 85,
+    "image": "https://external-preview.redd.it/aGVxZzJ2eXhkbDdpMbf5mZqhzTuN-xwx3uz50T6rcOvjsq87CyvoJG8BuNr9.png?format=pjpg&auto=webp&s=e5eb77fee4029f7a577650317318891b3925e026",
+    "_group_size": 25,
+    "_reach_pct": 45.8,
+    "_velocity": 40.0,
+    "_engagement_pct": 79.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 41.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8cf4b72d2198"
+  },
+  {
+   "platform": "youtube",
+   "title": "IT'S SHAKESPEARE COMPARED TO RINGS OF POWER \u2013 LOTR: The Hunt for Gollum Teaser Trailer REACTION",
+   "url": "https://www.youtube.com/watch?v=ew2zsarGJ8I",
+   "rank": 23,
+   "list_size": 50,
+   "author": "Nerdrotic Daily",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 185000,
+    "likes": 4950,
+    "comments": 1100,
+    "image": "https://i.ytimg.com/vi/ew2zsarGJ8I/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 37.9,
+    "_velocity": 56.0,
+    "_engagement_pct": 72.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 41.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8d81d99f40ff"
+  },
+  {
+   "platform": "reddit",
+   "title": "Welp......",
+   "url": "https://www.reddit.com/r/memes/comments/1yl3bdv/welp/",
+   "rank": 8,
+   "list_size": 15,
+   "author": "r/memes /u/osama8dz",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 689,
+    "comments": 82,
+    "image": "https://i.redd.it/b4vb2m6zfm7i1.png",
+    "_group_size": 25,
+    "_reach_pct": 33.3,
+    "_velocity": 53.3,
+    "_engagement_pct": 83.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 41.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "321a2fce6b6d"
+  },
+  {
+   "platform": "linkedin",
+   "title": "Thank you to LinkedIn News for featuring me in their Top Founder AMA series",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7536177255115407360-P6Nj",
+   "rank": 3,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "Thank you to LinkedIn News for featuring me in their Top Founder AMA series. Great to answer questions on why we're building the B2A marketing platform at Profound .",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 4,
+    "_reach_pct": 33.3,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 41.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "cf276085d7cd"
+  },
+  {
+   "platform": "x",
+   "title": "Bush",
+   "url": "https://twitter.com/search?q=Bush",
+   "rank": 22,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 46.2,
+    "_velocity": 58.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 40.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5b32573497a2"
+  },
+  {
+   "platform": "reddit",
+   "title": "My laptop battery is gonna die [checks calendar]... in March.",
+   "url": "https://www.reddit.com/r/funny/comments/1ykqzbo/my_laptop_battery_is_gonna_die_checks_calendar_in/",
+   "rank": 6,
+   "list_size": 10,
+   "author": "r/funny /u/finnishflash128",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 1124,
+    "comments": 27,
+    "image": "https://i.redd.it/jr79lkb6wj7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 58.3,
+    "_velocity": 50.0,
+    "_engagement_pct": 33.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "67d5d151b077"
+  },
+  {
+   "platform": "x",
+   "title": "Draymond",
+   "url": "https://twitter.com/search?q=Draymond",
+   "rank": 23,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 43.6,
+    "_velocity": 56.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e8ded3696281"
+  },
+  {
+   "platform": "reddit",
+   "title": "Every 10 years, a new sacrifice",
+   "url": "https://www.reddit.com/r/memes/comments/1yksjpx/every_10_years_a_new_sacrifice/",
+   "rank": 6,
+   "list_size": 15,
+   "author": "r/memes /u/mammalian_alien",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 1071,
+    "comments": 16,
+    "image": "https://i.redd.it/15rqatd47k7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 54.2,
+    "_velocity": 66.7,
+    "_engagement_pct": 16.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "90ffe2cf1cb4"
+  },
+  {
+   "platform": "memes",
+   "title": "Jupiter Incident 2011",
+   "url": "https://knowyourmeme.com/memes/jupiter-incident-2011",
+   "rank": 8,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/806/jupiterincidentcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 36.4,
+    "_velocity": 65.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9129d8dac039"
+  },
+  {
+   "platform": "youtube",
+   "title": "GTA 6 is a very relaxing game",
+   "url": "https://www.youtube.com/watch?v=EN2TED9Wzrw",
+   "rank": 30,
+   "list_size": 50,
+   "author": "JEV",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 209000,
+    "likes": 5580,
+    "comments": 365,
+    "image": "https://i.ytimg.com/vi/EN2TED9Wzrw/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 41.4,
+    "_velocity": 42.0,
+    "_engagement_pct": 65.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 38.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "abc8cffba747"
+  },
+  {
+   "platform": "youtube",
+   "title": "LOTR: The Hunt For Gollum Teaser BREAKDOWN",
+   "url": "https://www.youtube.com/watch?v=xI98mi04tFs",
+   "rank": 20,
+   "list_size": 50,
+   "author": "Nerd of the Rings",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 107000,
+    "likes": 3300,
+    "comments": 359,
+    "image": "https://i.ytimg.com/vi/xI98mi04tFs/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 20.7,
+    "_velocity": 62.0,
+    "_engagement_pct": 75.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5aa11c2b5cc2"
+  },
+  {
+   "platform": "x",
+   "title": "Austin Reaves",
+   "url": "https://twitter.com/search?q=Austin%20Reaves",
+   "rank": 24,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 41.0,
+    "_velocity": 54.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2aaf5b1933aa"
+  },
+  {
+   "platform": "youtube",
+   "title": "did you miss me (HER)",
+   "url": "https://www.youtube.com/watch?v=A5m6naJdDWU",
+   "rank": 13,
+   "list_size": 50,
+   "author": "Release - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 39100,
+    "likes": 2250,
+    "comments": 0,
+    "image": "https://i.ytimg.com/vi/A5m6naJdDWU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 0.0,
+    "_velocity": 76.0,
+    "_engagement_pct": 93.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2c6b773bfeff"
+  },
+  {
+   "platform": "youtube",
+   "title": "Bruno Mars - Just the Way You Are (Lyrics)",
+   "url": "https://www.youtube.com/watch?v=GmHDQBUt_J8",
+   "rank": 28,
+   "list_size": 50,
+   "author": "Musica Milagrosa",
+   "summary_src": "People & Blogs video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 726000,
+    "likes": 2210,
+    "comments": 11,
+    "image": "https://i.ytimg.com/vi/GmHDQBUt_J8/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 72.4,
+    "_velocity": 46.0,
+    "_engagement_pct": 3.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f409133c7504"
+  },
+  {
+   "platform": "reddit",
+   "title": "I Asked For \u201cSour Cream\u201d & \u201cHot Sauce\u201d On The Side At Chipotle..",
+   "url": "https://www.reddit.com/r/funny/comments/1ykyb4c/i_asked_for_sour_cream_hot_sauce_on_the_side_at/",
+   "rank": 9,
+   "list_size": 10,
+   "author": "r/funny /u/FindYourPants",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 740,
+    "comments": 127,
+    "image": "https://i.redd.it/g3kcms35cl7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 37.5,
+    "_velocity": 20.0,
+    "_engagement_pct": 95.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5501634c661d"
+  },
+  {
+   "platform": "youtube",
+   "title": "Loe Shimmy - \"OFF THE GROUND\" (OFFICIAL MUSIC VIDEO)",
+   "url": "https://www.youtube.com/watch?v=Fje0qPA2duQ",
+   "rank": 16,
+   "list_size": 50,
+   "author": "Loe Shimmy",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 62800,
+    "likes": 3210,
+    "comments": 167,
+    "image": "https://i.ytimg.com/vi/Fje0qPA2duQ/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 3.4,
+    "_velocity": 70.0,
+    "_engagement_pct": 89.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "cd8d6f5c47bd"
+  },
+  {
+   "platform": "x",
+   "title": "#WWERaw",
+   "url": "https://twitter.com/search?q=#WWERaw",
+   "rank": 25,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 38.5,
+    "_velocity": 52.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9bae99eb957d"
+  },
+  {
+   "platform": "youtube",
+   "title": "Character Trailer - \"Danica: Whirling Anchorblade\" | Genshin Impact  #Danica #TeyvatVSPhanes",
+   "url": "https://www.youtube.com/watch?v=FKS98trxNgM",
+   "rank": 29,
+   "list_size": 50,
+   "author": "Genshin Impact",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 69700,
+    "likes": 14500,
+    "comments": 1460,
+    "image": "https://i.ytimg.com/vi/FKS98trxNgM/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 13.8,
+    "_velocity": 44.0,
+    "_engagement_pct": 100.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b9b6e5fd1517"
+  },
+  {
+   "platform": "youtube",
+   "title": "Top 20 NEW Games of 2027 (First Half)",
+   "url": "https://www.youtube.com/watch?v=jURwC-OPHgk",
+   "rank": 27,
+   "list_size": 50,
+   "author": "gameranx",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 337000,
+    "likes": 4990,
+    "comments": 470,
+    "image": "https://i.ytimg.com/vi/jURwC-OPHgk/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 51.7,
+    "_velocity": 48.0,
+    "_engagement_pct": 27.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ce5c8a27756f"
+  },
+  {
+   "platform": "x",
+   "title": "Walker Kessler",
+   "url": "https://twitter.com/search?q=Walker%20Kessler",
+   "rank": 26,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 35.9,
+    "_velocity": 50.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "703a9fbf983d"
+  },
+  {
+   "platform": "youtube",
+   "title": "Wake Up!",
+   "url": "https://www.youtube.com/watch?v=XHpCq6bL0GU",
+   "rank": 19,
+   "list_size": 50,
+   "author": "Weeping Grease - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 176000,
+    "likes": 3820,
+    "comments": 0,
+    "image": "https://i.ytimg.com/vi/XHpCq6bL0GU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 34.5,
+    "_velocity": 64.0,
+    "_engagement_pct": 34.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "87f2e8eaf88d"
+  },
+  {
+   "platform": "google_trends",
+   "title": "nicola coughlan",
+   "url": "https://trends.google.com/trending?geo=US&search=nicola%20coughlan",
+   "rank": 1,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Nicola Coughlan Shares Rare Update About Relationship With Jake Dunn (via IMDb)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 100,
+    "news_url": "https://www.imdb.com/news/ni66154454/?ref_=nwc_art_perm",
+    "news_title": "Nicola Coughlan Shares Rare Update About Relationship With Jake Dunn",
+    "news_source": "IMDb",
+    "_group_size": 10,
+    "_reach_pct": 0.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "aba032d6a6d1"
+  },
+  {
+   "platform": "google_trends",
+   "title": "xqc",
+   "url": "https://trends.google.com/trending?geo=US&search=xqc",
+   "rank": 9,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "xQc Builds Game with AI Swarms and Zero Code (via X)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 100,
+    "news_url": "https://x.com/i/trending/2131792954289422681",
+    "news_title": "xQc Builds Game with AI Swarms and Zero Code",
+    "news_source": "X",
+    "_group_size": 10,
+    "_reach_pct": 22.2,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 34.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "748dd657d78c"
+  },
+  {
+   "platform": "reddit",
+   "title": "Is this true",
+   "url": "https://www.reddit.com/r/memes/comments/1yl0v0z/is_this_true/",
+   "rank": 9,
+   "list_size": 15,
+   "author": "r/memes /u/Big_Salami_Chonk",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 520,
+    "comments": 43,
+    "image": "https://i.redd.it/cv52zw7cwl7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 25.0,
+    "_velocity": 46.7,
+    "_engagement_pct": 70.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 34.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b7c7d3af288c"
+  },
+  {
+   "platform": "memes",
+   "title": "O Algo Keys",
+   "url": "https://knowyourmeme.com/memes/o-algo-keys",
+   "rank": 9,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/815/oalgokeyscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 27.3,
+    "_velocity": 60.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 34.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d4254c98eefb"
+  },
+  {
+   "platform": "google_trends",
+   "title": "avengers infinity war",
+   "url": "https://trends.google.com/trending?geo=US&search=avengers%20infinity%20war",
+   "rank": 6,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Avengers: Infinity War screwed up the Marvel Cinematic Universe (via Yahoo)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 100,
+    "news_url": "https://www.yahoo.com/entertainment/movies/articles/avengers-infinity-war-screwed-marvel-170052980.html",
+    "news_title": "Avengers: Infinity War screwed up the Marvel Cinematic Universe",
+    "news_source": "Yahoo",
+    "_group_size": 10,
+    "_reach_pct": 11.1,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6eb81c1dfa75"
+  },
+  {
+   "platform": "youtube",
+   "title": "ROBLOX MAKE THE LOGO...",
+   "url": "https://www.youtube.com/watch?v=gnyHs1QGJio",
+   "rank": 24,
+   "list_size": 50,
+   "author": "Techys",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 329000,
+    "likes": 3410,
+    "comments": 445,
+    "image": "https://i.ytimg.com/vi/gnyHs1QGJio/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 48.3,
+    "_velocity": 54.0,
+    "_engagement_pct": 17.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5e1098b5cbe9"
+  },
+  {
+   "platform": "x",
+   "title": "Oregon State",
+   "url": "https://twitter.com/search?q=Oregon%20State",
+   "rank": 27,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 33.3,
+    "_velocity": 48.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7e7c65802b49"
+  },
+  {
+   "platform": "youtube",
+   "title": "AL MILL\u00d3N - C\u00f3digo FN, El Rabbanito (Video Oficial)",
+   "url": "https://www.youtube.com/watch?v=aXaxQKDbyRM",
+   "rank": 22,
+   "list_size": 50,
+   "author": "C\u00d3DIGO FN",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 310000,
+    "likes": 3560,
+    "comments": 47,
+    "image": "https://i.ytimg.com/vi/aXaxQKDbyRM/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 44.8,
+    "_velocity": 58.0,
+    "_engagement_pct": 13.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c8153b746f87"
+  },
+  {
+   "platform": "reddit",
+   "title": "Where would society be without them?",
+   "url": "https://www.reddit.com/r/memes/comments/1yl9jnp/where_would_society_be_without_them/",
+   "rank": 7,
+   "list_size": 15,
+   "author": "r/memes /u/Mr_Piscis",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 805,
+    "comments": 4,
+    "image": "https://i.redd.it/2on9vzz63o7i1.gif",
+    "_group_size": 25,
+    "_reach_pct": 50.0,
+    "_velocity": 60.0,
+    "_engagement_pct": 0.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1952aaf8d5d7"
+  },
+  {
+   "platform": "x",
+   "title": "Kelani",
+   "url": "https://twitter.com/search?q=Kelani",
+   "rank": 28,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 30.8,
+    "_velocity": 46.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c23267a58b7c"
+  },
+  {
+   "platform": "reddit",
+   "title": "Taking the easy way out",
+   "url": "https://www.reddit.com/r/memes/comments/1yl06ea/taking_the_easy_way_out/",
+   "rank": 10,
+   "list_size": 15,
+   "author": "r/memes /u/FineApple114",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 322,
+    "comments": 35,
+    "image": "https://i.redd.it/f9a61nnnql7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 20.8,
+    "_velocity": 40.0,
+    "_engagement_pct": 75.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "870d6b3b1583"
+  },
+  {
+   "platform": "reddit",
+   "title": "What happened",
+   "url": "https://www.reddit.com/r/memes/comments/1ykxs7b/what_happened/",
+   "rank": 12,
+   "list_size": 15,
+   "author": "r/memes /u/dream_monkey",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 229,
+    "comments": 64,
+    "image": "https://i.redd.it/a8emiom98l7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 12.5,
+    "_velocity": 26.7,
+    "_engagement_pct": 100.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 31.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0ad2eee34653"
+  },
+  {
+   "platform": "x",
+   "title": "Shivon",
+   "url": "https://twitter.com/search?q=Shivon",
+   "rank": 29,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 28.2,
+    "_velocity": 44.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "647662ce0599"
+  },
+  {
+   "platform": "youtube",
+   "title": "THE LORD OF THE RINGS: The Hunt for Gollum Official Teaser Trailer (2027)",
+   "url": "https://www.youtube.com/watch?v=64AM11ktRDc",
+   "rank": 17,
+   "list_size": 50,
+   "author": "KinoCheck.com",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 160000,
+    "likes": 1690,
+    "comments": 241,
+    "image": "https://i.ytimg.com/vi/64AM11ktRDc/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 27.6,
+    "_velocity": 68.0,
+    "_engagement_pct": 20.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0de16322bc99"
+  },
+  {
+   "platform": "memes",
+   "title": "Patrick Rabbit Patryk Rabbit",
+   "url": "https://knowyourmeme.com/memes/patrick-rabbit-patryk-rabbit",
+   "rank": 10,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/862/patrick.jpg",
+    "_group_size": 12,
+    "_reach_pct": 18.2,
+    "_velocity": 55.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "877f9dc59363"
+  },
+  {
+   "platform": "x",
+   "title": "Saudi",
+   "url": "https://twitter.com/search?q=Saudi",
+   "rank": 30,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 25.6,
+    "_velocity": 42.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 29.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ba49148ab4d2"
+  },
+  {
+   "platform": "x",
+   "title": "76ers",
+   "url": "https://twitter.com/search?q=76ers",
+   "rank": 31,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 23.1,
+    "_velocity": 40.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5e44fb36bbce"
+  },
+  {
+   "platform": "linkedin",
+   "title": "What exactly is Sports Illustrated these days? It's a fair question",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7536136182062137344-SOPS",
+   "rank": 4,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "What exactly is Sports Illustrated these days? It's a fair question. The weekly magazine is now a monthly, but the brand has endured more than its share of ownership turmoil, and you're now as likely to encounter the SI name at a resort or on merchandise as you are on a newsstand. Editor in chief Steve Cannella is adamant that great journalism remains at the heart of the operation he leads. I\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 4,
+    "_reach_pct": 0.0,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 27.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c11fe768a2d8"
+  },
+  {
+   "platform": "x",
+   "title": "Beavs",
+   "url": "https://twitter.com/search?q=Beavs",
+   "rank": 32,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 20.5,
+    "_velocity": 38.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1c13312bd074"
+  },
+  {
+   "platform": "reddit",
+   "title": "I just wanna jam though",
+   "url": "https://www.reddit.com/r/memes/comments/1ykzn9d/i_just_wanna_jam_though/",
+   "rank": 11,
+   "list_size": 15,
+   "author": "r/memes /u/BartoIini",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 307,
+    "comments": 15,
+    "image": "https://external-preview.redd.it/bWxoYjlkZ2ltbDdpMVw2XtGlNQsv8WUGyFFoJcegj9leY-qVx-b-N4jYCNI0.png?format=pjpg&auto=webp&s=ab0cf39e84784cbd238c13e49756e3ffb144b1d1",
+    "_group_size": 25,
+    "_reach_pct": 16.7,
+    "_velocity": 33.3,
+    "_engagement_pct": 58.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f5edcf4e000a"
+  },
+  {
+   "platform": "memes",
+   "title": "Nick Eh 30 Family Friendly Gta 6 Streams",
+   "url": "https://knowyourmeme.com/memes/nick-eh-30-family-friendly-gta-6-streams",
+   "rank": 11,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/826/nickehcover2.jpg",
+    "_group_size": 12,
+    "_reach_pct": 9.1,
+    "_velocity": 50.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "671cf6ec94db"
+  },
+  {
+   "platform": "youtube",
+   "title": "Kamel Lewa (feat. Kronos & CMB)",
+   "url": "https://www.youtube.com/watch?v=TbO9lZgHm6I",
+   "rank": 25,
+   "list_size": 50,
+   "author": "Niugini Fresh Takers - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 69600,
+    "likes": 1670,
+    "comments": 15,
+    "image": "https://i.ytimg.com/vi/TbO9lZgHm6I/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 10.3,
+    "_velocity": 52.0,
+    "_engagement_pct": 44.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "273a9418b309"
+  },
+  {
+   "platform": "reddit",
+   "title": "Ugh! The nerve of those peasants",
+   "url": "https://www.reddit.com/r/memes/comments/1yl4t5g/ugh_the_nerve_of_those_peasants/",
+   "rank": 13,
+   "list_size": 15,
+   "author": "r/memes /u/aviation_knut",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 209,
+    "comments": 25,
+    "image": "https://i.redd.it/o9jt7njctm7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 8.3,
+    "_velocity": 20.0,
+    "_engagement_pct": 87.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "05a607d16575"
+  },
+  {
+   "platform": "x",
+   "title": "Lauri",
+   "url": "https://twitter.com/search?q=Lauri",
+   "rank": 33,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 17.9,
+    "_velocity": 36.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "491f0768e35a"
+  },
+  {
+   "platform": "youtube",
+   "title": "The HUNT for Gollum BREAKDOWN - Lord of the Rings Easter Eggs You Missed!",
+   "url": "https://www.youtube.com/watch?v=CiPqZMt7PvU",
+   "rank": 26,
+   "list_size": 50,
+   "author": "ScreenCrush",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 65300,
+    "likes": 1420,
+    "comments": 180,
+    "image": "https://i.ytimg.com/vi/CiPqZMt7PvU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 6.9,
+    "_velocity": 50.0,
+    "_engagement_pct": 48.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 24.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "000eeb9fc45d"
+  },
+  {
+   "platform": "reddit",
+   "title": "Getting into the Christmas spirit",
+   "url": "https://www.reddit.com/r/funny/comments/1ykxlf2/getting_into_the_christmas_spirit/",
+   "rank": 8,
+   "list_size": 10,
+   "author": "r/funny /u/PIX3LY",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 772,
+    "comments": 10,
+    "image": "https://i.redd.it/mz2zb4tu6l7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 41.7,
+    "_velocity": 30.0,
+    "_engagement_pct": 12.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 24.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1d670d16f600"
+  },
+  {
+   "platform": "x",
+   "title": "Jacksonville",
+   "url": "https://twitter.com/search?q=Jacksonville",
+   "rank": 34,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 15.4,
+    "_velocity": 34.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 23.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ce5caa682072"
+  },
+  {
+   "platform": "reddit",
+   "title": "This year in a nutshell",
+   "url": "https://www.reddit.com/r/memes/comments/1ykz5jj/this_year_in_a_nutshell/",
+   "rank": 14,
+   "list_size": 15,
+   "author": "r/memes /u/lilathinks",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 186,
+    "comments": 30,
+    "image": "https://i.redd.it/fiu8pqkpil7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 4.2,
+    "_velocity": 13.3,
+    "_engagement_pct": 91.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 23.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d4d8aa607671"
+  },
+  {
+   "platform": "reddit",
+   "title": "Merry Christmas!!",
+   "url": "https://www.reddit.com/r/funny/comments/1ykvpt3/merry_christmas/",
+   "rank": 10,
+   "list_size": 10,
+   "author": "r/funny /u/abc123fun2",
+   "summary_src": "Top of r/funny in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 547,
+    "comments": 25,
+    "image": "https://i.redd.it/8xfsojbgtk7i1.png",
+    "_group_size": 25,
+    "_reach_pct": 29.2,
+    "_velocity": 10.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 22.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e3736b8b7549"
+  },
+  {
+   "platform": "x",
+   "title": "Adou",
+   "url": "https://twitter.com/search?q=Adou",
+   "rank": 35,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 12.8,
+    "_velocity": 32.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 22.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "bf0d0e9f40cc"
+  },
+  {
+   "platform": "memes",
+   "title": "Dario Amodeis Horse",
+   "url": "https://knowyourmeme.com/memes/dario-amodeis-horse",
+   "rank": 12,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/972/Dario_Amodei_Horse_meme_banner_image.jpg",
+    "_group_size": 12,
+    "_reach_pct": 0.0,
+    "_velocity": 45.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f9eae5bb8719"
+  },
+  {
+   "platform": "x",
+   "title": "Mikal Bridges",
+   "url": "https://twitter.com/search?q=Mikal%20Bridges",
+   "rank": 36,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 10.3,
+    "_velocity": 30.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7edbdf3ad40c"
+  },
+  {
+   "platform": "x",
+   "title": "Shachi",
+   "url": "https://twitter.com/search?q=Shachi",
+   "rank": 37,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 7.7,
+    "_velocity": 28.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 19.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "05f149e25d2e"
+  },
+  {
+   "platform": "x",
+   "title": "Day to Davis",
+   "url": "https://twitter.com/search?q=Day%20to%20Davis",
+   "rank": 38,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 5.1,
+    "_velocity": 26.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 18.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c382f19a2a41"
+  },
+  {
+   "platform": "x",
+   "title": "Pastor Bolaji",
+   "url": "https://twitter.com/search?q=Pastor%20Bolaji",
+   "rank": 39,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 2.6,
+    "_velocity": 24.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 16.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6980a584c7fd"
+  },
+  {
+   "platform": "x",
+   "title": "Mar-a-Lago",
+   "url": "https://twitter.com/search?q=Mar-a-Lago",
+   "rank": 40,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 0.0,
+    "_velocity": 22.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 15.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3d67df1c3cab"
+  },
+  {
+   "platform": "reddit",
+   "title": "At least drink moderately",
+   "url": "https://www.reddit.com/r/memes/comments/1yl9n45/at_least_drink_moderately/",
+   "rank": 15,
+   "list_size": 15,
+   "author": "r/memes /u/PoopSoBig-CantFlush",
+   "summary_src": "Top of r/memes in the last 24h (Arctic Shift archive; scores lag live Reddit).",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "score": 168,
+    "comments": 8,
+    "image": "https://i.redd.it/rzu5jnaa4o7i1.jpeg",
+    "_group_size": 25,
+    "_reach_pct": 0.0,
+    "_velocity": 6.7,
+    "_engagement_pct": 54.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 12.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "024f7c23e992"
+  }
+ ],
+ "qualified_uids": [
+  "e41dae8a8bb8",
+  "da05e7fdff1b",
+  "c6e0ad5523ba",
+  "14edeb0a1b00",
+  "7512be491483",
+  "508531fbadf0",
+  "5f5b8e993226",
+  "740ab194e9da",
+  "312410781807",
+  "addb70ef0306",
+  "5790b26f320d",
+  "63975cfaf32e",
+  "4ed0437ad5e0",
+  "ce295a8df347",
+  "475a82bae453",
+  "7ae0f345612e",
+  "321a2fce6b6d",
+  "1320ef5a64ef",
+  "1ee550cb26cc",
+  "5501634c661d",
+  "8d412a404465",
+  "e4b1db745d0e",
+  "0e7a703f2587",
+  "8c1e5182a9c9",
+  "0e4fca479ce3",
+  "b3cfc50fbf77"
+ ],
+ "clusters": [
+  {
+   "uids": [
+    "e41dae8a8bb8"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "YoungBoy Never Broke Again - Exit [Official Video]",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 73.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "da05e7fdff1b"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 73.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "740ab194e9da"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Steelers",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 70.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0e7a703f2587"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "Join me for the final Office Hours of the year! this Wednesday at 3pm EST the Hello Monday community goes live",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 70.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8c1e5182a9c9"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Pord",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 70.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "312410781807"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#AvengersDoomsday",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 68.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "addb70ef0306"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#JohnCenaClassic",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 67.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7512be491483"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5790b26f320d"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Mason Rudolph",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0e4fca479ce3"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Pleccative Numbers",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.6,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "c6e0ad5523ba"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "WITTYALIEN vs GOTHAM CHESS BATTLE",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 64.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7ae0f345612e"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Anyone else tired of this song and dance at this point?",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 64.6,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "63975cfaf32e"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Embiid",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 64.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5f5b8e993226"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "This Game WILL Destroy Friendships",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 64.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4ed0437ad5e0"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Travis Hunter",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 63.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1320ef5a64ef"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "A seal accidentally pops up and scares a polar bear cub while it was happily making snowballs",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "1ee550cb26cc"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "How am I supposed to say this into the speaker box without giggling like a school girl? \ud83d\ude06",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "ce295a8df347"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "DK Metcalf",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b3cfc50fbf77"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Memes",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "e4b1db745d0e"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "fitness",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "475a82bae453"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jags",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 60.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8d412a404465"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "chicago weather snowfall",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 60.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1a3426792c0c",
+    "b7c7d3af288c"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 2,
+   "label": "True story",
+   "shared_terms": [
+    "true"
+   ],
+   "common_tokens": [
+    "true"
+   ],
+   "max_virality": 59.6,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "c46f136f1626"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Zilla",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "fadf4bf9c8ab"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Can you ask first",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "170b1ea5ae75"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Marcus Smart",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "99b1a40bf6be"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Dominoes",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.9,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "f44ae640e317"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "1b4f6f7d26bf"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Trevor Lawrence",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1b50d84b0377"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "My AI assistant got me to Inbox Zero! Then it asked about my daughter",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 55.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "df34fc22fe4f"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Doomsday x Fortnite Reload | Trailer",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 55.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "aa7b2e2779b4"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "what is the mystery virus going around",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 55.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "420f413ed3bf"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Mike McCarthy",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "531609bc4c2e"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "It feels unsettling",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "b9e7f809f629"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "spectrum outage",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4cfce8c1a6b7"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "That\u2019s Not My Dad\u2026 (FULL GAME)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5cbcba3f9a57"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Avengers: Doomsday \u2013 Thor and Steve vs Doom Fight Scene | Doomsday Trailer",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2e92d3cd917a"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jake LaRavia",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0099df95198b"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "I played 7 Souls-Like games you've never heard of",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "aad1a2a98c8b"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "A gentlemen's disagreement",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.3,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "565640dbcf01"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Malfoid Female Draco Malfoy",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.3,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "651c304bd593"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Shiloh",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 51.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "838080f65417"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "ps5 pro",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 51.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "096a49c2c347"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Cedric Coward",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 50.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1db65828ad3e"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Allar",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "78d2a9ade2af"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "SOLO QUEUE TO DIAMOND",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 48.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ef43ba7c9b66"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "iman vellani",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 48.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ab4e59a9febe"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Bad Apple",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.8,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "d7d8e57815e7"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Sixers",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "14edeb0a1b00"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Sean Rii - Meme Tonight (Official Music Video)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "b070b72882b5"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "The Duality of Nature (from Facebook friend)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 46.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "0d7b872c9fde",
+    "0de16322bc99",
+    "ce5c8a27756f"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 3,
+   "label": "Top 50 Christmas Songs of All Time \ud83c\udf84 Best Christmas Songs Playlist 2027",
+   "shared_terms": [
+    "2027"
+   ],
+   "common_tokens": [
+    "2027"
+   ],
+   "max_virality": 46.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "bf1c58844f84"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "THE TREES ARE CHASING ME [Trees Hate You]",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 46.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9c37d4e51bb2"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jaguars",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 46.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "36075056bcd5"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "azure",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 45.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "31637f2794d7"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "God forgive iPad users",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 45.2,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "30e977d416a4"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Skydive",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 44.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "508531fbadf0"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Fly Away Pt. 2",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7bc4ad6dd977"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#LakeShow",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0fa9d84b68a6"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "The Last Thing You See Before Getting Slimed Out",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "3bedaf05a30e"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "I SAVED a TRANSFORMER GIRL in Minecraft!",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 42.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "dd5dfd5f5277"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "The Lord of the Rings: The Hunt for Gollum - Teaser Trailer - Warner Bros. UK & Ireland",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 42.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "16372f6393fc"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#DUUUVAL",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 42.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8cf4b72d2198"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Sadness Yoga",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 41.9,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "8d81d99f40ff"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "IT'S SHAKESPEARE COMPARED TO RINGS OF POWER \u2013 LOTR: The Hunt for Gollum Teaser Trailer REACTION",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 41.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "321a2fce6b6d"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Welp......",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 41.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "cf276085d7cd"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "Thank you to LinkedIn News for featuring me in their Top Founder AMA series",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 41.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5b32573497a2"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Bush",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 40.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "67d5d151b077"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "My laptop battery is gonna die [checks calendar]... in March.",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.6,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "e8ded3696281"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Draymond",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "90ffe2cf1cb4"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Every 10 years, a new sacrifice",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "9129d8dac039"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Jupiter Incident 2011",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "abc8cffba747"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "GTA 6 is a very relaxing game",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 38.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5aa11c2b5cc2"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "LOTR: The Hunt For Gollum Teaser BREAKDOWN",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2aaf5b1933aa"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Austin Reaves",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2c6b773bfeff"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "did you miss me (HER)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f409133c7504"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Bruno Mars - Just the Way You Are (Lyrics)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5501634c661d"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "I Asked For \u201cSour Cream\u201d & \u201cHot Sauce\u201d On The Side At Chipotle..",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.3,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "cd8d6f5c47bd"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Loe Shimmy - \"OFF THE GROUND\" (OFFICIAL MUSIC VIDEO)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9bae99eb957d"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#WWERaw",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b9b6e5fd1517"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Character Trailer - \"Danica: Whirling Anchorblade\" | Genshin Impact  #Danica #TeyvatVSPhanes",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "703a9fbf983d"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Walker Kessler",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "87f2e8eaf88d"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Wake Up!",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "aba032d6a6d1"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "nicola coughlan",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "748dd657d78c"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "xqc",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 34.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d4254c98eefb"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "O Algo Keys",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 34.5,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "6eb81c1dfa75"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "avengers infinity war",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 33.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5e1098b5cbe9"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "ROBLOX MAKE THE LOGO...",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 33.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7e7c65802b49"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Oregon State",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 33.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c8153b746f87"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "AL MILL\u00d3N - C\u00f3digo FN, El Rabbanito (Video Oficial)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1952aaf8d5d7"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Where would society be without them?",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.5,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "c23267a58b7c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Kelani",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "870d6b3b1583"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Taking the easy way out",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.3,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "0ad2eee34653"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "What happened",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 31.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "647662ce0599"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Shivon",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 30.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "877f9dc59363"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Patrick Rabbit Patryk Rabbit",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 30.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "ba49148ab4d2"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Saudi",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 29.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5e44fb36bbce"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "76ers",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c11fe768a2d8"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "What exactly is Sports Illustrated these days? It's a fair question",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 27.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1c13312bd074"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Beavs",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f5edcf4e000a"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "I just wanna jam though",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.8,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "671cf6ec94db"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Nick Eh 30 Family Friendly Gta 6 Streams",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "273a9418b309"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Kamel Lewa (feat. Kronos & CMB)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "05a607d16575"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Ugh! The nerve of those peasants",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "491f0768e35a"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Lauri",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "000eeb9fc45d"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "The HUNT for Gollum BREAKDOWN - Lord of the Rings Easter Eggs You Missed!",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 24.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1d670d16f600"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Getting into the Christmas spirit",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 24.6,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "ce5caa682072"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jacksonville",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 23.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d4d8aa607671"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "This year in a nutshell",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 23.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "e3736b8b7549"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "Merry Christmas!!",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 22.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "bf0d0e9f40cc"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Adou",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 22.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f9eae5bb8719"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Dario Amodeis Horse",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.2,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "7edbdf3ad40c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Mikal Bridges",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "05f149e25d2e"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Shachi",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 19.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c382f19a2a41"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Day to Davis",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 18.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "6980a584c7fd"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Pastor Bolaji",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 16.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "3d67df1c3cab"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Mar-a-Lago",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 15.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "024f7c23e992"
+   ],
+   "platforms": [
+    "reddit"
+   ],
+   "size": 1,
+   "label": "At least drink moderately",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 12.5,
+   "any_meme": true
+  }
+ ]
+}
