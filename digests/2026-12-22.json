@@ -1,0 +1,3788 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T18:35:15.081370+00:00",
+ "coverage": [
+  {
+   "platform": "youtube",
+   "status": "OK \u2014 30 trending US videos (snapshot 2026-12-20) (daily mirror of YouTube's official US chart)"
+  },
+  {
+   "platform": "tiktok",
+   "status": "FAILED (no video entries parsed \u2014 radar layout changed?)"
+  },
+  {
+   "platform": "x",
+   "status": "OK \u2014 40 US trends (latest hourly card, via trends24 mirror of X)"
+  },
+  {
+   "platform": "reddit",
+   "status": "FAILED \u2014 arctic: r/memes FAILED (HTTPError: HTTP Error 500: Internal Server Error); r/funny FAILED (HTTPError: HTTP Error 500: Internal Server Error) | rss: r/popular FAILED (HTTPError: HTTP Error 404: Not Found); r/memes FAILED (HTTPError: HTTP Error 429: Too Many Requests); r/funny FAILED (HTTPError: HTTP Error 429: Too Many Requests)"
+  },
+  {
+   "platform": "google_trends",
+   "status": "OK \u2014 10 trending US searches (RSS)"
+  },
+  {
+   "platform": "linkedin",
+   "status": "LIMITED \u2014 2 LinkedIn News editor-pick posts (no public trending feed or metrics exist)"
+  },
+  {
+   "platform": "facebook",
+   "status": "BLOCKED \u2014 facebook: login/app shell, no public items served; instagram: login/app shell, no public items served. No public anonymous trending surface exists post-CrowdTangle."
+  },
+  {
+   "platform": "instagram",
+   "status": "Same Meta surface as Facebook \u2014 see above."
+  },
+  {
+   "platform": "memes",
+   "status": "OK \u2014 12 meme entries from Know Your Meme front page"
+  }
+ ],
+ "items": [
+  {
+   "platform": "x",
+   "title": "Zelda",
+   "url": "https://twitter.com/search?q=Zelda",
+   "rank": 1,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 70.0,
+   "tier": "Viral",
+   "why": [],
+   "uid": "77fb1490eacf"
+  },
+  {
+   "platform": "linkedin",
+   "title": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7540072224112955393-zNxD",
+   "rank": 1,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks first. He asks people to write down their answers. Say they\u2019re deciding what a product should cost. If the first person says $100, he told me, everyone starts gathering around $100. \u201cI want to know what\u2019s inside people\u2019s heads.\u201d I loved this detail from our Hello Monday conversation.\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 2,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 96.4,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "27e7a5741942"
+  },
+  {
+   "platform": "memes",
+   "title": "Ai Saberspark Raised Fist",
+   "url": "https://knowyourmeme.com/memes/ai-saberspark-raised-fist",
+   "rank": 1,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/984/AI_Saberspark_meme_banner_image.jpg",
+    "_group_size": 12,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "4ea4001b5c44"
+  },
+  {
+   "platform": "x",
+   "title": "Ganondorf",
+   "url": "https://twitter.com/search?q=Ganondorf",
+   "rank": 2,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 97.4,
+    "_velocity": 98.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 68.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "f1e54edbb899"
+  },
+  {
+   "platform": "x",
+   "title": "Red Cross",
+   "url": "https://twitter.com/search?q=Red%20Cross",
+   "rank": 3,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 94.9,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 67.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "21473c4bc13d"
+  },
+  {
+   "platform": "google_trends",
+   "title": "what did taylor swift's choreographer say about the pregnancy rumors",
+   "url": "https://trends.google.com/trending?geo=US&search=what%20did%20taylor%20swift's%20choreographer%20say%20about%20the%20pregnancy%20rumors",
+   "rank": 5,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Taylor Swift & Travis Kelce Baby Announcement Odds Revealed After Insider Claims She\u2019s \u2018Absolutely Pregnant\u2019 (via Yahoo)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 10000,
+    "news_url": "https://www.yahoo.com/entertainment/celebrity/articles/taylor-swift-travis-kelce-baby-032915682.html",
+    "news_title": "Taylor Swift & Travis Kelce Baby Announcement Odds Revealed After Insider Claims She\u2019s \u2018Absolutely Pregnant\u2019",
+    "news_source": "Yahoo",
+    "_group_size": 10,
+    "_reach_pct": 100.0,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 66.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "18862a930b41"
+  },
+  {
+   "platform": "x",
+   "title": "Denmark",
+   "url": "https://twitter.com/search?q=Denmark",
+   "rank": 4,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 92.3,
+    "_velocity": 94.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.8,
+   "tier": "Rising",
+   "why": [],
+   "uid": "00c133edbeb9"
+  },
+  {
+   "platform": "youtube",
+   "title": "This Game Was A Trash Experience...",
+   "url": "https://www.youtube.com/watch?v=KEQEx-SStyg",
+   "rank": 6,
+   "list_size": 50,
+   "author": "SMii7Y",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 788000,
+    "likes": 47300,
+    "comments": 1710,
+    "image": "https://i.ytimg.com/vi/KEQEx-SStyg/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 75.9,
+    "_returning": true,
+    "_velocity": 88.0,
+    "_engagement_pct": 82.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "cef9016486c5"
+  },
+  {
+   "platform": "memes",
+   "title": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "url": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+   "rank": 2,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/792/husscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 90.9,
+    "_returning": true,
+    "_velocity": 92.6,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "f44ae640e317"
+  },
+  {
+   "platform": "x",
+   "title": "#SeasonsOfRTX",
+   "url": "https://twitter.com/search?q=#SeasonsOfRTX",
+   "rank": 5,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 89.7,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 64.4,
+   "tier": "Rising",
+   "why": [],
+   "uid": "2fec85cf4753"
+  },
+  {
+   "platform": "youtube",
+   "title": "I Secretly Made a Viral Game",
+   "url": "https://www.youtube.com/watch?v=-sGBeJfB8MU",
+   "rank": 26,
+   "list_size": 50,
+   "author": "Dani",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 8170000,
+    "likes": 590000,
+    "comments": 67800,
+    "image": "https://i.ytimg.com/vi/-sGBeJfB8MU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 96.6,
+    "_returning": true,
+    "_velocity": 48.7,
+    "_engagement_pct": 86.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 63.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "54ed3c4150c8"
+  },
+  {
+   "platform": "x",
+   "title": "Gerudo",
+   "url": "https://twitter.com/search?q=Gerudo",
+   "rank": 6,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 87.2,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 63.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "0184a1cc91fb"
+  },
+  {
+   "platform": "youtube",
+   "title": "100,000 Player Minecraft War: Nether VS Overworld",
+   "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M",
+   "rank": 9,
+   "list_size": 50,
+   "author": "Parrot",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 6990000,
+    "likes": 195000,
+    "comments": 58800,
+    "image": "https://i.ytimg.com/vi/y8ZDtmZK56M/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 93.1,
+    "_returning": true,
+    "_velocity": 82.8,
+    "_engagement_pct": 48.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 62.9,
+   "tier": "Rising",
+   "why": [],
+   "uid": "7ad2c91a1088"
+  },
+  {
+   "platform": "memes",
+   "title": "Memes",
+   "url": "https://knowyourmeme.com/memes/memes",
+   "rank": 3,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/002/058/meme.jpg",
+    "_group_size": 12,
+    "_reach_pct": 81.8,
+    "_returning": true,
+    "_velocity": 93.1,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.9,
+   "tier": "Rising",
+   "why": [],
+   "uid": "b3cfc50fbf77"
+  },
+  {
+   "platform": "x",
+   "title": "Daniel Jones",
+   "url": "https://twitter.com/search?q=Daniel%20Jones",
+   "rank": 7,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 84.6,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "e6e06f7fa0d1"
+  },
+  {
+   "platform": "x",
+   "title": "Hyrule",
+   "url": "https://twitter.com/search?q=Hyrule",
+   "rank": 8,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 82.1,
+    "_velocity": 86.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 60.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "9e8cc51858d6"
+  },
+  {
+   "platform": "youtube",
+   "title": "Kagurabachi | Official Trailer | Crunchyroll",
+   "url": "https://www.youtube.com/watch?v=h3oz5l1aq2I",
+   "rank": 5,
+   "list_size": 50,
+   "author": "Crunchyroll",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 2150000,
+    "likes": 69100,
+    "comments": 2230,
+    "image": "https://i.ytimg.com/vi/h3oz5l1aq2I/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 79.3,
+    "_returning": true,
+    "_velocity": 92.4,
+    "_engagement_pct": 41.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 59.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d835045b3a55"
+  },
+  {
+   "platform": "x",
+   "title": "BOTW",
+   "url": "https://twitter.com/search?q=BOTW",
+   "rank": 9,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 79.5,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4fc963f08d75"
+  },
+  {
+   "platform": "youtube",
+   "title": "WE LOVE THE MOON | Moon Sweepers",
+   "url": "https://www.youtube.com/watch?v=dti-ViT1FxI",
+   "rank": 3,
+   "list_size": 50,
+   "author": "Markiplier",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 498000,
+    "likes": 28500,
+    "comments": 1800,
+    "image": "https://i.ytimg.com/vi/dti-ViT1FxI/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 55.2,
+    "_returning": true,
+    "_velocity": 96.6,
+    "_engagement_pct": 75.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "42c64fb9ebfa"
+  },
+  {
+   "platform": "x",
+   "title": "Gorons",
+   "url": "https://twitter.com/search?q=Gorons",
+   "rank": 10,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 76.9,
+    "_velocity": 82.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "39bfbaacd8d0"
+  },
+  {
+   "platform": "google_trends",
+   "title": "coastal carolina basketball",
+   "url": "https://trends.google.com/trending?geo=US&search=coastal%20carolina%20basketball",
+   "rank": 10,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Coastal Carolina vs William & Mary Prediction, Picks & Odds | 22 Dec 2026 (via Sportsgambler)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://www.sportsgambler.com/betting-tips/basketball/coastal-carolina-chanticleers-vs-william-mary-tribe-prediction-odds-2026-12-22/",
+    "news_title": "Coastal Carolina vs William & Mary Prediction, Picks & Odds | 22 Dec 2026",
+    "news_source": "Sportsgambler",
+    "_group_size": 10,
+    "_reach_pct": 88.9,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2c5af9860a78"
+  },
+  {
+   "platform": "youtube",
+   "title": "$100 Every Second You Survive 6 Stars",
+   "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4",
+   "rank": 15,
+   "list_size": 50,
+   "author": "MrBeast Gaming",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 9000000,
+    "likes": 144000,
+    "comments": 5640,
+    "image": "https://i.ytimg.com/vi/LSKR1NUtAM4/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 73.3,
+    "_engagement_pct": 17.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3dd068c577cc"
+  },
+  {
+   "platform": "memes",
+   "title": "I Will Read The Book Now Melania Trump Reading Santa Mouse",
+   "url": "https://knowyourmeme.com/memes/i-will-read-the-book-now-melania-trump-reading-santa-mouse",
+   "rank": 4,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/058/006/I_will_read_the_book_now_santa_mouse_melania_trump_banner.jpg",
+    "_group_size": 12,
+    "_reach_pct": 72.7,
+    "_velocity": 85.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a0230031cad9"
+  },
+  {
+   "platform": "x",
+   "title": "Beedle",
+   "url": "https://twitter.com/search?q=Beedle",
+   "rank": 11,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 74.4,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ef42359f72ee"
+  },
+  {
+   "platform": "youtube",
+   "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+   "url": "https://www.youtube.com/watch?v=YtQfjSscRZA",
+   "rank": 24,
+   "list_size": 50,
+   "author": "Natanael Cano",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 5180000,
+    "likes": 180000,
+    "comments": 8360,
+    "image": "https://i.ytimg.com/vi/YtQfjSscRZA/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 89.7,
+    "_returning": true,
+    "_velocity": 55.7,
+    "_engagement_pct": 51.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 55.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "716c5c9d8725"
+  },
+  {
+   "platform": "x",
+   "title": "#KNOW_TRAILER",
+   "url": "https://twitter.com/search?q=#KNOW_TRAILER",
+   "rank": 12,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 71.8,
+    "_velocity": 78.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1df6684e7935"
+  },
+  {
+   "platform": "google_trends",
+   "title": "fenerbah\u00e7e - 24 erzincanspor",
+   "url": "https://trends.google.com/trending?geo=US&search=fenerbah\u00e7e%20-%2024%20erzincanspor",
+   "rank": 9,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Canl\u0131 anlat\u0131m: Fenerbah\u00e7e - Erzincanspor (Ziraat T\u00fcrkiye Kupas\u0131 5. Eleme Turu) (via H\u00fcrriyet)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://www.hurriyet.com.tr/sporarena/canli-anlatim-fenerbahce-erzincanspor-ziraat-turkiye-kupasi-5-eleme-turu-43422346",
+    "news_title": "Canl\u0131 anlat\u0131m: Fenerbah\u00e7e - Erzincanspor (Ziraat T\u00fcrkiye Kupas\u0131 5. Eleme Turu)",
+    "news_source": "H\u00fcrriyet",
+    "_group_size": 10,
+    "_reach_pct": 77.8,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7fdb726ea0a6"
+  },
+  {
+   "platform": "memes",
+   "title": "Jupiter Incident 2011",
+   "url": "https://knowyourmeme.com/memes/jupiter-incident-2011",
+   "rank": 5,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/806/jupiterincidentcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 63.6,
+    "_returning": true,
+    "_velocity": 87.8,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9129d8dac039"
+  },
+  {
+   "platform": "youtube",
+   "title": "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2",
+   "url": "https://www.youtube.com/watch?v=dNPkIUj1NDE",
+   "rank": 27,
+   "list_size": 50,
+   "author": "Anuel AA",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3650000,
+    "likes": 143000,
+    "comments": 5240,
+    "image": "https://i.ytimg.com/vi/dNPkIUj1NDE/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 82.8,
+    "_returning": true,
+    "_velocity": 50.6,
+    "_engagement_pct": 58.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0207852777be"
+  },
+  {
+   "platform": "x",
+   "title": "Delaware",
+   "url": "https://twitter.com/search?q=Delaware",
+   "rank": 13,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 69.2,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "dad3b23a7179"
+  },
+  {
+   "platform": "youtube",
+   "title": "Golmaal 5 (Official Trailer) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty",
+   "url": "https://www.youtube.com/watch?v=k1p_XkC4-70",
+   "rank": 11,
+   "list_size": 50,
+   "author": "T-Series",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 3670000,
+    "likes": 39200,
+    "comments": 1580,
+    "image": "https://i.ytimg.com/vi/k1p_XkC4-70/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 86.2,
+    "_returning": true,
+    "_velocity": 82.8,
+    "_engagement_pct": 10.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "71cc910e8bef"
+  },
+  {
+   "platform": "google_trends",
+   "title": "irs immigrant tax credit limits",
+   "url": "https://trends.google.com/trending?geo=US&search=irs%20immigrant%20tax%20credit%20limits",
+   "rank": 7,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected (via CNBC)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+    "news_title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+    "news_source": "CNBC",
+    "_group_size": 10,
+    "_reach_pct": 66.7,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b5925fa03bb0"
+  },
+  {
+   "platform": "x",
+   "title": "Bayley",
+   "url": "https://twitter.com/search?q=Bayley",
+   "rank": 14,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 66.7,
+    "_velocity": 74.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 51.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "474b579724bc"
+  },
+  {
+   "platform": "youtube",
+   "title": "I am the Boogeyman",
+   "url": "https://www.youtube.com/watch?v=wEVLd69zRh8",
+   "rank": 23,
+   "list_size": 50,
+   "author": "fruitberries",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 477000,
+    "likes": 45300,
+    "comments": 3010,
+    "image": "https://i.ytimg.com/vi/wEVLd69zRh8/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 51.7,
+    "_returning": true,
+    "_velocity": 59.6,
+    "_engagement_pct": 89.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 50.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ec9d694bb11f"
+  },
+  {
+   "platform": "x",
+   "title": "Sam Neill",
+   "url": "https://twitter.com/search?q=Sam%20Neill",
+   "rank": 15,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 64.1,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 50.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a38eaf1fb028"
+  },
+  {
+   "platform": "youtube",
+   "title": "La Noche Perfecta",
+   "url": "https://www.youtube.com/watch?v=WaRaeA7RlGg",
+   "rank": 10,
+   "list_size": 50,
+   "author": "Fuerza Regida - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 759000,
+    "likes": 10000,
+    "comments": 27,
+    "image": "https://i.ytimg.com/vi/WaRaeA7RlGg/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 72.4,
+    "_returning": true,
+    "_velocity": 86.2,
+    "_engagement_pct": 13.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3c3fb4caa89e"
+  },
+  {
+   "platform": "google_trends",
+   "title": "kelvin sheppard",
+   "url": "https://trends.google.com/trending?geo=US&search=kelvin%20sheppard",
+   "rank": 6,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "KEY QUESTIONS: What did Campbell like most about Sunday's performance after watching the tape? (via Detroit Lions)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://www.detroitlions.com/news/key-questions-what-did-campbell-like-the-most-about-sundays-performance-after-watching-the-tape-goff-hubbard-stbrown",
+    "news_title": "KEY QUESTIONS: What did Campbell like most about Sunday's performance after watching the tape?",
+    "news_source": "Detroit Lions",
+    "_group_size": 10,
+    "_reach_pct": 55.6,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "fb1487244ac2"
+  },
+  {
+   "platform": "x",
+   "title": "Davina Rose",
+   "url": "https://twitter.com/search?q=Davina%20Rose",
+   "rank": 16,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 61.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1b55699d7b5e"
+  },
+  {
+   "platform": "youtube",
+   "title": "I Opened a Restaurant in Gilla",
+   "url": "https://www.youtube.com/watch?v=A-oxv9RM1L4",
+   "rank": 12,
+   "list_size": 50,
+   "author": "Slat",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 615000,
+    "likes": 9840,
+    "comments": 1190,
+    "image": "https://i.ytimg.com/vi/A-oxv9RM1L4/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 65.5,
+    "_returning": true,
+    "_velocity": 82.8,
+    "_engagement_pct": 20.7,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5d1939d3a6d6"
+  },
+  {
+   "platform": "memes",
+   "title": "Snow Leopard Paws At You",
+   "url": "https://knowyourmeme.com/memes/snow-leopard-paws-at-you",
+   "rank": 6,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/688/Screenshot_2026-10-29_132139.png",
+    "_group_size": 12,
+    "_reach_pct": 54.5,
+    "_velocity": 75.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d0e52eca57a6"
+  },
+  {
+   "platform": "x",
+   "title": "Breath of the Wild",
+   "url": "https://twitter.com/search?q=Breath%20of%20the%20Wild",
+   "rank": 17,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 59.0,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e013310b3cf1"
+  },
+  {
+   "platform": "youtube",
+   "title": "Fredo Bang - Blame Fredo (Official Video)",
+   "url": "https://www.youtube.com/watch?v=uVJbAiQjSbs",
+   "rank": 4,
+   "list_size": 50,
+   "author": "Fredo Bang",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 227000,
+    "likes": 11300,
+    "comments": 800,
+    "image": "https://i.ytimg.com/vi/uVJbAiQjSbs/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 24.1,
+    "_returning": true,
+    "_velocity": 96.4,
+    "_engagement_pct": 72.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7575740008ee"
+  },
+  {
+   "platform": "youtube",
+   "title": "Y No Es Mentira",
+   "url": "https://www.youtube.com/watch?v=aqc7Le9biKA",
+   "rank": 16,
+   "list_size": 50,
+   "author": "LOS DOS DE TAMAULIPAS - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 514000,
+    "likes": 13300,
+    "comments": 131,
+    "image": "https://i.ytimg.com/vi/aqc7Le9biKA/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 58.6,
+    "_returning": true,
+    "_velocity": 75.2,
+    "_engagement_pct": 37.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3c792897a54c"
+  },
+  {
+   "platform": "x",
+   "title": "LEE KNOW KNOW TRAILER",
+   "url": "https://twitter.com/search?q=LEE%20KNOW%20KNOW%20TRAILER",
+   "rank": 18,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 56.4,
+    "_velocity": 66.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "bc6a9437e27d"
+  },
+  {
+   "platform": "youtube",
+   "title": "Christmas Songs Playlist\ud83c\udf84Top 2 Hours Christmas Songs \ud83c\udf85 Best Christmas Music 2026",
+   "url": "https://www.youtube.com/watch?v=Gn87IQvlQ6Y",
+   "rank": 7,
+   "list_size": 50,
+   "author": "Christmas Songs and Carols - Love to Sing",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 607000,
+    "likes": 1750,
+    "comments": 69,
+    "image": "https://i.ytimg.com/vi/Gn87IQvlQ6Y/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 62.1,
+    "_returning": true,
+    "_velocity": 92.8,
+    "_engagement_pct": 3.4,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 45.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9b54b1d4d791"
+  },
+  {
+   "platform": "youtube",
+   "title": "Jeezy - Al Pacino (Official Music Video)",
+   "url": "https://www.youtube.com/watch?v=I4lgL7W_NNA",
+   "rank": 13,
+   "list_size": 50,
+   "author": "JEEZY",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 302000,
+    "likes": 12900,
+    "comments": 870,
+    "image": "https://i.ytimg.com/vi/I4lgL7W_NNA/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 31.0,
+    "_returning": true,
+    "_velocity": 81.9,
+    "_engagement_pct": 69.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 45.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "db4e671e30ec"
+  },
+  {
+   "platform": "x",
+   "title": "Zora",
+   "url": "https://twitter.com/search?q=Zora",
+   "rank": 19,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 53.8,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 44.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6f2c239cec56"
+  },
+  {
+   "platform": "youtube",
+   "title": "\u300e\u30c1\u30a7\u30f3\u30bd\u30fc\u30de\u30f3 \u523a\u5ba2\u7bc7\u300f\u30c6\u30a3\u30b6\u30fcPV\u2462\uff0fChainsaw Man \u2013  Assassins Arc Official Trailer 3",
+   "url": "https://www.youtube.com/watch?v=FN42T38Ok4k",
+   "rank": 2,
+   "list_size": 50,
+   "author": "MAPPA CHANNEL",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 5490,
+    "likes": 57700,
+    "comments": 2820,
+    "image": "https://i.ytimg.com/vi/FN42T38Ok4k/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 0.0,
+    "_returning": true,
+    "_velocity": 98.8,
+    "_engagement_pct": 100.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 44.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "74fbc10dbc51"
+  },
+  {
+   "platform": "youtube",
+   "title": "YTB Fatt - Zai On Da OtherLine (Official Music Video)",
+   "url": "https://www.youtube.com/watch?v=aOy2eaALf9M",
+   "rank": 18,
+   "list_size": 50,
+   "author": "YTB Fatt",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 356000,
+    "likes": 14500,
+    "comments": 452,
+    "image": "https://i.ytimg.com/vi/aOy2eaALf9M/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 37.9,
+    "_returning": true,
+    "_velocity": 72.5,
+    "_engagement_pct": 62.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "df8344e40158"
+  },
+  {
+   "platform": "google_trends",
+   "title": "alabama a&m vs nc state",
+   "url": "https://trends.google.com/trending?geo=US&search=alabama%20a&m%20vs%20nc%20state",
+   "rank": 4,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Alabama A&M vs NC State Prediction, Picks & Odds | 22 Dec 2026 (via Sportsgambler)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://www.sportsgambler.com/betting-tips/basketball/alabama-a-m-bulldogs-vs-nc-state-wolfpack-prediction-odds-2026-12-22/",
+    "news_title": "Alabama A&M vs NC State Prediction, Picks & Odds | 22 Dec 2026",
+    "news_source": "Sportsgambler",
+    "_group_size": 10,
+    "_reach_pct": 33.3,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "fd2232d83167"
+  },
+  {
+   "platform": "google_trends",
+   "title": "lucy guo",
+   "url": "https://trends.google.com/trending?geo=US&search=lucy%20guo",
+   "rank": 8,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox (via Fortune)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
+    "news_title": "Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox",
+    "news_source": "Fortune",
+    "_group_size": 10,
+    "_reach_pct": 44.4,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "330efa08a24d"
+  },
+  {
+   "platform": "x",
+   "title": "IPAs",
+   "url": "https://twitter.com/search?q=IPAs",
+   "rank": 20,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 51.3,
+    "_velocity": 62.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e29038ddef2a"
+  },
+  {
+   "platform": "memes",
+   "title": "Cameron Tucker Smiling",
+   "url": "https://knowyourmeme.com/memes/cameron-tucker-smiling",
+   "rank": 7,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/046/800/Cam_Smiling.jpg",
+    "_group_size": 12,
+    "_reach_pct": 45.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8893b401e59a"
+  },
+  {
+   "platform": "youtube",
+   "title": "Honkai: Star Rail \u00d7 Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+   "url": "https://www.youtube.com/watch?v=HqH2rtxa1zo",
+   "rank": 14,
+   "list_size": 50,
+   "author": "Honkai: Star Rail",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 38600,
+    "likes": 8830,
+    "comments": 375,
+    "image": "https://i.ytimg.com/vi/HqH2rtxa1zo/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 10.3,
+    "_returning": true,
+    "_velocity": 80.7,
+    "_engagement_pct": 96.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0c5d88283505"
+  },
+  {
+   "platform": "x",
+   "title": "Taco Tuesday",
+   "url": "https://twitter.com/search?q=Taco%20Tuesday",
+   "rank": 21,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 48.7,
+    "_velocity": 60.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 42.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3fe21d65f270"
+  },
+  {
+   "platform": "youtube",
+   "title": "Sean Rii - Meme Tonight (Official Music Video)",
+   "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+   "rank": 1,
+   "list_size": 50,
+   "author": "Sean Rii",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "views": 348000,
+    "likes": 7010,
+    "comments": 264,
+    "image": "https://i.ytimg.com/vi/Z1jtavBTw7U/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 34.5,
+    "_returning": true,
+    "_velocity": 100.0,
+    "_engagement_pct": 24.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 41.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "14edeb0a1b00"
+  },
+  {
+   "platform": "youtube",
+   "title": "I Think This Was The Scariest Game I\u2019ve Ever Played\u2026",
+   "url": "https://www.youtube.com/watch?v=_H9u222avuU",
+   "rank": 17,
+   "list_size": 50,
+   "author": "CaseOh",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 194000,
+    "likes": 11100,
+    "comments": 899,
+    "image": "https://i.ytimg.com/vi/_H9u222avuU/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 20.7,
+    "_returning": true,
+    "_velocity": 75.2,
+    "_engagement_pct": 79.3,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 41.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7e00166b5685"
+  },
+  {
+   "platform": "youtube",
+   "title": "KAGURABACHI\uff5cOfficial First Trailer - Anime Coming April 3, 2027",
+   "url": "https://www.youtube.com/watch?v=WKxTx5WL7nA",
+   "rank": 22,
+   "list_size": 50,
+   "author": "CyberAgent ANIME Global",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 358000,
+    "likes": 13400,
+    "comments": 794,
+    "image": "https://i.ytimg.com/vi/WKxTx5WL7nA/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 41.4,
+    "_returning": true,
+    "_velocity": 65.2,
+    "_engagement_pct": 55.2,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 41.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5a51ca0f0c6b"
+  },
+  {
+   "platform": "google_trends",
+   "title": "shannon brown",
+   "url": "https://trends.google.com/trending?geo=US&search=shannon%20brown",
+   "rank": 3,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "#Monica asked her followers to pray for her ex-husband #ShannonBrown after he shared posts about her and his brother Sterling.\ud83d\ude4f\ud83c\udffe \ud83d\udcf8:@gettyimages (SWIPE) \u270d\ud83c\udffe:#TSRStaffJR (via Instagram)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://www.instagram.com/p/DhQpdKkgTjt/",
+    "news_title": "#Monica asked her followers to pray for her ex-husband #ShannonBrown after he shared posts about her and his brother Sterling.\ud83d\ude4f\ud83c\udffe \ud83d\udcf8:@gettyimages (SWIPE) \u270d\ud83c\udffe:#TSRStaffJR",
+    "news_source": "Instagram",
+    "_group_size": 10,
+    "_reach_pct": 22.2,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 40.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "edfb07dd9faf"
+  },
+  {
+   "platform": "x",
+   "title": "Triforce",
+   "url": "https://twitter.com/search?q=Triforce",
+   "rank": 22,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 46.2,
+    "_velocity": 58.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 40.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a5d71e5457d5"
+  },
+  {
+   "platform": "youtube",
+   "title": "ROBLOX IN THIS WORLD..",
+   "url": "https://www.youtube.com/watch?v=FRvuovuyUhE",
+   "rank": 20,
+   "list_size": 50,
+   "author": "Foltyn",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 293000,
+    "likes": 11500,
+    "comments": 1230,
+    "image": "https://i.ytimg.com/vi/FRvuovuyUhE/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 27.6,
+    "_returning": true,
+    "_velocity": 69.8,
+    "_engagement_pct": 65.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 40.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "fb860c130a9a"
+  },
+  {
+   "platform": "x",
+   "title": "Good Tuesday",
+   "url": "https://twitter.com/search?q=Good%20Tuesday",
+   "rank": 23,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 43.6,
+    "_velocity": 56.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5faa161a6de2"
+  },
+  {
+   "platform": "youtube",
+   "title": "Tagah Reveal Trailer (Avatar Legends: The Fighting Game)",
+   "url": "https://www.youtube.com/watch?v=hF62IQPJxJQ",
+   "rank": 19,
+   "list_size": 50,
+   "author": "AvatarFighters",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 22700,
+    "likes": 2760,
+    "comments": 252,
+    "image": "https://i.ytimg.com/vi/hF62IQPJxJQ/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 6.9,
+    "_returning": true,
+    "_velocity": 72.3,
+    "_engagement_pct": 93.1,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "adff1ebf1c0e"
+  },
+  {
+   "platform": "youtube",
+   "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+   "url": "https://www.youtube.com/watch?v=GBfZabLT1I8",
+   "rank": 28,
+   "list_size": 50,
+   "author": "KinoCheck.com",
+   "summary_src": "Entertainment video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 681000,
+    "likes": 6460,
+    "comments": 574,
+    "image": "https://i.ytimg.com/vi/GBfZabLT1I8/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 69.0,
+    "_returning": true,
+    "_velocity": 54.4,
+    "_engagement_pct": 6.9,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9c15020bb3e3"
+  },
+  {
+   "platform": "memes",
+   "title": "I Saw You In My Dream Was I Getting Money",
+   "url": "https://knowyourmeme.com/memes/i-saw-you-in-my-dream-was-i-getting-money",
+   "rank": 8,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/047/704/cover1.jpg",
+    "_group_size": 12,
+    "_reach_pct": 36.4,
+    "_velocity": 65.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "85f64adc47c1"
+  },
+  {
+   "platform": "youtube",
+   "title": "Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?",
+   "url": "https://www.youtube.com/watch?v=vjpC417t0Xo",
+   "rank": 29,
+   "list_size": 50,
+   "author": "Forge Labs",
+   "summary_src": "Gaming video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 436000,
+    "likes": 13600,
+    "comments": 1120,
+    "image": "https://i.ytimg.com/vi/vjpC417t0Xo/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 48.3,
+    "_returning": true,
+    "_velocity": 52.3,
+    "_engagement_pct": 44.8,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 38.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "93051d8bedc2"
+  },
+  {
+   "platform": "x",
+   "title": "West Wing",
+   "url": "https://twitter.com/search?q=West%20Wing",
+   "rank": 24,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 41.0,
+    "_velocity": 54.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b3b87cc1d481"
+  },
+  {
+   "platform": "google_trends",
+   "title": "sacred heart basketball",
+   "url": "https://trends.google.com/trending?geo=US&search=sacred%20heart%20basketball",
+   "rank": 2,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Big Blue Preview: Kentucky vs. Sacred Heart (via UKAthletics)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://ukathletics.com/news/2026/12/21/big-blue-preview-kentucky-vs-sacred-heart/",
+    "news_title": "Big Blue Preview: Kentucky vs. Sacred Heart",
+    "news_source": "UKAthletics",
+    "_group_size": 10,
+    "_reach_pct": 11.1,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a3ba2d027913"
+  },
+  {
+   "platform": "x",
+   "title": "David Dillie",
+   "url": "https://twitter.com/search?q=David%20Dillie",
+   "rank": 25,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 38.5,
+    "_velocity": 52.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "420323452b43"
+  },
+  {
+   "platform": "x",
+   "title": "Lavine",
+   "url": "https://twitter.com/search?q=Lavine",
+   "rank": 26,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 35.9,
+    "_velocity": 50.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "28d4d3639ec3"
+  },
+  {
+   "platform": "google_trends",
+   "title": "jeremy pruitt",
+   "url": "https://trends.google.com/trending?geo=US&search=jeremy%20pruitt",
+   "rank": 1,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Lane Kiffin WANTS Jeremy Pruitt! Can LSU Get Him? Dave Aranda & More DC Candidates (via ABC10)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://www.abc10.com/video/sports/locked-on/lo-new-orleans/lsu-tigers-show/lane-kiffin-wants-jeremy-pruitt-can-lsu-get-him-dave-aranda-more-dc-candidates/535-b5fb951c-7138-4d1d-bd5d-ae820934d628",
+    "news_title": "Lane Kiffin WANTS Jeremy Pruitt! Can LSU Get Him? Dave Aranda & More DC Candidates",
+    "news_source": "ABC10",
+    "_group_size": 10,
+    "_reach_pct": 0.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9179264e1361"
+  },
+  {
+   "platform": "youtube",
+   "title": "Sol",
+   "url": "https://www.youtube.com/watch?v=O5D69ygDgQM",
+   "rank": 30,
+   "list_size": 50,
+   "author": "Release - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 433000,
+    "likes": 9210,
+    "comments": 0,
+    "image": "https://i.ytimg.com/vi/O5D69ygDgQM/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 44.8,
+    "_returning": true,
+    "_velocity": 52.0,
+    "_engagement_pct": 31.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 34.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6b9d0f14a1a6"
+  },
+  {
+   "platform": "memes",
+   "title": "New Cartoon Crush Unlocked",
+   "url": "https://knowyourmeme.com/memes/new-cartoon-crush-unlocked",
+   "rank": 9,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/985/Untitled_Design_(54).png",
+    "_group_size": 12,
+    "_reach_pct": 27.3,
+    "_returning": true,
+    "_velocity": 59.8,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 34.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4b47e3c6af22"
+  },
+  {
+   "platform": "x",
+   "title": "#thisisjimin",
+   "url": "https://twitter.com/search?q=#thisisjimin",
+   "rank": 27,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 33.3,
+    "_velocity": 48.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "33eff3eaa894"
+  },
+  {
+   "platform": "linkedin",
+   "title": "A number of years ago, I kept a joy list daily for three months",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7538960063529582592-LB1o",
+   "rank": 2,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "A number of years ago, I kept a joy list daily for three months. I expected the big wins to stand out. What kept showing up was coffee. As I said, this was years ago, after a bad breakup, during a period when I was struggling with depression. A friend suggested that each night I write down three things that had brought me joy that day. When I looked back over those months, I was surprised by how\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 2,
+    "_reach_pct": 0.0,
+    "_returning": true,
+    "_velocity": 94.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ab2e4a029e5b"
+  },
+  {
+   "platform": "x",
+   "title": "Twilight Princess",
+   "url": "https://twitter.com/search?q=Twilight%20Princess",
+   "rank": 28,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 30.8,
+    "_velocity": 46.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0f3388be0393"
+  },
+  {
+   "platform": "memes",
+   "title": "Big Chungus",
+   "url": "https://knowyourmeme.com/memes/big-chungus",
+   "rank": 10,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/027/843/chungcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 18.2,
+    "_returning": true,
+    "_velocity": 61.6,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 31.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2c15eefc9f1b"
+  },
+  {
+   "platform": "x",
+   "title": "Craver",
+   "url": "https://twitter.com/search?q=Craver",
+   "rank": 29,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 28.2,
+    "_velocity": 44.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f80489cba438"
+  },
+  {
+   "platform": "x",
+   "title": "Demise",
+   "url": "https://twitter.com/search?q=Demise",
+   "rank": 30,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 25.6,
+    "_velocity": 42.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 29.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6ac144e4fc4b"
+  },
+  {
+   "platform": "x",
+   "title": "Master Sword",
+   "url": "https://twitter.com/search?q=Master%20Sword",
+   "rank": 31,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 23.1,
+    "_velocity": 40.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b13fc5835681"
+  },
+  {
+   "platform": "memes",
+   "title": "O Algo Keys",
+   "url": "https://knowyourmeme.com/memes/o-algo-keys",
+   "rank": 11,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/815/oalgokeyscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 9.1,
+    "_returning": true,
+    "_velocity": 59.2,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d4254c98eefb"
+  },
+  {
+   "platform": "youtube",
+   "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
+   "url": "https://www.youtube.com/watch?v=Hc4TxNAjoQM",
+   "rank": 25,
+   "list_size": 50,
+   "author": "ScreenCrush",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 146000,
+    "likes": 2250,
+    "comments": 846,
+    "image": "https://i.ytimg.com/vi/Hc4TxNAjoQM/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 17.2,
+    "_returning": true,
+    "_velocity": 64.9,
+    "_engagement_pct": 27.6,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 27.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0810d7b7ed41"
+  },
+  {
+   "platform": "youtube",
+   "title": "Spaceballs: The New One Official Trailer 2",
+   "url": "https://www.youtube.com/watch?v=XHYC7VwbhoE",
+   "rank": 8,
+   "list_size": 50,
+   "author": "Animation World Network",
+   "summary_src": "Film & Animation video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 104000,
+    "likes": 98,
+    "comments": 0,
+    "image": "https://i.ytimg.com/vi/XHYC7VwbhoE/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 13.8,
+    "_returning": true,
+    "_velocity": 91.6,
+    "_engagement_pct": 0.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 27.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "73afc8fc252b"
+  },
+  {
+   "platform": "x",
+   "title": "#tuesdayvibe",
+   "url": "https://twitter.com/search?q=#tuesdayvibe",
+   "rank": 32,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 20.5,
+    "_velocity": 38.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a53a15896b7e"
+  },
+  {
+   "platform": "youtube",
+   "title": "Love & Hate",
+   "url": "https://www.youtube.com/watch?v=PSlOswn-Owk",
+   "rank": 21,
+   "list_size": 50,
+   "author": "Saii Kay - Topic",
+   "summary_src": "Music video.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "views": 20400,
+    "likes": 522,
+    "comments": 11,
+    "image": "https://i.ytimg.com/vi/PSlOswn-Owk/hqdefault.jpg",
+    "_group_size": 30,
+    "_reach_pct": 3.4,
+    "_returning": true,
+    "_velocity": 73.3,
+    "_engagement_pct": 34.5,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "372283c0526b"
+  },
+  {
+   "platform": "x",
+   "title": "Hero's Shade",
+   "url": "https://twitter.com/search?q=Hero's%20Shade",
+   "rank": 33,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 17.9,
+    "_velocity": 36.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "057c45db2810"
+  },
+  {
+   "platform": "x",
+   "title": "Alvin Plantinga",
+   "url": "https://twitter.com/search?q=Alvin%20Plantinga",
+   "rank": 34,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 15.4,
+    "_velocity": 34.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 23.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2f654ff3480a"
+  },
+  {
+   "platform": "x",
+   "title": "Kokiri",
+   "url": "https://twitter.com/search?q=Kokiri",
+   "rank": 35,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 12.8,
+    "_velocity": 32.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 22.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9627cd9acc52"
+  },
+  {
+   "platform": "memes",
+   "title": "Sicnorp",
+   "url": "https://knowyourmeme.com/memes/sicnorp",
+   "rank": 12,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/935/Untitled_Design_(47).png",
+    "_group_size": 12,
+    "_reach_pct": 0.0,
+    "_returning": true,
+    "_velocity": 46.7,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a112ef479522"
+  },
+  {
+   "platform": "x",
+   "title": "Wes Ball",
+   "url": "https://twitter.com/search?q=Wes%20Ball",
+   "rank": 36,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 10.3,
+    "_velocity": 30.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "31fc72668ebf"
+  },
+  {
+   "platform": "x",
+   "title": "Miyamoto",
+   "url": "https://twitter.com/search?q=Miyamoto",
+   "rank": 37,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 7.7,
+    "_velocity": 28.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 19.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b1b2fb92bce1"
+  },
+  {
+   "platform": "x",
+   "title": "Trump Library",
+   "url": "https://twitter.com/search?q=Trump%20Library",
+   "rank": 38,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 5.1,
+    "_velocity": 26.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 18.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "918b6d11fc9f"
+  },
+  {
+   "platform": "x",
+   "title": "Koroks",
+   "url": "https://twitter.com/search?q=Koroks",
+   "rank": 39,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 2.6,
+    "_velocity": 24.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 16.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e965c40d03cc"
+  },
+  {
+   "platform": "x",
+   "title": "Dalton",
+   "url": "https://twitter.com/search?q=Dalton",
+   "rank": 40,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 0.0,
+    "_velocity": 22.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 15.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "afd1feb6eb61"
+  }
+ ],
+ "qualified_uids": [
+  "74fbc10dbc51",
+  "cef9016486c5",
+  "7ad2c91a1088",
+  "54ed3c4150c8",
+  "77fb1490eacf",
+  "f1e54edbb899",
+  "21473c4bc13d",
+  "00c133edbeb9",
+  "2fec85cf4753",
+  "0184a1cc91fb",
+  "e6e06f7fa0d1",
+  "9e8cc51858d6",
+  "18862a930b41",
+  "27e7a5741942",
+  "4ea4001b5c44",
+  "f44ae640e317",
+  "b3cfc50fbf77"
+ ],
+ "clusters": [
+  {
+   "uids": [
+    "77fb1490eacf"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Zelda",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 70.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "27e7a5741942"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 69.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4ea4001b5c44"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Ai Saberspark Raised Fist",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 69.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "f1e54edbb899"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Ganondorf",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 68.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "21473c4bc13d"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Red Cross",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 67.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "18862a930b41"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "what did taylor swift's choreographer say about the pregnancy rumors",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 66.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "00c133edbeb9"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Denmark",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "cef9016486c5"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "This Game Was A Trash Experience...",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f44ae640e317"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "2fec85cf4753"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#SeasonsOfRTX",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 64.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "54ed3c4150c8"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "I Secretly Made a Viral Game",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 63.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0184a1cc91fb"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Gerudo",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 63.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7ad2c91a1088"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "100,000 Player Minecraft War: Nether VS Overworld",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 62.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b3cfc50fbf77"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Memes",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.9,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "e6e06f7fa0d1"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Daniel Jones",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9e8cc51858d6"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Hyrule",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 60.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d835045b3a55"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Kagurabachi | Official Trailer | Crunchyroll",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 59.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4fc963f08d75"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "BOTW",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "42c64fb9ebfa"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "WE LOVE THE MOON | Moon Sweepers",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "39bfbaacd8d0"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Gorons",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2c5af9860a78"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "coastal carolina basketball",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "3dd068c577cc"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "$100 Every Second You Survive 6 Stars",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a0230031cad9"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "I Will Read The Book Now Melania Trump Reading Santa Mouse",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "ef42359f72ee"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Beedle",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "716c5c9d8725"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 55.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1df6684e7935"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#KNOW_TRAILER",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7fdb726ea0a6"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "fenerbah\u00e7e - 24 erzincanspor",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9129d8dac039"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Jupiter Incident 2011",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.2,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "0207852777be"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "dad3b23a7179"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Delaware",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "71cc910e8bef"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Golmaal 5 (Official Trailer) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b5925fa03bb0"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "irs immigrant tax credit limits",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "474b579724bc"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Bayley",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 51.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ec9d694bb11f"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "I am the Boogeyman",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 50.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a38eaf1fb028"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Sam Neill",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 50.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "3c3fb4caa89e"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "La Noche Perfecta",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "fb1487244ac2"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "kelvin sheppard",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1b55699d7b5e"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Davina Rose",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5d1939d3a6d6"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "I Opened a Restaurant in Gilla",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d0e52eca57a6"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Snow Leopard Paws At You",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.8,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "e013310b3cf1"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Breath of the Wild",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7575740008ee"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Fredo Bang - Blame Fredo (Official Video)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "3c792897a54c"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Y No Es Mentira",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 46.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "bc6a9437e27d"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "LEE KNOW KNOW TRAILER",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 46.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9b54b1d4d791"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Christmas Songs Playlist\ud83c\udf84Top 2 Hours Christmas Songs \ud83c\udf85 Best Christmas Music 2026",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 45.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "db4e671e30ec"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Jeezy - Al Pacino (Official Music Video)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 45.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "6f2c239cec56"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Zora",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 44.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "74fbc10dbc51"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "\u300e\u30c1\u30a7\u30f3\u30bd\u30fc\u30de\u30f3 \u523a\u5ba2\u7bc7\u300f\u30c6\u30a3\u30b6\u30fcPV\u2462\uff0fChainsaw Man \u2013  Assassins Arc Official Trailer 3",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 44.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "df8344e40158"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "YTB Fatt - Zai On Da OtherLine (Official Music Video)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "fd2232d83167"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "alabama a&m vs nc state",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "330efa08a24d"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "lucy guo",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e29038ddef2a"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "IPAs",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8893b401e59a"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Cameron Tucker Smiling",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "0c5d88283505"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Honkai: Star Rail \u00d7 Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "3fe21d65f270"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Taco Tuesday",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 42.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "14edeb0a1b00"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Sean Rii - Meme Tonight (Official Music Video)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 41.9,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "7e00166b5685"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "I Think This Was The Scariest Game I\u2019ve Ever Played\u2026",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 41.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5a51ca0f0c6b"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "KAGURABACHI\uff5cOfficial First Trailer - Anime Coming April 3, 2027",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 41.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "edfb07dd9faf"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "shannon brown",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 40.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a5d71e5457d5"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Triforce",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 40.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "fb860c130a9a"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "ROBLOX IN THIS WORLD..",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 40.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5faa161a6de2"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Good Tuesday",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "73afc8fc252b",
+    "9c15020bb3e3"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 2,
+   "label": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+   "shared_terms": [
+    "one",
+    "spaceballs"
+   ],
+   "common_tokens": [
+    "one",
+    "spaceballs"
+   ],
+   "max_virality": 39.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "adff1ebf1c0e"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Tagah Reveal Trailer (Avatar Legends: The Fighting Game)",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "85f64adc47c1"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "I Saw You In My Dream Was I Getting Money",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "93051d8bedc2"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 38.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b3b87cc1d481"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "West Wing",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a3ba2d027913"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "sacred heart basketball",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "420323452b43"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "David Dillie",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "28d4d3639ec3"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Lavine",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9179264e1361"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "jeremy pruitt",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "6b9d0f14a1a6"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Sol",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 34.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4b47e3c6af22"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "New Cartoon Crush Unlocked",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 34.5,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "33eff3eaa894"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#thisisjimin",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 33.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ab2e4a029e5b"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "A number of years ago, I kept a joy list daily for three months",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 33.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0f3388be0393"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Twilight Princess",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2c15eefc9f1b"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Big Chungus",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 31.8,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "f80489cba438"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Craver",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 30.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "6ac144e4fc4b"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Demise",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 29.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b13fc5835681"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Master Sword",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d4254c98eefb"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "O Algo Keys",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "0810d7b7ed41"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 27.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a53a15896b7e"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#tuesdayvibe",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "372283c0526b"
+   ],
+   "platforms": [
+    "youtube"
+   ],
+   "size": 1,
+   "label": "Love & Hate",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "057c45db2810"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Hero's Shade",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2f654ff3480a"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Alvin Plantinga",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 23.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9627cd9acc52"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Kokiri",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 22.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a112ef479522"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Sicnorp",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "31fc72668ebf"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Wes Ball",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b1b2fb92bce1"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Miyamoto",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 19.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "918b6d11fc9f"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Trump Library",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 18.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e965c40d03cc"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Koroks",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 16.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "afd1feb6eb61"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Dalton",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 15.5,
+   "any_meme": false
+  }
+ ]
+}
