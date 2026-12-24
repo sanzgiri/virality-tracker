@@ -1,0 +1,2518 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T18:08:45.933319+00:00",
+ "coverage": [
+  {
+   "platform": "youtube",
+   "status": "FAILED (mirror unreachable; direct trending page renders no chart to logged-out visitors)"
+  },
+  {
+   "platform": "tiktok",
+   "status": "FAILED (no video entries parsed \u2014 radar layout changed?)"
+  },
+  {
+   "platform": "x",
+   "status": "OK \u2014 40 US trends (latest hourly card, via trends24 mirror of X)"
+  },
+  {
+   "platform": "reddit",
+   "status": "FAILED \u2014 arctic: r/memes FAILED (HTTPError: HTTP Error 500: Internal Server Error); r/funny FAILED (HTTPError: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently) | rss: r/popular FAILED (HTTPError: HTTP Error 429: Too Many Requests); r/memes FAILED (HTTPError: HTTP Error 429: Too Many Requests); r/funny FAILED (HTTPError: HTTP Error 429: Too Many Requests)"
+  },
+  {
+   "platform": "google_trends",
+   "status": "OK \u2014 10 trending US searches (RSS)"
+  },
+  {
+   "platform": "linkedin",
+   "status": "LIMITED \u2014 2 LinkedIn News editor-pick posts (no public trending feed or metrics exist)"
+  },
+  {
+   "platform": "facebook",
+   "status": "BLOCKED \u2014 facebook: login/app shell, no public items served; instagram: login/app shell, no public items served. No public anonymous trending surface exists post-CrowdTangle."
+  },
+  {
+   "platform": "instagram",
+   "status": "Same Meta surface as Facebook \u2014 see above."
+  },
+  {
+   "platform": "memes",
+   "status": "OK \u2014 12 meme entries from Know Your Meme front page"
+  }
+ ],
+ "items": [
+  {
+   "platform": "x",
+   "title": "Christmas",
+   "url": "https://twitter.com/search?q=Christmas",
+   "rank": 1,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 75.0,
+   "tier": "Viral",
+   "why": [],
+   "uid": "6262fb8b019a"
+  },
+  {
+   "platform": "memes",
+   "title": "Ai Saberspark Raised Fist",
+   "url": "https://knowyourmeme.com/memes/ai-saberspark-raised-fist",
+   "rank": 1,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/984/AI_Saberspark_meme_banner_image.jpg",
+    "_group_size": 12,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 96.4,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "4ea4001b5c44"
+  },
+  {
+   "platform": "linkedin",
+   "title": "I've spent much of my career making a living with words",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7541212241795223553-TV4o",
+   "rank": 1,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "I've spent much of my career making a living with words. Lately, I've found myself wondering whether the thing I've spent decades getting better at still matters. I mean think about it...AI can write an email. It can draft an essay. It can mimic my voice well enough that sometimes I have trouble recognizing where its writing ends and mine begins. I've gone through several phases with AI. First, I\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 2,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 96.4,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "a16cbe8644d8"
+  },
+  {
+   "platform": "x",
+   "title": "#ProBowlVote",
+   "url": "https://twitter.com/search?q=#ProBowlVote",
+   "rank": 2,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 97.4,
+    "_velocity": 98.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 68.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "157df1891c1f"
+  },
+  {
+   "platform": "x",
+   "title": "Christian Watson",
+   "url": "https://twitter.com/search?q=Christian%20Watson",
+   "rank": 3,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 94.9,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 67.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "bb2617034486"
+  },
+  {
+   "platform": "google_trends",
+   "title": "emma heming willis",
+   "url": "https://trends.google.com/trending?geo=US&search=emma%20heming%20willis",
+   "rank": 4,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "My husband Bruce Willis has FTD. We don't know who else does | Opinion (via USA Today)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 20000,
+    "news_url": "https://www.usatoday.com/story/opinion/2026/12/22/bruce-willis-dementia-die-hard-christmas-movie/93296235007/",
+    "news_title": "My husband Bruce Willis has FTD. We don't know who else does | Opinion",
+    "news_source": "USA Today",
+    "_group_size": 10,
+    "_reach_pct": 100.0,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 67.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "843b87cf0bac"
+  },
+  {
+   "platform": "x",
+   "title": "Santa",
+   "url": "https://twitter.com/search?q=Santa",
+   "rank": 4,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 92.3,
+    "_velocity": 94.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.8,
+   "tier": "Rising",
+   "why": [],
+   "uid": "e32b5613c0c2"
+  },
+  {
+   "platform": "memes",
+   "title": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "url": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+   "rank": 2,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/792/husscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 90.9,
+    "_returning": true,
+    "_velocity": 93.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "f44ae640e317"
+  },
+  {
+   "platform": "x",
+   "title": "Happy Holidays",
+   "url": "https://twitter.com/search?q=Happy%20Holidays",
+   "rank": 5,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 89.7,
+    "_returning": true,
+    "_velocity": 90.8,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 64.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "e8be7a842013"
+  },
+  {
+   "platform": "x",
+   "title": "Feliz Navidad",
+   "url": "https://twitter.com/search?q=Feliz%20Navidad",
+   "rank": 6,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 87.2,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 63.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "6b25f135a703"
+  },
+  {
+   "platform": "google_trends",
+   "title": "27 year old quarterback retiring",
+   "url": "https://trends.google.com/trending?geo=US&search=27%20year%20old%20quarterback%20retiring",
+   "rank": 6,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Ex-college football star, NFL quarterback signals retirement at 27 | OutKick (via Fox News)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 10000,
+    "news_url": "https://www.foxnews.com/outkick-sports/ex-college-football-star-nfl-quarterback-signals-retirement-27",
+    "news_title": "Ex-college football star, NFL quarterback signals retirement at 27 | OutKick",
+    "news_source": "Fox News",
+    "_group_size": 10,
+    "_reach_pct": 77.8,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 62.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "fd7db82ac589"
+  },
+  {
+   "platform": "memes",
+   "title": "Almost Christmas Means It Wasnt Christmas",
+   "url": "https://knowyourmeme.com/memes/almost-christmas-means-it-wasnt-christmas",
+   "rank": 4,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/056/005/almost_christmas.jpg",
+    "_group_size": 12,
+    "_reach_pct": 72.7,
+    "_velocity": 85.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 61.7,
+   "tier": "Rising",
+   "why": [],
+   "uid": "703d137cd50f"
+  },
+  {
+   "platform": "x",
+   "title": "Merry Xmas",
+   "url": "https://twitter.com/search?q=Merry%20Xmas",
+   "rank": 7,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 84.6,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "48873e375864"
+  },
+  {
+   "platform": "memes",
+   "title": "Bumps Into You Directly Injecting X Into Your Y",
+   "url": "https://knowyourmeme.com/memes/bumps-into-you-directly-injecting-x-into-your-y",
+   "rank": 3,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/050/658/8qey66o2p2p81.png",
+    "_group_size": 12,
+    "_reach_pct": 81.8,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.1,
+   "tier": "Rising",
+   "why": [],
+   "uid": "2fdfc1211904"
+  },
+  {
+   "platform": "x",
+   "title": "Arvell Reese",
+   "url": "https://twitter.com/search?q=Arvell%20Reese",
+   "rank": 8,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 82.1,
+    "_velocity": 86.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 60.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "9013567ab07b"
+  },
+  {
+   "platform": "x",
+   "title": "#iskadiyebiri",
+   "url": "https://twitter.com/search?q=#iskadiyebiri",
+   "rank": 9,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 79.5,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e063c0541525"
+  },
+  {
+   "platform": "x",
+   "title": "Wyoming",
+   "url": "https://twitter.com/search?q=Wyoming",
+   "rank": 10,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 76.9,
+    "_velocity": 82.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b1a95e7e737f"
+  },
+  {
+   "platform": "google_trends",
+   "title": "what football games are on today",
+   "url": "https://trends.google.com/trending?geo=US&search=what%20football%20games%20are%20on%20today",
+   "rank": 10,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "2026-27 college football bowl game schedule, scores, TV channels, times (via NCAA.com)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 10000,
+    "news_url": "https://www.ncaa.com/news/football/article/2026-12-23/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+    "news_title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+    "news_source": "NCAA.com",
+    "_group_size": 10,
+    "_reach_pct": 88.9,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "aab9cca7dd4f"
+  },
+  {
+   "platform": "x",
+   "title": "Feliz Nochebuena",
+   "url": "https://twitter.com/search?q=Feliz%20Nochebuena",
+   "rank": 11,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 74.4,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "82c1bfa30286"
+  },
+  {
+   "platform": "x",
+   "title": "San Juan de Arag\u00f3n",
+   "url": "https://twitter.com/search?q=San%20Juan%20de%20Arag\u00f3n",
+   "rank": 12,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 71.8,
+    "_velocity": 78.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "99a69671b138"
+  },
+  {
+   "platform": "x",
+   "title": "#BudHolidayDelivery",
+   "url": "https://twitter.com/search?q=#BudHolidayDelivery",
+   "rank": 13,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 69.2,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9b6c54bbe3a8"
+  },
+  {
+   "platform": "memes",
+   "title": "Hi I Was Just Born",
+   "url": "https://knowyourmeme.com/memes/hi-i-was-just-born",
+   "rank": 5,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/773/Untitled_Design_(11).png",
+    "_group_size": 12,
+    "_reach_pct": 63.6,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "fcb85d0a7a7d"
+  },
+  {
+   "platform": "x",
+   "title": "#stayselcaday",
+   "url": "https://twitter.com/search?q=#stayselcaday",
+   "rank": 14,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 66.7,
+    "_velocity": 74.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 51.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "49f9169ee53c"
+  },
+  {
+   "platform": "google_trends",
+   "title": "john wick star netflix thriller",
+   "url": "https://trends.google.com/trending?geo=US&search=john%20wick%20star%20netflix%20thriller",
+   "rank": 8,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "'John Wick' Icon's New 100% Rated 98-Minute Action Thriller Is a Netflix Hit After Just 1 Day (via MovieWeb)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://movieweb.com/one-last-shot-action-thriller-stream-netflix-december-2026/",
+    "news_title": "'John Wick' Icon's New 100% Rated 98-Minute Action Thriller Is a Netflix Hit After Just 1 Day",
+    "news_source": "MovieWeb",
+    "_group_size": 10,
+    "_reach_pct": 66.7,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 51.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "205ac5d8ee2b"
+  },
+  {
+   "platform": "x",
+   "title": "New Year",
+   "url": "https://twitter.com/search?q=New%20Year",
+   "rank": 18,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 56.4,
+    "_velocity": 66.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 51.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4074d7b72f1c"
+  },
+  {
+   "platform": "x",
+   "title": "#MerryPicksmas",
+   "url": "https://twitter.com/search?q=#MerryPicksmas",
+   "rank": 15,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 64.1,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 50.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8c153707f72a"
+  },
+  {
+   "platform": "google_trends",
+   "title": "be\u015fikta\u015f vs eski\u015fehirspor",
+   "url": "https://trends.google.com/trending?geo=US&search=be\u015fikta\u015f%20vs%20eski\u015fehirspor",
+   "rank": 5,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "CANLI | Be\u015fikta\u015f - Eski\u015fehirspor ma\u00e7\u0131 Canl\u0131 Anlat\u0131m - BJK ESK ma\u00e7\u0131 kadrolar\u0131 skoru ve istatistikleri (via Fanatik)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://www.fanatik.com.tr/besiktas/live-besiktas-eskisehirspor-maci-canli-anlatim-bjk-esk-maci-kadrolari-skoru-ve-istatistikleri-2649368",
+    "news_title": "CANLI | Be\u015fikta\u015f - Eski\u015fehirspor ma\u00e7\u0131 Canl\u0131 Anlat\u0131m - BJK ESK ma\u00e7\u0131 kadrolar\u0131 skoru ve istatistikleri",
+    "news_source": "Fanatik",
+    "_group_size": 10,
+    "_reach_pct": 55.6,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 50.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "689682b85dbe"
+  },
+  {
+   "platform": "google_trends",
+   "title": "davidson shooting",
+   "url": "https://trends.google.com/trending?geo=US&search=davidson%20shooting",
+   "rank": 2,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Shooting investigation underway in Davidson (via WCNC)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://www.wcnc.com/article/news/crime/shooting-investigation-in-davidson/275-e0d28001-8c8a-4ad3-a8b7-e69bc6a758ec",
+    "news_title": "Shooting investigation underway in Davidson",
+    "news_source": "WCNC",
+    "_group_size": 10,
+    "_reach_pct": 44.4,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "672a03008e64"
+  },
+  {
+   "platform": "memes",
+   "title": "Memes",
+   "url": "https://knowyourmeme.com/memes/memes",
+   "rank": 6,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/002/058/meme.jpg",
+    "_group_size": 12,
+    "_reach_pct": 54.5,
+    "_returning": true,
+    "_velocity": 79.9,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b3cfc50fbf77"
+  },
+  {
+   "platform": "x",
+   "title": "Wishing",
+   "url": "https://twitter.com/search?q=Wishing",
+   "rank": 16,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 61.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "195a7d56cffe"
+  },
+  {
+   "platform": "x",
+   "title": "Tulane",
+   "url": "https://twitter.com/search?q=Tulane",
+   "rank": 17,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 59.0,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "bdafe8c6c315"
+  },
+  {
+   "platform": "x",
+   "title": "MS-DOS",
+   "url": "https://twitter.com/search?q=MS-DOS",
+   "rank": 19,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 53.8,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 44.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2f722349a8dc"
+  },
+  {
+   "platform": "x",
+   "title": "UNLV",
+   "url": "https://twitter.com/search?q=UNLV",
+   "rank": 20,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 51.3,
+    "_velocity": 62.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6051052441c7"
+  },
+  {
+   "platform": "memes",
+   "title": "Cybersmith Human Pet Guy",
+   "url": "https://knowyourmeme.com/memes/people/cybersmith-human-pet-guy",
+   "rank": 7,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/046/101/human_pet_guy_cybersmith.jpg",
+    "_group_size": 12,
+    "_reach_pct": 45.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "48fdfeda5e20"
+  },
+  {
+   "platform": "x",
+   "title": "Monterrey",
+   "url": "https://twitter.com/search?q=Monterrey",
+   "rank": 21,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 48.7,
+    "_velocity": 60.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 42.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b0b8b6b37409"
+  },
+  {
+   "platform": "x",
+   "title": "Bethlehem",
+   "url": "https://twitter.com/search?q=Bethlehem",
+   "rank": 22,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 46.2,
+    "_velocity": 58.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 40.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5bb8140b3805"
+  },
+  {
+   "platform": "memes",
+   "title": "New Cartoon Crush Unlocked",
+   "url": "https://knowyourmeme.com/memes/new-cartoon-crush-unlocked",
+   "rank": 8,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/985/Untitled_Design_(54).png",
+    "_group_size": 12,
+    "_reach_pct": 36.4,
+    "_returning": true,
+    "_velocity": 67.3,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4b47e3c6af22"
+  },
+  {
+   "platform": "x",
+   "title": "Happy 2027",
+   "url": "https://twitter.com/search?q=Happy%202027",
+   "rank": 23,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 43.6,
+    "_velocity": 56.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "64c7b6de46a1"
+  },
+  {
+   "platform": "google_trends",
+   "title": "vijayakanth viyaskanth",
+   "url": "https://trends.google.com/trending?geo=US&search=vijayakanth%20viyaskanth",
+   "rank": 9,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "IND vs SL 2026, 2nd T20I: Vijayakanth Viyaskanth Wicket (via BCCI)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-2nd-t20i-vijay-viyaskanth-wicket-0tj7xp",
+    "news_title": "IND vs SL 2026, 2nd T20I: Vijayakanth Viyaskanth Wicket",
+    "news_source": "BCCI",
+    "_group_size": 10,
+    "_reach_pct": 33.3,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 38.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "68e51bfc390b"
+  },
+  {
+   "platform": "x",
+   "title": "Tank Bigsby",
+   "url": "https://twitter.com/search?q=Tank%20Bigsby",
+   "rank": 24,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 41.0,
+    "_velocity": 54.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ac8c3cf44878"
+  },
+  {
+   "platform": "google_trends",
+   "title": "mizuki hiruta",
+   "url": "https://trends.google.com/trending?geo=US&search=mizuki%20hiruta",
+   "rank": 3,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "\u3010@~DAZN Broadcast+++\u3011 Mizuki Hiruta vs Stephanie Silva Live Boxing Fight (via The Greenwood Commonwealth)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://www.gwcommonwealth.com/node/476727",
+    "news_title": "\u3010@~DAZN Broadcast+++\u3011 Mizuki Hiruta vs Stephanie Silva Live Boxing Fight",
+    "news_source": "The Greenwood Commonwealth",
+    "_group_size": 10,
+    "_reach_pct": 11.1,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4bd20299798c"
+  },
+  {
+   "platform": "google_trends",
+   "title": "lindsay arnold",
+   "url": "https://trends.google.com/trending?geo=US&search=lindsay%20arnold",
+   "rank": 7,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Lindsay Arnold Reveals If She\u2019d Return Full Time to \u2018Dancing with the Stars\u2019 (Exclusive) (via People.com)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://people.com/lindsay-arnold-reveals-whether-return-dancing-with-the-stars-exclusive-12403240",
+    "news_title": "Lindsay Arnold Reveals If She\u2019d Return Full Time to \u2018Dancing with the Stars\u2019 (Exclusive)",
+    "news_source": "People.com",
+    "_group_size": 10,
+    "_reach_pct": 22.2,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "14901f6fb12b"
+  },
+  {
+   "platform": "x",
+   "title": "Donte",
+   "url": "https://twitter.com/search?q=Donte",
+   "rank": 25,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 38.5,
+    "_velocity": 52.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2ad1afa389f6"
+  },
+  {
+   "platform": "x",
+   "title": "Eagle Scout",
+   "url": "https://twitter.com/search?q=Eagle%20Scout",
+   "rank": 26,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 35.9,
+    "_velocity": 50.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8aeda0e27b66"
+  },
+  {
+   "platform": "google_trends",
+   "title": "alex singleton",
+   "url": "https://trends.google.com/trending?geo=US&search=alex%20singleton",
+   "rank": 1,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Five Broncos hit with illness ahead of Christmas Day game against Bills (via ESPN)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
+    "news_title": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+    "news_source": "ESPN",
+    "_group_size": 10,
+    "_reach_pct": 0.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ed2e2cb7a6d4"
+  },
+  {
+   "platform": "memes",
+   "title": "Jupiter Incident 2011",
+   "url": "https://knowyourmeme.com/memes/jupiter-incident-2011",
+   "rank": 9,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/806/jupiterincidentcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 27.3,
+    "_returning": true,
+    "_velocity": 61.1,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 34.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9129d8dac039"
+  },
+  {
+   "platform": "x",
+   "title": "Good Thursday",
+   "url": "https://twitter.com/search?q=Good%20Thursday",
+   "rank": 27,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 33.3,
+    "_velocity": 48.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "085d34d742d2"
+  },
+  {
+   "platform": "linkedin",
+   "title": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7540072224112955393-zNxD",
+   "rank": 2,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks first. He asks people to write down their answers. Say they\u2019re deciding what a product should cost. If the first person says $100, he told me, everyone starts gathering around $100. \u201cI want to know what\u2019s inside people\u2019s heads.\u201d I loved this detail from our Hello Monday conversation.\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 2,
+    "_reach_pct": 0.0,
+    "_returning": true,
+    "_velocity": 94.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "27e7a5741942"
+  },
+  {
+   "platform": "x",
+   "title": "Demar",
+   "url": "https://twitter.com/search?q=Demar",
+   "rank": 28,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 30.8,
+    "_velocity": 46.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "0215b3f22528"
+  },
+  {
+   "platform": "memes",
+   "title": "Big Chungus",
+   "url": "https://knowyourmeme.com/memes/big-chungus",
+   "rank": 10,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/027/843/chungcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 18.2,
+    "_returning": true,
+    "_velocity": 60.5,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 31.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2c15eefc9f1b"
+  },
+  {
+   "platform": "x",
+   "title": "Love Letter",
+   "url": "https://twitter.com/search?q=Love%20Letter",
+   "rank": 29,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 28.2,
+    "_velocity": 44.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "09081cca7266"
+  },
+  {
+   "platform": "x",
+   "title": "Nico Collins",
+   "url": "https://twitter.com/search?q=Nico%20Collins",
+   "rank": 30,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 25.6,
+    "_velocity": 42.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 29.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d36f58bf4c83"
+  },
+  {
+   "platform": "x",
+   "title": "Christ the Lord",
+   "url": "https://twitter.com/search?q=Christ%20the%20Lord",
+   "rank": 31,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 23.1,
+    "_velocity": 40.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "51bfc86de932"
+  },
+  {
+   "platform": "memes",
+   "title": "O Algo Keys",
+   "url": "https://knowyourmeme.com/memes/o-algo-keys",
+   "rank": 11,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/815/oalgokeyscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 9.1,
+    "_returning": true,
+    "_velocity": 57.1,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 27.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d4254c98eefb"
+  },
+  {
+   "platform": "x",
+   "title": "Markwayne",
+   "url": "https://twitter.com/search?q=Markwayne",
+   "rank": 32,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 20.5,
+    "_velocity": 38.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "52c965b1c2f1"
+  },
+  {
+   "platform": "x",
+   "title": "New Mexico Bowl",
+   "url": "https://twitter.com/search?q=New%20Mexico%20Bowl",
+   "rank": 33,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 17.9,
+    "_velocity": 36.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8c2542a3d33c"
+  },
+  {
+   "platform": "x",
+   "title": "Woody Marks",
+   "url": "https://twitter.com/search?q=Woody%20Marks",
+   "rank": 34,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 15.4,
+    "_velocity": 34.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 23.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "5649d9d851dd"
+  },
+  {
+   "platform": "memes",
+   "title": "Sicnorp",
+   "url": "https://knowyourmeme.com/memes/sicnorp",
+   "rank": 12,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/935/Untitled_Design_(47).png",
+    "_group_size": 12,
+    "_reach_pct": 0.0,
+    "_returning": true,
+    "_velocity": 53.6,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 23.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a112ef479522"
+  },
+  {
+   "platform": "x",
+   "title": "Canc\u00fan",
+   "url": "https://twitter.com/search?q=Canc\u00fan",
+   "rank": 35,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 12.8,
+    "_velocity": 32.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 22.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "4558a98afe01"
+  },
+  {
+   "platform": "x",
+   "title": "David a Savior",
+   "url": "https://twitter.com/search?q=David%20a%20Savior",
+   "rank": 36,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 10.3,
+    "_velocity": 30.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a89beb787567"
+  },
+  {
+   "platform": "x",
+   "title": "Michaela",
+   "url": "https://twitter.com/search?q=Michaela",
+   "rank": 37,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 7.7,
+    "_velocity": 28.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 19.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "afa1ff4b8185"
+  },
+  {
+   "platform": "x",
+   "title": "LaGuardia",
+   "url": "https://twitter.com/search?q=LaGuardia",
+   "rank": 38,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 5.1,
+    "_velocity": 26.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 18.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1d663f7b3814"
+  },
+  {
+   "platform": "x",
+   "title": "Cookout",
+   "url": "https://twitter.com/search?q=Cookout",
+   "rank": 39,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 2.6,
+    "_velocity": 24.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 16.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "9b06eec79005"
+  },
+  {
+   "platform": "x",
+   "title": "LEE KNOW TRACKLIST FOR KNOW",
+   "url": "https://twitter.com/search?q=LEE%20KNOW%20TRACKLIST%20FOR%20KNOW",
+   "rank": 40,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 0.0,
+    "_velocity": 22.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 15.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1d65ea2f8ab2"
+  }
+ ],
+ "qualified_uids": [
+  "6262fb8b019a",
+  "157df1891c1f",
+  "bb2617034486",
+  "e32b5613c0c2",
+  "e8be7a842013",
+  "6b25f135a703",
+  "48873e375864",
+  "9013567ab07b",
+  "843b87cf0bac",
+  "fd7db82ac589",
+  "a16cbe8644d8",
+  "4ea4001b5c44",
+  "f44ae640e317",
+  "2fdfc1211904",
+  "703d137cd50f"
+ ],
+ "clusters": [
+  {
+   "uids": [
+    "6262fb8b019a",
+    "703d137cd50f"
+   ],
+   "platforms": [
+    "memes",
+    "x"
+   ],
+   "size": 2,
+   "label": "Christmas",
+   "shared_terms": [
+    "christmas"
+   ],
+   "common_tokens": [
+    "christmas"
+   ],
+   "max_virality": 70.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "4074d7b72f1c",
+    "fd7db82ac589"
+   ],
+   "platforms": [
+    "google_trends",
+    "x"
+   ],
+   "size": 2,
+   "label": "27 year old quarterback retiring",
+   "shared_terms": [
+    "year"
+   ],
+   "common_tokens": [
+    "year"
+   ],
+   "max_virality": 57.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a16cbe8644d8"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "I've spent much of my career making a living with words",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 69.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4ea4001b5c44"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Ai Saberspark Raised Fist",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 69.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "157df1891c1f"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#ProBowlVote",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 68.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "bb2617034486"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Christian Watson",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 67.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "843b87cf0bac"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "emma heming willis",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 67.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e32b5613c0c2"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Santa",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f44ae640e317"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "e8be7a842013"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Happy Holidays",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 64.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "6b25f135a703"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Feliz Navidad",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 63.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "48873e375864"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Merry Xmas",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2fdfc1211904"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Bumps Into You Directly Injecting X Into Your Y",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "9013567ab07b"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Arvell Reese",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 60.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e063c0541525"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#iskadiyebiri",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b1a95e7e737f"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Wyoming",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "aab9cca7dd4f"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "what football games are on today",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "82c1bfa30286"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Feliz Nochebuena",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "99a69671b138"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "San Juan de Arag\u00f3n",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9b6c54bbe3a8"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#BudHolidayDelivery",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "fcb85d0a7a7d"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Hi I Was Just Born",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.3,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "49f9169ee53c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#stayselcaday",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 51.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "205ac5d8ee2b"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "john wick star netflix thriller",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 51.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8c153707f72a"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#MerryPicksmas",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 50.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "689682b85dbe"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "be\u015fikta\u015f vs eski\u015fehirspor",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 50.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "672a03008e64"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "davidson shooting",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b3cfc50fbf77"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Memes",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "195a7d56cffe"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Wishing",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "bdafe8c6c315"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Tulane",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 47.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2f722349a8dc"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "MS-DOS",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 44.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "6051052441c7"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "UNLV",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "48fdfeda5e20"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Cybersmith Human Pet Guy",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "b0b8b6b37409"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Monterrey",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 42.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5bb8140b3805"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Bethlehem",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 40.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4b47e3c6af22"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "New Cartoon Crush Unlocked",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.5,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "64c7b6de46a1"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Happy 2027",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "68e51bfc390b"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "vijayakanth viyaskanth",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 38.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ac8c3cf44878"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Tank Bigsby",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "4bd20299798c"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "mizuki hiruta",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "14901f6fb12b"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "lindsay arnold",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2ad1afa389f6"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Donte",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8aeda0e27b66"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Eagle Scout",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ed2e2cb7a6d4"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "alex singleton",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9129d8dac039"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Jupiter Incident 2011",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 34.8,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "085d34d742d2"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Good Thursday",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 33.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "27e7a5741942"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 33.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "0215b3f22528"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Demar",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2c15eefc9f1b"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Big Chungus",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 31.5,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "09081cca7266"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Love Letter",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 30.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d36f58bf4c83"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Nico Collins",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 29.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "51bfc86de932"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Christ the Lord",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d4254c98eefb"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "O Algo Keys",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 27.5,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "52c965b1c2f1"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Markwayne",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8c2542a3d33c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "New Mexico Bowl",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5649d9d851dd"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Woody Marks",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 23.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a112ef479522"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Sicnorp",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 23.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "4558a98afe01"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Canc\u00fan",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 22.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a89beb787567"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "David a Savior",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "afa1ff4b8185"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Michaela",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 19.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1d663f7b3814"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "LaGuardia",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 18.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "9b06eec79005"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Cookout",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 16.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1d65ea2f8ab2"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "LEE KNOW TRACKLIST FOR KNOW",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 15.5,
+   "any_meme": false
+  }
+ ]
+}
