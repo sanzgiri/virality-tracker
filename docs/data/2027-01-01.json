@@ -1,0 +1,2610 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T19:18:15.094696+00:00",
+ "coverage": [
+  {
+   "platform": "youtube",
+   "status": "FAILED (mirror unreachable; direct trending page renders no chart to logged-out visitors)"
+  },
+  {
+   "platform": "tiktok",
+   "status": "FAILED (no video entries parsed \u2014 radar layout changed?)"
+  },
+  {
+   "platform": "x",
+   "status": "OK \u2014 40 US trends (latest hourly card, via trends24 mirror of X)"
+  },
+  {
+   "platform": "reddit",
+   "status": "FAILED \u2014 arctic: r/memes FAILED (HTTPError: HTTP Error 500: Internal Server Error); r/funny FAILED (HTTPError: HTTP Error 500: Internal Server Error) | rss: r/popular FAILED (HTTPError: HTTP Error 429: Too Many Requests); r/memes FAILED (HTTPError: HTTP Error 404: Not Found); r/funny FAILED (HTTPError: HTTP Error 429: Too Many Requests)"
+  },
+  {
+   "platform": "google_trends",
+   "status": "OK \u2014 10 trending US searches (RSS)"
+  },
+  {
+   "platform": "linkedin",
+   "status": "LIMITED \u2014 5 LinkedIn News editor-pick posts (no public trending feed or metrics exist)"
+  },
+  {
+   "platform": "facebook",
+   "status": "BLOCKED \u2014 facebook: login/app shell, no public items served; instagram: login/app shell, no public items served. No public anonymous trending surface exists post-CrowdTangle."
+  },
+  {
+   "platform": "instagram",
+   "status": "Same Meta surface as Facebook \u2014 see above."
+  },
+  {
+   "platform": "memes",
+   "status": "OK \u2014 12 meme entries from Know Your Meme front page"
+  }
+ ],
+ "items": [
+  {
+   "platform": "x",
+   "title": "Iowa",
+   "url": "https://twitter.com/search?q=Iowa",
+   "rank": 1,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 100.0,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 75.0,
+   "tier": "Viral",
+   "why": [],
+   "uid": "1c064d8b7e7b"
+  },
+  {
+   "platform": "google_trends",
+   "title": "rose bowl postponed",
+   "url": "https://trends.google.com/trending?geo=US&search=rose%20bowl%20postponed",
+   "rank": 6,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Sources: Persistent storm plaguing region forces Rose Bowl to move to Saturday (via ESPN)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200000,
+    "news_url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+    "news_title": "Sources: Persistent storm plaguing region forces Rose Bowl to move to Saturday",
+    "news_source": "ESPN",
+    "_group_size": 10,
+    "_reach_pct": 100.0,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 70.0,
+   "tier": "Viral",
+   "why": [],
+   "uid": "96b8a26c40e3"
+  },
+  {
+   "platform": "linkedin",
+   "title": "Just saw The Debut over the holidays, and I was struck by how delightful, funny, awkward and true-to-life this",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7543716084638515200-kviD",
+   "rank": 1,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "Just saw The Debut over the holidays, and I was struck by how delightful, funny, awkward and true-to-life this films was. (I was also struck by the 1990s kitchen in the main character's home, down to the tiny square television on the counter. We had that!) But mostly, I was struck by what a wonderful writer Jesse Eisenberg is. I'm so grateful that he is still early in his career, and excited\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 5,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 96.4,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "5c62b7f2662f"
+  },
+  {
+   "platform": "memes",
+   "title": "I Will Read The Book Now Melania Trump Reading Santa Mouse",
+   "url": "https://knowyourmeme.com/memes/i-will-read-the-book-now-melania-trump-reading-santa-mouse",
+   "rank": 1,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/058/006/I_will_read_the_book_now_santa_mouse_melania_trump_banner.jpg",
+    "_group_size": 12,
+    "_reach_pct": 100.0,
+    "_returning": true,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 69.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "a0230031cad9"
+  },
+  {
+   "platform": "x",
+   "title": "Happy New Year",
+   "url": "https://twitter.com/search?q=Happy%20New%20Year",
+   "rank": 2,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 97.4,
+    "_returning": true,
+    "_velocity": 94.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 67.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "0854c3591807"
+  },
+  {
+   "platform": "x",
+   "title": "CJ Carr",
+   "url": "https://twitter.com/search?q=CJ%20Carr",
+   "rank": 3,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 94.9,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 67.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "b1ad16c09ee4"
+  },
+  {
+   "platform": "x",
+   "title": "#CottonBowl",
+   "url": "https://twitter.com/search?q=#CottonBowl",
+   "rank": 4,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 92.3,
+    "_velocity": 94.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.8,
+   "tier": "Rising",
+   "why": [],
+   "uid": "deebb7dda674"
+  },
+  {
+   "platform": "memes",
+   "title": "Super Mario Bros Ace Vulnerability Mikola Exploit",
+   "url": "https://knowyourmeme.com/memes/super-mario-bros-ace-vulnerability-mikola-exploit",
+   "rank": 2,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/058/037/thebugcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 90.9,
+    "_velocity": 95.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 65.6,
+   "tier": "Rising",
+   "why": [],
+   "uid": "547601420b24"
+  },
+  {
+   "platform": "x",
+   "title": "#GoIrish",
+   "url": "https://twitter.com/search?q=#GoIrish",
+   "rank": 5,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 89.7,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 64.4,
+   "tier": "Rising",
+   "why": [],
+   "uid": "29c0a4ffe0d6"
+  },
+  {
+   "platform": "x",
+   "title": "Rose Bowl",
+   "url": "https://twitter.com/search?q=Rose%20Bowl",
+   "rank": 9,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 79.5,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 63.8,
+   "tier": "Rising",
+   "why": [],
+   "uid": "cec7a98dcbf6"
+  },
+  {
+   "platform": "x",
+   "title": "Kirk Ferentz",
+   "url": "https://twitter.com/search?q=Kirk%20Ferentz",
+   "rank": 6,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 87.2,
+    "_velocity": 90.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 63.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "8f4b6fc34c32"
+  },
+  {
+   "platform": "x",
+   "title": "Happy 2027",
+   "url": "https://twitter.com/search?q=Happy%202027",
+   "rank": 7,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 84.6,
+    "_returning": true,
+    "_velocity": 87.4,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.5,
+   "tier": "Rising",
+   "why": [],
+   "uid": "64c7b6de46a1"
+  },
+  {
+   "platform": "memes",
+   "title": "Erosion Bird Opium Bird",
+   "url": "https://knowyourmeme.com/memes/erosion-bird-opium-bird",
+   "rank": 3,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/046/685/1.jpg",
+    "_group_size": 12,
+    "_reach_pct": 81.8,
+    "_returning": true,
+    "_velocity": 89.6,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 61.0,
+   "tier": "Rising",
+   "why": [],
+   "uid": "606bfe5d69ff"
+  },
+  {
+   "platform": "x",
+   "title": "Hank Brown",
+   "url": "https://twitter.com/search?q=Hank%20Brown",
+   "rank": 8,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 82.1,
+    "_velocity": 86.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 60.2,
+   "tier": "Rising",
+   "why": [],
+   "uid": "eb3595b700ce"
+  },
+  {
+   "platform": "google_trends",
+   "title": "iowa women's basketball",
+   "url": "https://trends.google.com/trending?geo=US&search=iowa%20women's%20basketball",
+   "rank": 1,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "How to watch Iowa women's basketball vs Michigan State on Friday (via Hawk Central)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://www.hawkcentral.com/story/sports/college/iowa/basketball-women/2027/01/01/iowa-womens-basketball-michigan-state-tv-channel-how-to-watch/93406110007/",
+    "news_title": "How to watch Iowa women's basketball vs Michigan State on Friday",
+    "news_source": "Hawk Central",
+    "_group_size": 10,
+    "_reach_pct": 55.6,
+    "_velocity": 100.0,
+    "_engagement_pct": 50.0,
+    "_spread": 25.0,
+    "_platforms_in_cluster": 2
+   },
+   "virality": 59.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "81000f33a13e"
+  },
+  {
+   "platform": "linkedin",
+   "title": "The hardest moment in a long career may come after you\u2019ve finally gotten really good at your job",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7543705139552006144-bXe2",
+   "rank": 2,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "The hardest moment in a long career may come after you\u2019ve finally gotten really good at your job. You know how to walk into a room and deliver. Other people know what to expect from you. You\u2019ve accumulated enough experience that some parts of the work have become almost automatic. Then you decide you want to do something new, and suddenly you\u2019re a beginner again. This is what I wanted to\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 5,
+    "_reach_pct": 75.0,
+    "_returning": true,
+    "_velocity": 90.5,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 58.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "88025dea3dc7"
+  },
+  {
+   "platform": "x",
+   "title": "#PValley",
+   "url": "https://twitter.com/search?q=#PValley",
+   "rank": 10,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 76.9,
+    "_velocity": 82.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1b7fef210ae3"
+  },
+  {
+   "platform": "google_trends",
+   "title": "jensen huang nvidia stock donation",
+   "url": "https://trends.google.com/trending?geo=US&search=jensen%20huang%20nvidia%20stock%20donation",
+   "rank": 10,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went (via Fortune)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 2000,
+    "news_url": "https://fortune.com/2027/01/01/jensen-huang-nvidia-stock-donation-126-million-donor-advised-fund/",
+    "news_title": "Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went",
+    "news_source": "Fortune",
+    "_group_size": 10,
+    "_reach_pct": 88.9,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 57.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "28b49329246b"
+  },
+  {
+   "platform": "memes",
+   "title": "Viral Videos",
+   "url": "https://knowyourmeme.com/memes/viral-videos",
+   "rank": 4,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/008/966/viral.jpg",
+    "_group_size": 12,
+    "_reach_pct": 72.7,
+    "_velocity": 85.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "bcc3b8668319"
+  },
+  {
+   "platform": "x",
+   "title": "Joe Tessitore",
+   "url": "https://twitter.com/search?q=Joe%20Tessitore",
+   "rank": 11,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 74.4,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 56.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "627d2a463c1f"
+  },
+  {
+   "platform": "x",
+   "title": "Jaden Greathouse",
+   "url": "https://twitter.com/search?q=Jaden%20Greathouse",
+   "rank": 12,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 71.8,
+    "_velocity": 78.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "800440c12fce"
+  },
+  {
+   "platform": "google_trends",
+   "title": "generational tobacco ban",
+   "url": "https://trends.google.com/trending?geo=US&search=generational%20tobacco%20ban",
+   "rank": 9,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "What to Know About the UK\u2019s New Smoking Ban, And Who It Affects (via The New York Times)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 2000,
+    "news_url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+    "news_title": "What to Know About the UK\u2019s New Smoking Ban, And Who It Affects",
+    "news_source": "The New York Times",
+    "_group_size": 10,
+    "_reach_pct": 77.8,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 54.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e117992b71d4"
+  },
+  {
+   "platform": "x",
+   "title": "Georgia",
+   "url": "https://twitter.com/search?q=Georgia",
+   "rank": 13,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 69.2,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 53.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e15a9a401041"
+  },
+  {
+   "platform": "google_trends",
+   "title": "mcu r-rated film avengers doomsday",
+   "url": "https://trends.google.com/trending?geo=US&search=mcu%20r-rated%20film%20avengers%20doomsday",
+   "rank": 7,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "The MCU\u2019s First and Only R-Rated Movie Is a Streaming Hit as \u2018Avengers: Doomsday\u2019 Dominates Theaters (via Collider)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 1000,
+    "news_url": "https://collider.com/deadpool-and-wolverine-streaming-success-disney-plus-december-2026/",
+    "news_title": "The MCU\u2019s First and Only R-Rated Movie Is a Streaming Hit as \u2018Avengers: Doomsday\u2019 Dominates Theaters",
+    "news_source": "Collider",
+    "_group_size": 10,
+    "_reach_pct": 66.7,
+    "_velocity": 76.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "989fd5c8369b"
+  },
+  {
+   "platform": "memes",
+   "title": "John Pork John Pork Is Calling",
+   "url": "https://knowyourmeme.com/memes/people/john-pork-john-pork-is-calling",
+   "rank": 5,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/044/265/jpcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 63.6,
+    "_velocity": 80.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 52.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "44c73933d444"
+  },
+  {
+   "platform": "x",
+   "title": "Marcus Freeman",
+   "url": "https://twitter.com/search?q=Marcus%20Freeman",
+   "rank": 14,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 66.7,
+    "_velocity": 74.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 51.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ec7231579e03"
+  },
+  {
+   "platform": "x",
+   "title": "Playoff Greathouse",
+   "url": "https://twitter.com/search?q=Playoff%20Greathouse",
+   "rank": 15,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 64.1,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 50.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ee1b020963b9"
+  },
+  {
+   "platform": "memes",
+   "title": "Memes",
+   "url": "https://knowyourmeme.com/memes/memes",
+   "rank": 6,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/002/058/meme.jpg",
+    "_group_size": 12,
+    "_reach_pct": 54.5,
+    "_returning": true,
+    "_velocity": 79.9,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b3cfc50fbf77"
+  },
+  {
+   "platform": "x",
+   "title": "Touchdown Irish",
+   "url": "https://twitter.com/search?q=Touchdown%20Irish",
+   "rank": 16,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 61.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 49.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a648f397ef97"
+  },
+  {
+   "platform": "linkedin",
+   "title": "Jesse Eisenberg has been acting since he was a teenager",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7543306051157164032-IUmq",
+   "rank": 3,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "Jesse Eisenberg has been acting since he was a teenager. It\u2019s the work that made him famous, gave him a career\u2026 But I was much more interested in the work he kept doing long before anyone was asking for it. He wrote jokes as a teenager, then screenplays, then plays, then all kinds of strange things that had no obvious market at all. At one point he was spending whole weeks writing weird songs\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 5,
+    "_reach_pct": 50.0,
+    "_returning": true,
+    "_velocity": 85.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 48.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7b257355a771"
+  },
+  {
+   "platform": "x",
+   "title": "Starting 2027",
+   "url": "https://twitter.com/search?q=Starting%202027",
+   "rank": 17,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 59.0,
+    "_velocity": 68.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 47.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "000fc9d075f1"
+  },
+  {
+   "platform": "x",
+   "title": "Manhattan's East Village",
+   "url": "https://twitter.com/search?q=Manhattan's%20East%20Village",
+   "rank": 18,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 56.4,
+    "_velocity": 66.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 46.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "3d3b64acf290"
+  },
+  {
+   "platform": "x",
+   "title": "Jordan Faison",
+   "url": "https://twitter.com/search?q=Jordan%20Faison",
+   "rank": 19,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 53.8,
+    "_velocity": 64.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 44.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "052d79ff455c"
+  },
+  {
+   "platform": "google_trends",
+   "title": "brendan dassey",
+   "url": "https://trends.google.com/trending?geo=US&search=brendan%20dassey",
+   "rank": 3,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor (via Yahoo)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://www.yahoo.com/news/us/articles/making-murderer-subject-gets-life-185737488.html",
+    "news_title": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+    "news_source": "Yahoo",
+    "_group_size": 10,
+    "_reach_pct": 33.3,
+    "_velocity": 92.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 44.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8d692ea49803"
+  },
+  {
+   "platform": "google_trends",
+   "title": "spencer porath",
+   "url": "https://trends.google.com/trending?geo=US&search=spencer%20porath",
+   "rank": 8,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Notre Dame Kicker Spencer Porath Wears Oddly Short Pants (via Heavy.com)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 500,
+    "news_url": "https://heavy.com/sports/college-football/notre-dame-fighting-irish/notre-dame-kicker-spencer-porath-wears-oddly-short-pants/",
+    "news_title": "Notre Dame Kicker Spencer Porath Wears Oddly Short Pants",
+    "news_source": "Heavy.com",
+    "_group_size": 10,
+    "_reach_pct": 44.4,
+    "_velocity": 72.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "175ef61558b9"
+  },
+  {
+   "platform": "x",
+   "title": "Cam Buffington",
+   "url": "https://twitter.com/search?q=Cam%20Buffington",
+   "rank": 20,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 51.3,
+    "_velocity": 62.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a0d140f2b61c"
+  },
+  {
+   "platform": "memes",
+   "title": "Navy Seal Copypasta",
+   "url": "https://knowyourmeme.com/memes/navy-seal-copypasta",
+   "rank": 7,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/010/587/Navy_Seal.jpg",
+    "_group_size": 12,
+    "_reach_pct": 45.5,
+    "_velocity": 70.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 43.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "282d86f2c586"
+  },
+  {
+   "platform": "x",
+   "title": "Tim Lester",
+   "url": "https://twitter.com/search?q=Tim%20Lester",
+   "rank": 21,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 48.7,
+    "_velocity": 60.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 42.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "6b296fbfbade"
+  },
+  {
+   "platform": "x",
+   "title": "FAKE PUNT",
+   "url": "https://twitter.com/search?q=FAKE%20PUNT",
+   "rank": 22,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 46.2,
+    "_velocity": 58.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 40.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "8fcd6325cd24"
+  },
+  {
+   "platform": "x",
+   "title": "Jesse Palmer",
+   "url": "https://twitter.com/search?q=Jesse%20Palmer",
+   "rank": 23,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 43.6,
+    "_velocity": 56.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 39.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7d37f2d14866"
+  },
+  {
+   "platform": "google_trends",
+   "title": "ndsu football",
+   "url": "https://trends.google.com/trending?geo=US&search=ndsu%20football",
+   "rank": 5,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Bison focused on who's at Snoop Bowl, not who's not (via InForum)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://www.inforum.com/sports/bison-media-zone/mens-sports/bison-focused-on-whos-at-snoop-bowl-not-whos-not",
+    "news_title": "Bison focused on who's at Snoop Bowl, not who's not",
+    "news_source": "InForum",
+    "_group_size": 10,
+    "_reach_pct": 22.2,
+    "_velocity": 84.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 38.8,
+   "tier": "Watch",
+   "why": [],
+   "uid": "845046eb9efd"
+  },
+  {
+   "platform": "linkedin",
+   "title": "I've spent much of my career making a living with words",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7541212241795223553-TV4o",
+   "rank": 4,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "I've spent much of my career making a living with words. Lately, I've found myself wondering whether the thing I've spent decades getting better at still matters. I mean think about it...AI can write an email. It can draft an essay. It can mimic my voice well enough that sometimes I have trouble recognizing where its writing ends and mine begins. I've gone through several phases with AI. First, I\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 5,
+    "_reach_pct": 25.0,
+    "_returning": true,
+    "_velocity": 79.5,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 38.6,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a16cbe8644d8"
+  },
+  {
+   "platform": "memes",
+   "title": "Didi Camel",
+   "url": "https://knowyourmeme.com/memes/didi-camel",
+   "rank": 8,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/714/didicamelcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 36.4,
+    "_returning": true,
+    "_velocity": 62.8,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 38.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "38372b8476fa"
+  },
+  {
+   "platform": "x",
+   "title": "Nolan James",
+   "url": "https://twitter.com/search?q=Nolan%20James",
+   "rank": 24,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 41.0,
+    "_velocity": 54.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 37.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "06dd8ee23d64"
+  },
+  {
+   "platform": "x",
+   "title": "Boubacar Traore",
+   "url": "https://twitter.com/search?q=Boubacar%20Traore",
+   "rank": 25,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 38.5,
+    "_velocity": 52.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "1bf1dda65580"
+  },
+  {
+   "platform": "memes",
+   "title": "Big Chungus",
+   "url": "https://knowyourmeme.com/memes/big-chungus",
+   "rank": 9,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/027/843/chungcover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 27.3,
+    "_returning": true,
+    "_velocity": 66.6,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 36.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2c15eefc9f1b"
+  },
+  {
+   "platform": "google_trends",
+   "title": "leeds vs everton",
+   "url": "https://trends.google.com/trending?geo=US&search=leeds%20vs%20everton",
+   "rank": 4,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Leeds United v Everton: Premier League \u2013 live (via The Guardian)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+    "news_title": "Leeds United v Everton: Premier League \u2013 live",
+    "news_source": "The Guardian",
+    "_group_size": 10,
+    "_reach_pct": 11.1,
+    "_velocity": 88.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7de237cce2d7"
+  },
+  {
+   "platform": "x",
+   "title": "Adon Shuler",
+   "url": "https://twitter.com/search?q=Adon%20Shuler",
+   "rank": 26,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 35.9,
+    "_velocity": 50.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 35.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "61da1e78f60e"
+  },
+  {
+   "platform": "google_trends",
+   "title": "jeff bezos ai workweek predictions",
+   "url": "https://trends.google.com/trending?geo=US&search=jeff%20bezos%20ai%20workweek%20predictions",
+   "rank": 2,
+   "list_size": 25,
+   "author": "",
+   "summary_src": "Jeff Bezos says a 3-day workweek and more single-income households are on the way thanks to AI (via Fortune)",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "search_volume": 200,
+    "news_url": "https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/",
+    "news_title": "Jeff Bezos says a 3-day workweek and more single-income households are on the way thanks to AI",
+    "news_source": "Fortune",
+    "_group_size": 10,
+    "_reach_pct": 0.0,
+    "_velocity": 96.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 34.0,
+   "tier": "Watch",
+   "why": [],
+   "uid": "c8907c1adde3"
+  },
+  {
+   "platform": "x",
+   "title": "Wake Forest",
+   "url": "https://twitter.com/search?q=Wake%20Forest",
+   "rank": 27,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 33.3,
+    "_velocity": 48.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 33.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "997006bcc7ec"
+  },
+  {
+   "platform": "x",
+   "title": "Grok 5",
+   "url": "https://twitter.com/search?q=Grok%205",
+   "rank": 28,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 30.8,
+    "_velocity": 46.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 32.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "d19f8e836d89"
+  },
+  {
+   "platform": "x",
+   "title": "Go Dawgs",
+   "url": "https://twitter.com/search?q=Go%20Dawgs",
+   "rank": 29,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 28.2,
+    "_velocity": 44.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "93696f27e5e8"
+  },
+  {
+   "platform": "memes",
+   "title": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "url": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+   "rank": 10,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/792/husscover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 18.2,
+    "_returning": true,
+    "_velocity": 56.3,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 30.4,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f44ae640e317"
+  },
+  {
+   "platform": "x",
+   "title": "Chris Ash",
+   "url": "https://twitter.com/search?q=Chris%20Ash",
+   "rank": 30,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 25.6,
+    "_velocity": 42.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 29.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "aa2c07afa48d"
+  },
+  {
+   "platform": "linkedin",
+   "title": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks",
+   "url": "https://www.linkedin.com/posts/linkedin-news_activity-7540072224112955393-zNxD",
+   "rank": 5,
+   "list_size": 10,
+   "author": "LinkedIn News",
+   "summary_src": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks first. He asks people to write down their answers. Say they\u2019re deciding what a product should cost. If the first person says $100, he told me, everyone starts gathering around $100. \u201cI want to know what\u2019s inside people\u2019s heads.\u201d I loved this detail from our Hello Monday conversation.\u2026",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "_group_size": 5,
+    "_reach_pct": 0.0,
+    "_returning": true,
+    "_velocity": 74.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "27e7a5741942"
+  },
+  {
+   "platform": "x",
+   "title": "East 10th Street",
+   "url": "https://twitter.com/search?q=East%2010th%20Street",
+   "rank": 31,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 23.1,
+    "_velocity": 40.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 28.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "e4e0cd155db5"
+  },
+  {
+   "platform": "x",
+   "title": "El Rollo",
+   "url": "https://twitter.com/search?q=El%20Rollo",
+   "rank": 32,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 20.5,
+    "_velocity": 38.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 26.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "7143534a273e"
+  },
+  {
+   "platform": "memes",
+   "title": "Luke Skywalker Yeah",
+   "url": "https://knowyourmeme.com/memes/luke-skywalker-yeah",
+   "rank": 11,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/056/968/YEAHCOVER.jpg",
+    "_group_size": 12,
+    "_reach_pct": 9.1,
+    "_velocity": 50.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "23e098b498f1"
+  },
+  {
+   "platform": "x",
+   "title": "Cooper Flanagan",
+   "url": "https://twitter.com/search?q=Cooper%20Flanagan",
+   "rank": 33,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 17.9,
+    "_velocity": 36.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 25.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "a0e51d526d69"
+  },
+  {
+   "platform": "x",
+   "title": "Welcome to 2027",
+   "url": "https://twitter.com/search?q=Welcome%20to%202027",
+   "rank": 34,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 15.4,
+    "_velocity": 34.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 23.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "eeeb150b29e6"
+  },
+  {
+   "platform": "x",
+   "title": "FDNY",
+   "url": "https://twitter.com/search?q=FDNY",
+   "rank": 35,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 12.8,
+    "_velocity": 32.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 22.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "b46429352051"
+  },
+  {
+   "platform": "memes",
+   "title": "Gucci Morty",
+   "url": "https://knowyourmeme.com/memes/gucci-morty",
+   "rank": 12,
+   "list_size": 20,
+   "author": "Know Your Meme",
+   "summary_src": "Meme entry surfacing on Know Your Meme's front page today.",
+   "published_hint": "",
+   "is_meme": true,
+   "metrics": {
+    "image": "https://i.kym-cdn.com/entries/icons/original/000/057/336/guccimortycover.jpg",
+    "_group_size": 12,
+    "_reach_pct": 0.0,
+    "_velocity": 45.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.2,
+   "tier": "Watch",
+   "why": [],
+   "uid": "2fdaabf540be"
+  },
+  {
+   "platform": "x",
+   "title": "KTX Lounge",
+   "url": "https://twitter.com/search?q=KTX%20Lounge",
+   "rank": 36,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 10.3,
+    "_velocity": 30.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 21.1,
+   "tier": "Watch",
+   "why": [],
+   "uid": "ea28852d5418"
+  },
+  {
+   "platform": "x",
+   "title": "#LetterboxdFriday",
+   "url": "https://twitter.com/search?q=#LetterboxdFriday",
+   "rank": 37,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 7.7,
+    "_velocity": 28.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 19.7,
+   "tier": "Watch",
+   "why": [],
+   "uid": "264f074f5d68"
+  },
+  {
+   "platform": "x",
+   "title": "Micah Gilbert",
+   "url": "https://twitter.com/search?q=Micah%20Gilbert",
+   "rank": 38,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 5.1,
+    "_velocity": 26.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 18.3,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f8ad52723239"
+  },
+  {
+   "platform": "x",
+   "title": "Jonaz Walton",
+   "url": "https://twitter.com/search?q=Jonaz%20Walton",
+   "rank": 39,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 2.6,
+    "_velocity": 24.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 16.9,
+   "tier": "Watch",
+   "why": [],
+   "uid": "70ee587fce9c"
+  },
+  {
+   "platform": "x",
+   "title": "#LastFourWatched",
+   "url": "https://twitter.com/search?q=#LastFourWatched",
+   "rank": 40,
+   "list_size": 50,
+   "author": "",
+   "summary_src": "Trending topic on X in the United States right now.",
+   "published_hint": "",
+   "is_meme": false,
+   "metrics": {
+    "tweet_volume": 0,
+    "_group_size": 40,
+    "_reach_pct": 0.0,
+    "_velocity": 22.0,
+    "_engagement_pct": 50.0,
+    "_spread": 0.0,
+    "_platforms_in_cluster": 1
+   },
+   "virality": 15.5,
+   "tier": "Watch",
+   "why": [],
+   "uid": "f4b1e26a5f99"
+  }
+ ],
+ "qualified_uids": [
+  "1c064d8b7e7b",
+  "0854c3591807",
+  "b1ad16c09ee4",
+  "deebb7dda674",
+  "29c0a4ffe0d6",
+  "8f4b6fc34c32",
+  "64c7b6de46a1",
+  "eb3595b700ce",
+  "cec7a98dcbf6",
+  "96b8a26c40e3",
+  "5c62b7f2662f",
+  "a0230031cad9",
+  "547601420b24",
+  "606bfe5d69ff"
+ ],
+ "clusters": [
+  {
+   "uids": [
+    "1c064d8b7e7b",
+    "81000f33a13e"
+   ],
+   "platforms": [
+    "google_trends",
+    "x"
+   ],
+   "size": 2,
+   "label": "Iowa",
+   "shared_terms": [
+    "iowa"
+   ],
+   "common_tokens": [
+    "iowa"
+   ],
+   "max_virality": 70.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "cec7a98dcbf6",
+    "96b8a26c40e3"
+   ],
+   "platforms": [
+    "google_trends",
+    "x"
+   ],
+   "size": 2,
+   "label": "rose bowl postponed",
+   "shared_terms": [
+    "bowl",
+    "rose"
+   ],
+   "common_tokens": [
+    "bowl",
+    "rose"
+   ],
+   "max_virality": 65.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "5c62b7f2662f"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "Just saw The Debut over the holidays, and I was struck by how delightful, funny, awkward and true-to-life this",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 69.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a0230031cad9"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "I Will Read The Book Now Melania Trump Reading Santa Mouse",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 69.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "0854c3591807"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Happy New Year",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 67.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b1ad16c09ee4"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "CJ Carr",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 67.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "deebb7dda674"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#CottonBowl",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "547601420b24"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Super Mario Bros Ace Vulnerability Mikola Exploit",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 65.6,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "29c0a4ffe0d6"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#GoIrish",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 64.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8f4b6fc34c32"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Kirk Ferentz",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 63.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "64c7b6de46a1",
+    "000fc9d075f1",
+    "eeeb150b29e6"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 3,
+   "label": "Happy 2027",
+   "shared_terms": [
+    "2027"
+   ],
+   "common_tokens": [
+    "2027"
+   ],
+   "max_virality": 61.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "606bfe5d69ff"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Erosion Bird Opium Bird",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 61.0,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "eb3595b700ce"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Hank Brown",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 60.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "88025dea3dc7"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "The hardest moment in a long career may come after you\u2019ve finally gotten really good at your job",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 58.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1b7fef210ae3"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#PValley",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "28b49329246b"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "jensen huang nvidia stock donation",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 57.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "bcc3b8668319"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Viral Videos",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "627d2a463c1f"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Joe Tessitore",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 56.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "800440c12fce"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jaden Greathouse",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e117992b71d4"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "generational tobacco ban",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 54.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e15a9a401041"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Georgia",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 53.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "989fd5c8369b"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "mcu r-rated film avengers doomsday",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "44c73933d444"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "John Pork John Pork Is Calling",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 52.3,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "ec7231579e03"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Marcus Freeman",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 51.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "ee1b020963b9"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Playoff Greathouse",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 50.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b3cfc50fbf77"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Memes",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.1,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "a648f397ef97"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Touchdown Irish",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 49.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7b257355a771"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "Jesse Eisenberg has been acting since he was a teenager",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 48.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "3d3b64acf290"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Manhattan's East Village",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 46.2,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "052d79ff455c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jordan Faison",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 44.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8d692ea49803"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "brendan dassey",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 44.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "175ef61558b9"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "spencer porath",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a0d140f2b61c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Cam Buffington",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "282d86f2c586"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Navy Seal Copypasta",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 43.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "6b296fbfbade"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Tim Lester",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 42.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "8fcd6325cd24"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "FAKE PUNT",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 40.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7d37f2d14866"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jesse Palmer",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 39.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "845046eb9efd"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "ndsu football",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 38.8,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "a16cbe8644d8"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "I've spent much of my career making a living with words",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 38.6,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "38372b8476fa"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Didi Camel",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 38.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "06dd8ee23d64"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Nolan James",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 37.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "1bf1dda65580"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Boubacar Traore",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2c15eefc9f1b"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Big Chungus",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 36.2,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "7de237cce2d7"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "leeds vs everton",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "61da1e78f60e"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Adon Shuler",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 35.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "c8907c1adde3"
+   ],
+   "platforms": [
+    "google_trends"
+   ],
+   "size": 1,
+   "label": "jeff bezos ai workweek predictions",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 34.0,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "997006bcc7ec"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Wake Forest",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 33.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "d19f8e836d89"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Grok 5",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 32.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "93696f27e5e8"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Go Dawgs",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 30.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f44ae640e317"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Huss Huss Huss In This Town Everybody Goes Out Partying Except Me",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 30.4,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "aa2c07afa48d"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Chris Ash",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 29.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "27e7a5741942"
+   ],
+   "platforms": [
+    "linkedin"
+   ],
+   "size": 1,
+   "label": "Millard 'Mickey' Drexler has a rule when he asks his team what they think: He doesn\u2019t tell them what he thinks",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "e4e0cd155db5"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "East 10th Street",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 28.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "7143534a273e"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "El Rollo",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 26.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "23e098b498f1"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Luke Skywalker Yeah",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.7,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "a0e51d526d69"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Cooper Flanagan",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 25.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "b46429352051"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "FDNY",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 22.5,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "2fdaabf540be"
+   ],
+   "platforms": [
+    "memes"
+   ],
+   "size": 1,
+   "label": "Gucci Morty",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.2,
+   "any_meme": true
+  },
+  {
+   "uids": [
+    "ea28852d5418"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "KTX Lounge",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 21.1,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "264f074f5d68"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#LetterboxdFriday",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 19.7,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f8ad52723239"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Micah Gilbert",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 18.3,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "70ee587fce9c"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "Jonaz Walton",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 16.9,
+   "any_meme": false
+  },
+  {
+   "uids": [
+    "f4b1e26a5f99"
+   ],
+   "platforms": [
+    "x"
+   ],
+   "size": 1,
+   "label": "#LastFourWatched",
+   "shared_terms": [],
+   "common_tokens": [],
+   "max_virality": 15.5,
+   "any_meme": false
+  }
+ ]
+}
